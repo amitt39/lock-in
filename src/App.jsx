@@ -1,12 +1,6 @@
 import { useEffect } from "react";
 import Navbar from "./components/Navbar";
-import curriculum from "../data/topics";
 import TopicList from "./components/TopicList";
-
-const topics = curriculum.map((topic) => ({
-  ...topic,
-  depth: topic.depth?.trim().toLowerCase() === "awareness" ? "awareness" : "master",
-}));
 
 function App() {
   useEffect(() => {
@@ -29,9 +23,9 @@ function App() {
 
   return (
     <>
-      <div className="mx-auto flex h-dvh w-full max-w-175 flex-col">
+      <div className="mx-auto grid h-dvh w-full max-w-175 grid-rows-[auto_minmax(0,1fr)] overflow-clip max-[700px]:px-4">
         <Navbar />
-        <TopicList topics={topics} />
+        <TopicList />
       </div>
     </>
   );
