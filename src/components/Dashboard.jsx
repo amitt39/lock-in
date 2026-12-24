@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { memo, useEffect, useMemo, useState } from "react";
 import { LocateFixed, Pause, Pencil, Play, X } from "lucide-react";
 import { roadmapDate, trackTitles } from "../../data/topics";
 import { dailyTime, goals, loggedTime, minimum } from "../../data/scheduler";
@@ -135,7 +135,7 @@ function TrackTime({ track, seconds, onTimer, onMinutes }) {
   );
 }
 
-export default function Dashboard({
+const Dashboard = memo(function Dashboard({
   study,
   plan,
   day,
@@ -199,4 +199,6 @@ export default function Dashboard({
       </div>
     </section>
   );
-}
+});
+
+export default Dashboard;

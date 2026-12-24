@@ -103,17 +103,17 @@ export default function useStudy() {
     [reviewId],
   );
 
-  function onTimer(track) {
+  const onTimer = useCallback((track) => {
     setSaveFailed(false);
     const now = Date.now();
     setStudy((prev) => toggleTimer(prev, track, now));
-  }
+  }, []);
 
-  function onMinutes(track, minutes) {
+  const onMinutes = useCallback((track, minutes) => {
     setSaveFailed(false);
     const now = Date.now();
     setStudy((prev) => setMinutes(prev, track, minutes, now));
-  }
+  }, []);
 
   return { study, plan, day, saveFailed, toggleCompleted, onTimer, onMinutes };
 }
