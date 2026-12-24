@@ -607,7 +607,7 @@ export default function TopicList() {
         day={localDay}
         onTimer={onTimer}
         onMinutes={onMinutes}
-        onOpen={openTopic}
+        track={items[activeIndex]?.track}
         focus={focus}
         onJumpToday={jumpToToday}
       />
