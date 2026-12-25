@@ -7,6 +7,7 @@ import tracks from "./tracks.json" with { type: "json" };
 import {
   formatLocalDate,
   learningPrompt,
+  promptTemplateId,
   isMilestone,
   localDay,
   readyToStudy,
@@ -112,7 +113,7 @@ test("the entire day plan is followed before continuation, including every task 
   assert.equal(items.filter((item) => item.type === "review").length, 86);
 });
 
-test("all eight templates describe the assigned depth and preserve the lesson content", () => {
+test("all nine templates render their assigned depth and preserve the lesson content", () => {
   const targets = {
     L1: "Awareness — Recognize the concept and explain its relevance.",
     L2: "Familiarity — Understand its purpose, applications, and basic limitations.",
@@ -122,18 +123,19 @@ test("all eight templates describe the assigned depth and preserve the lesson co
   };
   const used = new Set();
   for (const item of items) {
-    used.add(item.promptId);
-    const template = templates.get(item.promptId);
+    const promptId = promptTemplateId(item);
+    used.add(promptId);
+    const template = templates.get(promptId);
     const prompt = learningPrompt(item, new Set());
     const depth = item.problemId ? "problem-solving practice" : targets[item.depth];
     assert.ok(depth, item.id);
     assert.ok(prompt.includes(`Target depth: ${depth}\n`));
-    const subject =
-      item.promptTopic ?? (item.kind ? item.title + " — " + item.details : item.title);
-    assert.ok(prompt.includes(subject));
-    assert.doesNotMatch(prompt.replace(subject, ""), /\bL[1-5]\b/);
-    for (const id of item.prepTopicIds ?? [])
-      assert.ok(prompt.includes(topics.get(id).title));
+    assert.ok(prompt.includes(item.title), item.id);
+    assert.doesNotMatch(prompt.replace(/^Topic:.*$/m, ""), /\bL[1-5]\b/);
+    if (!item.problemId) {
+      for (const id of item.prepTopicIds ?? [])
+        assert.ok(prompt.includes(topics.get(id).title));
+    }
     for (const field of template.placeholders) assert.ok(!prompt.includes(field));
     for (const line of template.template.split("\n")) {
       if (line.includes("[") || line.startsWith("Target depth:")) continue;
@@ -153,12 +155,28 @@ test("all eight templates describe the assigned depth and preserve the lesson co
     learningPrompt(tasks.get("LAB-001"), new Set(), "my [TOPIC]"),
     /my \[TOPIC\]/,
   );
+
+  const systemDesign = topics.get("AE-07-001");
+  assert.equal(promptTemplateId(systemDesign), "T09");
+  const systemDesignPrompt = learningPrompt(systemDesign, new Set());
+  assert.match(systemDesignPrompt, /Subject: System design/);
+  assert.match(
+    systemDesignPrompt,
+    /Topic: High-level Design — System design interview and real-world workflow — Problem framing/,
+  );
+  assert.doesNotMatch(systemDesignPrompt, /High-level Design — High-level Design/);
+
+  const dsaConcept = topics.get(dsa.conceptTopicIds[0]);
+  const dsaProblem = items.find((item) => item.problemId);
+  assert.equal(promptTemplateId(dsaConcept), "T06");
+  assert.equal(promptTemplateId(dsaProblem), "T06");
+  assert.doesNotMatch(learningPrompt(dsaProblem, new Set()), /Prep concepts:/);
 });
 
 test("inline depth references retain their teaching goals without changing inserted text", () => {
   const render = (id) =>
     learningPrompt(
-      items.find((i) => i.promptId === id),
+      items.find((item) => promptTemplateId(item) === id),
       new Set(),
     );
   assert.match(
@@ -170,13 +188,11 @@ test("inline depth references retain their teaching goals without changing inser
     /At the Proficiency level, also give me an independent exercise/,
   );
   assert.match(render("T05"), /At the Familiarity level, keep it conceptual and concise/);
-  assert.match(render("T07"), /Awareness — recognition; Familiarity — purpose and use/);
-  assert.match(render("T07"), /Mastery — implementation, debugging and informed design/);
-  assert.match(
-    render("T08"),
-    /At the Awareness or Familiarity level, give a concise overview/,
-  );
-  assert.match(render("T08"), /at the Proficiency or Mastery level, guide me/);
+  const numberedGoals =
+    /Awareness — recognise, Familiarity — explain purpose, Understanding — trace and predict, Proficiency — apply independently, Mastery — diagnose failures and justify trade-offs/;
+  assert.match(render("T07"), numberedGoals);
+  assert.match(render("T08"), numberedGoals);
+  assert.match(render("T09"), numberedGoals);
 
   const context = "At L1, check the L2 cache and [TOPIC].";
   assert.ok(learningPrompt(tasks.get("LAB-001"), new Set(), context).includes(context));

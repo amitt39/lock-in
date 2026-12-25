@@ -1,17 +1,12 @@
-import { memo, useEffect, useMemo, useState } from "react";
-import { LocateFixed, Pause, Pencil, Play, X } from "lucide-react";
+import { memo, useState } from "react";
+import { LocateFixed, Pencil, X } from "lucide-react";
 import { roadmapDate, trackTitles } from "../../data/topics";
-import { dailyTime, goals, loggedTime, minimum } from "../../data/scheduler";
+import { dailyTime, goals, minimum } from "../../data/scheduler";
 
 const selectMinutes = (input) => input?.select();
 
-function clock(seconds) {
-  const mins = Math.floor(seconds / 60);
-  return `${mins}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
-}
-
-function DailyProgress({ day, credited, onJump }) {
-  const percent = (credited / minimum) * 100;
+function DailyProgress({ day, done, total, onJump }) {
+  const percent = total ? (done / total) * 100 : 0;
   function segment(fill) {
     return (
       <span className="h-0.5 flex-1 bg-line">
@@ -49,21 +44,21 @@ function DailyProgress({ day, credited, onJump }) {
       <span>{roadmapDate(day)}</span>
       <span
         role="progressbar"
-        aria-label="Daily minimum in minutes"
+        aria-label="Today's task progress"
         aria-valuemin={0}
-        aria-valuemax={minimum}
-        aria-valuenow={credited}
-        title={`${goals.fullstack} minutes of full-stack, ${goals.dsa} of DSA and ${goals.ai} of AI. Extra time counts toward your study total.`}
+        aria-valuemax={total}
+        aria-valuenow={done}
+        title={`${done} of ${total} scheduled tasks complete`}
         className="flex items-center gap-[inherit]"
       >
         {segment(Math.max(0, percent * 2 - 100))}
-        {credited} / {minimum} min
+        {done} / {total}
       </span>
     </div>
   );
 }
 
-function TrackTime({ track, seconds, onTimer, onMinutes }) {
+function TrackTime({ track, seconds, onMinutes }) {
   const [editing, setEditing] = useState(false);
   const name = trackTitles[track];
   const minutes = Math.floor(seconds / 60);
@@ -122,15 +117,6 @@ function TrackTime({ track, seconds, onTimer, onMinutes }) {
         {goals[track] ? ` / ${goals[track]}m` : " min"}
         <Pencil size={11} />
       </button>
-      <button
-        type="button"
-        onClick={() => onTimer(track)}
-        aria-label={`Start ${name} timer`}
-        title="Start timer"
-        className="grid size-8 place-content-center hover:text-fg"
-      >
-        <Play size={14} />
-      </button>
     </>
   );
 }
@@ -139,22 +125,14 @@ const Dashboard = memo(function Dashboard({
   study,
   plan,
   day,
-  onTimer,
+  daily,
   onMinutes,
   track,
   focus,
   onJumpToday,
 }) {
-  const [now, setNow] = useState(Date.now);
-  useEffect(() => {
-    if (!study.timer) return;
-    const id = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(id);
-  }, [study.timer]);
-
-  const logs = useMemo(() => loggedTime(study, now), [study, now]);
-  const time = logs[day] ?? {};
-  const { actual, credited } = dailyTime(time);
+  const time = study.logs[day] ?? {};
+  const { credited } = dailyTime(time);
   const finished =
     plan.nextIndex < 0 ||
     (credited === minimum && !plan.objectives.problem && !plan.objectives.ai);
@@ -167,29 +145,18 @@ const Dashboard = memo(function Dashboard({
     >
       <DailyProgress
         day={day}
-        credited={credited}
+        done={daily?.done ?? 0}
+        total={daily?.total ?? 0}
         onJump={inFocus ? null : () => onJumpToday(finished)}
       />
-      {(study.timer || track) && (
+      {track && (
         <div className="flex min-h-8 items-center justify-center">
-          {study.timer ? (
-            <button
-              type="button"
-              onClick={() => onTimer(study.timer.track)}
-              aria-label={`Pause active timer for ${trackTitles[study.timer.track]}`}
-              className="flex min-h-8 items-center gap-1 hover:text-fg"
-            >
-              <Pause size={12} /> {clock(actual)}
-            </button>
-          ) : (
-            <TrackTime
-              key={`${day}-${track}`}
-              track={track}
-              seconds={time[track] ?? 0}
-              onTimer={onTimer}
-              onMinutes={onMinutes}
-            />
-          )}
+          <TrackTime
+            key={`${day}-${track}`}
+            track={track}
+            seconds={time[track] ?? 0}
+            onMinutes={onMinutes}
+          />
         </div>
       )}
     </section>

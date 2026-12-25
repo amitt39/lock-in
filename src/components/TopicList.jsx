@@ -575,7 +575,6 @@ export default function TopicList() {
     day: localDay,
     saveFailed,
     toggleCompleted,
-    onTimer,
     onMinutes,
   } = useStudy();
   const { completed } = study;
@@ -734,7 +733,7 @@ export default function TopicList() {
         study={study}
         plan={plan}
         day={localDay}
-        onTimer={onTimer}
+        daily={days.get(separatorIndex)}
         onMinutes={onMinutes}
         track={items[activeIndex]?.track}
         focus={focus}

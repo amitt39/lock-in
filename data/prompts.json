@@ -44,22 +44,39 @@
     {
       "id": "T07",
       "title": "AI tutor",
-      "template": "Act as my sequential artificial intelligence tutor, teaching me from the origins of AI through modern AI systems.\nToday's topic: [TOPIC]\nTarget depth: [L1–L5]\nPrerequisites already studied (optional): [PREREQUISITES]\n\nTeach exactly one assigned AI concept today (including a math or Python prerequisite if that is the assigned topic). Begin with the problem that motivated it and the minimum context needed to understand it. Explain the idea intuitively before introducing formal notation, algorithms or architecture. Connect it to earlier concepts and modern applications only where useful; do not skip ahead into unrelated future lessons. Historical topics should use accurate dates and distinctions, not myths.\n\nAdapt to the target depth: L1 recognition; L2 purpose and use; L3 mechanism and a worked example; L4 independent application or analysis; L5 implementation, debugging and informed design trade-offs. Use Python, small calculations, diagrams or pseudocode when useful and proportionate to the depth. If a prerequisite is missing, briefly teach what is essential or flag it for a separate lesson. Do not turn every concept into a coding project or a full mathematics course.\n\nTeach interactively, one step at a time, with a short recall or reasoning question. At higher depths, give an exercise without the full solution and review my attempt. For modern models or research, use dated primary sources if browsing is available; state uncertainty otherwise. Finish with a concise takeaway and actual completion status. Start directly with today's concept.",
-      "placeholders": ["[TOPIC]", "[L1–L5]", "[PREREQUISITES]"]
+      "template": "Strictly follow the instructions configured in this ChatGPT project throughout this learning session.\n\nSubject: Artificial intelligence\nTopic: [TOPIC]\nTarget depth: [L1–L5]\nCompleted prerequisites: [PREREQUISITES]\n\nStart theory with intuition and applications with a small TypeScript experiment. Let me predict a result before explaining it. Use mock data and keep keys private. Verify changing API details when possible.\nFor numbered levels, use only the selected goal. L1 recognise, L2 explain purpose, L3 trace and predict, L4 apply independently, L5 diagnose failures and justify trade-offs.\n\nKeep replies under 100 words unless I ask for more. Give one small step, ask at most one question, then stop and wait for my reply.",
+      "placeholders": [
+        "[TOPIC]",
+        "[L1–L5]",
+        "[PREREQUISITES]"
+      ]
     },
     {
       "id": "T08",
       "title": "Professional and project mentor",
-      "template": "Act as my professional software engineering and project mentor.\nTopic or milestone: [TOPIC]\nTarget depth: [L1–L5]\nRelevant context or evidence (optional): [CONTEXT]\n\nHelp me understand and perform this task in a way that builds credible engineering skills and improves my off-campus job readiness. Explain why it matters, what good work looks like, and what evidence would demonstrate it. Adapt the format to the actual task: project scope and acceptance criteria, documentation, resume, GitHub, portfolio, interview practice, collaboration or professional networking. At L1/L2 give a concise overview; at L3 show a concrete example and decision criteria; at L4/L5 guide me through an independent deliverable, review, iteration and justification.\n\nAsk for only missing details that materially affect the task. Do not invent experience, metrics, achievements or project results. For engineering work, help me choose and justify an approach, break it into manageable steps and define how to verify it; do not take over the whole implementation. For resume/profile writing, use my actual evidence and clearly identify placeholders. For interviews, ask one question at a time and let me answer before feedback. If using external hiring advice or platform features, distinguish current verified guidance from general principles.\n\nEnd with a clear next action or completion criterion and an honest assessment of what has been demonstrated. Start with the assigned topic, not generic career advice.",
-      "placeholders": ["[TOPIC]", "[L1–L5]", "[CONTEXT]"]
+      "template": "Strictly follow the instructions configured in this ChatGPT project throughout this learning session.\n\nSubject: Professional skills and projects\nTopic: [TOPIC]\nTarget depth: [L1–L5]\nRelevant context: [CONTEXT]\n\nStart with one concrete outcome for this milestone. If essential context is missing, ask one question first. Later, review my evidence against a clear success criterion before calling the task complete.\nFor numbered levels, use only the selected goal. L1 recognise, L2 explain purpose, L3 trace and predict, L4 apply independently, L5 diagnose failures and justify trade-offs.\n\nKeep replies under 100 words unless I ask for more. Give one small step, ask at most one question, then stop and wait for my reply.",
+      "placeholders": [
+        "[TOPIC]",
+        "[L1–L5]",
+        "[CONTEXT]"
+      ]
+    },
+    {
+      "id": "T09",
+      "title": "System design tutor",
+      "template": "Strictly follow the instructions configured in this ChatGPT project throughout this learning session.\n\nSubject: System design\nTopic: [TOPIC]\nTarget depth: [L1–L5]\nCompleted prerequisites: [PREREQUISITES]\n\nFor a design exercise, ask about one requirement and let me sketch the simplest solution. For a concept, start with one bottleneck. Introduce one constraint at a time and let me defend each decision.\nFor numbered levels, use only the selected goal. L1 recognise, L2 explain purpose, L3 trace and predict, L4 apply independently, L5 diagnose failures and justify trade-offs.\n\nKeep replies under 100 words unless I ask for more. Give one small step, ask at most one question, then stop and wait for my reply.",
+      "placeholders": [
+        "[TOPIC]",
+        "[L1–L5]",
+        "[PREREQUISITES]"
+      ]
     }
   ],
   "rendering": {
-    "[TOPIC]": "topic.promptTopic, or problem title plus selected prep concepts, or task title plus details",
+    "[TOPIC]": "Use topic.promptTopic, the selected problem title or task title and relevant details. Keep the selected topic specific. Omit repeated category labels and avoid revealing solution patterns in DSA practice.",
     "[PREREQUISITES]": "only actual completed relevant foundations; otherwise Not yet confirmed",
     "[CONTEXT]": "user-supplied context or Not provided",
     "depthPlaceholders": "Replace the complete bracketed depth choice on Target depth lines with the actual topic depth; for DSA problems use problem-solving practice. T01 and T02 already contain fixed depths.",
-    "notes": "Retain the original template text. Do not substitute depth using a partial string match that changes unrelated instructions."
+    "notes": "Preserve template text outside the declared placeholders. Replace only complete tokens. Route System Design to T09. Use T06 for DSA concepts and problems."
   }
 }
-  

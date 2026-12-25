@@ -53,6 +53,41 @@ const attempts = indexById(dsa.initialAttempts);
 const problems = indexById(dsa.problems);
 const templates = indexById(prompts.prompts);
 
+export function promptTemplateId(item) {
+  if (item.problemId || item.track === "dsa") return "T06";
+  if (/\bsystem design\b/i.test(`${item.promptTopic ?? ""} ${item.title ?? ""}`)) {
+    return "T09";
+  }
+  return item.promptId;
+}
+
+function promptSubject(item) {
+  if (item.problemId) return item.title;
+  if (item.kind) return `${item.title} — ${item.details}`;
+
+  const parts = (item.promptTopic ?? item.title)
+    .split("|")
+    .map((part) => part.trim())
+    .filter(Boolean);
+  const subject = [];
+  for (let part of parts) {
+    let repeated = true;
+    while (repeated && part) {
+      repeated = subject.find(
+        (category) => part === category || part.startsWith(`${category} — `),
+      );
+      if (part === repeated) {
+        part = "";
+      } else if (repeated) {
+        part = part.slice(repeated.length + 3).trim();
+      }
+    }
+    if (!part) continue;
+    if (!subject.includes(part)) subject.push(part);
+  }
+  return subject.join(" — ");
+}
+
 function practice(attempt) {
   const problem = problems.get(attempt.problemId);
   const prep = attempt.prepTopicIds.length ? attempt.prepTopicIds : problem.prepTopicIds;
@@ -274,16 +309,8 @@ function renderDepths(template, item) {
 }
 
 export function learningPrompt(item, completed, context = "") {
-  const { template } = templates.get(item.promptId);
-  let subject = item.promptTopic;
-  if (item.problemId) {
-    const prep = item.prepTopicIds.map((id) => topics.get(id).title);
-    subject = prep.length
-      ? `${item.title} — Prep concepts: ${prep.join("; ")}`
-      : item.title;
-  } else if (item.kind) {
-    subject = `${item.title} — ${item.details}`;
-  }
+  const { template } = templates.get(promptTemplateId(item));
+  const subject = promptSubject(item);
 
   const foundations = (item.prerequisites ?? [])
     .flatMap((block) => blocks.get(block).topicIds)

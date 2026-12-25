@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { localDay, roadmap } from "../data/topics";
-import { forecast, setMinutes, toggleTimer } from "../data/scheduler";
+import { forecast, setMinutes } from "../data/scheduler";
 
 const PROGRESS_KEY = "lock-in:completed";
 const REVIEWS_KEY = "lock-in:assigned-reviews";
@@ -24,7 +24,7 @@ function loadStudy() {
     assignedReviews: new Set(Array.isArray(reviews) ? reviews : []),
     completedOn: saved?.completedOn ?? {},
     logs: saved?.logs ?? {},
-    timer: saved?.timer ?? null,
+    timer: null,
     baseline: saved?.baseline,
   };
   if (!study.baseline) {
@@ -103,17 +103,11 @@ export default function useStudy() {
     [reviewId],
   );
 
-  const onTimer = useCallback((track) => {
-    setSaveFailed(false);
-    const now = Date.now();
-    setStudy((prev) => toggleTimer(prev, track, now));
-  }, []);
-
   const onMinutes = useCallback((track, minutes) => {
     setSaveFailed(false);
     const now = Date.now();
     setStudy((prev) => setMinutes(prev, track, minutes, now));
   }, []);
 
-  return { study, plan, day, saveFailed, toggleCompleted, onTimer, onMinutes };
+  return { study, plan, day, saveFailed, toggleCompleted, onMinutes };
 }
