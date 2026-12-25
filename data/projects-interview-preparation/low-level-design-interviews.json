@@ -1,0 +1,431 @@
+[
+  {
+    "id": "prep-low-level-design-interviews-revision-checklist",
+    "title": "Revision Checklist",
+    "topics": [
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-object-oriented-design",
+        "title": "Object-Oriented Design",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-requirement-clarification",
+        "title": "Requirement Clarification",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-uml",
+        "title": "UML",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-solid-principles",
+        "title": "SOLID Principles",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-composition-and-inheritance",
+        "title": "Composition and Inheritance",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-creational-design-patterns",
+        "title": "Creational Design Patterns",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-structural-design-patterns",
+        "title": "Structural Design Patterns",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-behavioural-design-patterns",
+        "title": "Behavioural Design Patterns",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-dependency-injection",
+        "title": "Dependency Injection",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-state-management",
+        "title": "State Management",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-concurrency",
+        "title": "Concurrency",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-revision-checklist-testability",
+        "title": "Testability",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-low-level-design-interviews-interview-execution",
+    "title": "Interview Execution",
+    "topics": [
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-clarify-functional-requirements",
+        "title": "Clarify Functional Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-identify-entities",
+        "title": "Identify Entities",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-identify-responsibilities",
+        "title": "Identify Responsibilities",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-define-class-relationships",
+        "title": "Define Class Relationships",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-identify-interfaces",
+        "title": "Identify Interfaces",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-choose-data-structures",
+        "title": "Choose Data Structures",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-select-design-patterns",
+        "title": "Select Design Patterns",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-draw-class-diagrams",
+        "title": "Draw Class Diagrams",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-implement-core-workflows",
+        "title": "Implement Core Workflows",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-handle-edge-cases",
+        "title": "Handle Edge Cases",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-explain-extensibility",
+        "title": "Explain Extensibility",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-interview-execution-handle-follow-up-requirements",
+        "title": "Handle Follow-Up Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-low-level-design-interviews-timed-lld-exercises",
+    "title": "Timed LLD Exercises",
+    "topics": [
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-parking-lot",
+        "title": "Parking Lot",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-library-management-system",
+        "title": "Library Management System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-vending-machine",
+        "title": "Vending Machine",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-tic-tac-toe",
+        "title": "Tic-Tac-Toe",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-elevator-system",
+        "title": "Elevator System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-splitwise",
+        "title": "Splitwise",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-bookmyshow",
+        "title": "BookMyShow",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-atm",
+        "title": "ATM",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-chess",
+        "title": "Chess",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-shopping-cart",
+        "title": "Shopping Cart",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-notification-system",
+        "title": "Notification System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-logging-framework",
+        "title": "Logging Framework",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-lru-cache",
+        "title": "LRU Cache",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-rate-limiter",
+        "title": "Rate Limiter",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-timed-lld-exercises-concurrent-booking-system",
+        "title": "Concurrent Booking System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-low-level-design-interviews-follow-up-challenges",
+    "title": "Follow-Up Challenges",
+    "topics": [
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-add-new-payment-methods",
+        "title": "Add New Payment Methods",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-add-new-pricing-strategies",
+        "title": "Add New Pricing Strategies",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-support-multiple-user-roles",
+        "title": "Support Multiple User Roles",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-introduce-persistence",
+        "title": "Introduce Persistence",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-add-concurrent-operations",
+        "title": "Add Concurrent Operations",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-add-notification-channels",
+        "title": "Add Notification Channels",
+        "type": "coding-challenge",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-make-an-existing-design-testable",
+        "title": "Make an Existing Design Testable",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-replace-an-external-dependency",
+        "title": "Replace an External Dependency",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-follow-up-challenges-remove-a-solid-violation",
+        "title": "Remove a SOLID Violation",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-low-level-design-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-30-minute-object-oriented-design-interview",
+        "title": "30-Minute Object-Oriented Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-45-minute-lld-interview",
+        "title": "45-Minute LLD Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-60-minute-lld-interview",
+        "title": "60-Minute LLD Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-lld-interview-with-changing-requirements",
+        "title": "LLD Interview with Changing Requirements",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-concurrent-system-lld-interview",
+        "title": "Concurrent System LLD Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-low-level-design-interviews-mock-interviews-code-review-and-refactoring-interview",
+        "title": "Code Review and Refactoring Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      }
+    ]
+  }
+]

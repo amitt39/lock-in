@@ -1,0 +1,3039 @@
+[
+  {
+    "id": "prep-real-time-and-distributed-systems-projects-real-time-projects",
+    "title": "Real-Time Projects",
+    "topics": [
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application",
+        "title": "Real-Time Chat Application",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-functional-and-non-functional-requirements-define-presence-message-and-delivery-state",
+                "title": "Define presence, message and delivery state",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-capacity-and-architecture-estimate-real-time-chat-application-peak-throughput-and-state-size",
+                "title": "Estimate Real-Time Chat Application Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-protocol-and-state-design-write-real-time-chat-application-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Real-Time Chat Application Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-core-implementation-persist-and-broadcast-messages-with-acknowledgments",
+                "title": "Persist and broadcast messages with acknowledgments",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-validation-and-error-handling-demonstrate-an-invalid-real-time-chat-application-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Real-Time Chat Application Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-failure-handling-and-local-load-testing-reconnect",
+                "title": "Reconnect",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-failure-handling-and-local-load-testing-recover-missed-messages-without-duplication",
+                "title": "Recover missed messages without duplication",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-scaling-deployment-and-observability-smoke-test-real-time-chat-application-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Real-Time Chat Application in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-documentation-document-the-real-time-chat-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Real-Time Chat Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-chat-application-interview-questions-what-trade-offs-did-you-make-to-persist-and-broadcast-messages-with-acknowledgments",
+                "title": "What Trade-Offs Did You Make to persist and broadcast messages with acknowledgments?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform",
+        "title": "Group Messaging Platform",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-functional-and-non-functional-requirements-define-group-roles-and-membership-changes",
+                "title": "Define group roles and membership changes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-capacity-and-architecture-estimate-group-messaging-platform-peak-throughput-and-state-size",
+                "title": "Estimate Group Messaging Platform Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-protocol-and-state-design-write-group-messaging-platform-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Group Messaging Platform Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-core-implementation-deliver-room-messages-and-per-member-read-state",
+                "title": "Deliver room messages and per-member read state",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-validation-and-error-handling-demonstrate-an-invalid-group-messaging-platform-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Group Messaging Platform Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-failure-handling-and-local-load-testing-test-ordering-and-membership-revocation",
+                "title": "Test ordering and membership revocation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-scaling-deployment-and-observability-smoke-test-group-messaging-platform-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Group Messaging Platform in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-documentation-document-the-group-messaging-platform-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Group Messaging Platform Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-group-messaging-platform-interview-questions-what-trade-offs-did-you-make-to-deliver-room-messages-and-per-member-read-state",
+                "title": "What Trade-Offs Did You Make to deliver room messages and per-member read state?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system",
+        "title": "Real-Time Notification System",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-functional-and-non-functional-requirements-define-event-types-and-delivery-guarantees",
+                "title": "Define event types and delivery guarantees",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-capacity-and-architecture-estimate-real-time-notification-system-peak-throughput-and-state-size",
+                "title": "Estimate Real-Time Notification System Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-protocol-and-state-design-write-real-time-notification-system-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Real-Time Notification System Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-core-implementation-fan-out-notifications",
+                "title": "Fan out notifications",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-core-implementation-persist-unread-state",
+                "title": "Persist unread state",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-validation-and-error-handling-demonstrate-an-invalid-real-time-notification-system-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Real-Time Notification System Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-failure-handling-and-local-load-testing-recover-missed-notifications-after-reconnecting",
+                "title": "Recover missed notifications after reconnecting",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-scaling-deployment-and-observability-smoke-test-real-time-notification-system-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Real-Time Notification System in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-documentation-document-the-real-time-notification-system-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Real-Time Notification System Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-notification-system-interview-questions-what-trade-offs-did-you-make-to-fan-out-notifications",
+                "title": "What Trade-Offs Did You Make to fan out notifications?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application",
+        "title": "Live Polling Application",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-functional-and-non-functional-requirements-define-voting-rules-and-live-tally-semantics",
+                "title": "Define voting rules and live tally semantics",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-capacity-and-architecture-estimate-live-polling-application-peak-throughput-and-state-size",
+                "title": "Estimate Live Polling Application Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-protocol-and-state-design-write-live-polling-application-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Live Polling Application Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-core-implementation-accept-idempotent-votes",
+                "title": "Accept idempotent votes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-core-implementation-stream-updated-results",
+                "title": "Stream updated results",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-validation-and-error-handling-demonstrate-an-invalid-live-polling-application-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Live Polling Application Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-failure-handling-and-local-load-testing-test-bursts-and-double-votes-with-local-clients",
+                "title": "Test bursts and double votes with local clients",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-scaling-deployment-and-observability-smoke-test-live-polling-application-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Live Polling Application in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-documentation-document-the-live-polling-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Live Polling Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-polling-application-interview-questions-what-trade-offs-did-you-make-to-accept-idempotent-votes",
+                "title": "What Trade-Offs Did You Make to accept idempotent votes?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard",
+        "title": "Live Analytics Dashboard",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-functional-and-non-functional-requirements-define-metrics-and-aggregation-windows",
+                "title": "Define metrics and aggregation windows",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-capacity-and-architecture-estimate-live-analytics-dashboard-peak-throughput-and-state-size",
+                "title": "Estimate Live Analytics Dashboard Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-protocol-and-state-design-write-live-analytics-dashboard-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Live Analytics Dashboard Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-core-implementation-stream-sampled-events-into-time-bucketed-views",
+                "title": "Stream sampled events into time-bucketed views",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-validation-and-error-handling-demonstrate-an-invalid-live-analytics-dashboard-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Live Analytics Dashboard Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-failure-handling-and-local-load-testing-verify-late-event-handling",
+                "title": "Verify late event handling",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-failure-handling-and-local-load-testing-recover-interrupted-subscriptions",
+                "title": "Recover interrupted subscriptions",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-scaling-deployment-and-observability-smoke-test-live-analytics-dashboard-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Live Analytics Dashboard in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-documentation-document-the-live-analytics-dashboard-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Live Analytics Dashboard Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-live-analytics-dashboard-interview-questions-what-trade-offs-did-you-make-to-stream-sampled-events-into-time-bucketed-views",
+                "title": "What Trade-Offs Did You Make to stream sampled events into time-bucketed views?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard",
+        "title": "Real-Time Collaborative Whiteboard",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-functional-and-non-functional-requirements-define-canvas-operations-and-user-presence",
+                "title": "Define canvas operations and user presence",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-capacity-and-architecture-estimate-real-time-collaborative-whiteboard-peak-throughput-and-state-size",
+                "title": "Estimate Real-Time Collaborative Whiteboard Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-protocol-and-state-design-write-real-time-collaborative-whiteboard-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Real-Time Collaborative Whiteboard Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-core-implementation-synchronize-drawing-edits-and-cursor-updates",
+                "title": "Synchronize drawing edits and cursor updates",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-validation-and-error-handling-demonstrate-an-invalid-real-time-collaborative-whiteboard-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Real-Time Collaborative Whiteboard Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-failure-handling-and-local-load-testing-test-conflicting-changes-and-reconnection",
+                "title": "Test conflicting changes and reconnection",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-scaling-deployment-and-observability-smoke-test-real-time-collaborative-whiteboard-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Real-Time Collaborative Whiteboard in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-documentation-document-the-real-time-collaborative-whiteboard-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Real-Time Collaborative Whiteboard Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-collaborative-whiteboard-interview-questions-what-trade-offs-did-you-make-to-synchronize-drawing-edits-and-cursor-updates",
+                "title": "What Trade-Offs Did You Make to synchronize drawing edits and cursor updates?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor",
+        "title": "Collaborative Document Editor",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-functional-and-non-functional-requirements-define-operation-ordering-and-revision-rules",
+                "title": "Define operation ordering and revision rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-capacity-and-architecture-estimate-collaborative-document-editor-peak-throughput-and-state-size",
+                "title": "Estimate Collaborative Document Editor Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-protocol-and-state-design-write-collaborative-document-editor-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Collaborative Document Editor Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-core-implementation-synchronize-document-edits-and-presence",
+                "title": "Synchronize document edits and presence",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-validation-and-error-handling-demonstrate-an-invalid-collaborative-document-editor-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Collaborative Document Editor Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-failure-handling-and-local-load-testing-simulate-concurrent-offline-edits-and-reconciliation",
+                "title": "Simulate concurrent offline edits and reconciliation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-scaling-deployment-and-observability-smoke-test-collaborative-document-editor-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Collaborative Document Editor in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-documentation-document-the-collaborative-document-editor-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Collaborative Document Editor Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-collaborative-document-editor-interview-questions-what-trade-offs-did-you-make-to-synchronize-document-edits-and-presence",
+                "title": "What Trade-Offs Did You Make to synchronize document edits and presence?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application",
+        "title": "Video Conferencing Application",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-functional-and-non-functional-requirements-define-room-and-media-permissions",
+                "title": "Define room and media permissions",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-capacity-and-architecture-estimate-video-conferencing-application-peak-throughput-and-state-size",
+                "title": "Estimate Video Conferencing Application Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-protocol-and-state-design-write-video-conferencing-application-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Video Conferencing Application Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-core-implementation-implement-browser-media-negotiation-and-mute-controls",
+                "title": "Implement browser media negotiation and mute controls",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-validation-and-error-handling-demonstrate-an-invalid-video-conferencing-application-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Video Conferencing Application Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-failure-handling-and-local-load-testing-test-permission-denial-and-reconnection-using-local-clients",
+                "title": "Test permission denial and reconnection using local clients",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-scaling-deployment-and-observability-smoke-test-video-conferencing-application-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Video Conferencing Application in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-documentation-document-the-video-conferencing-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Video Conferencing Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-video-conferencing-application-interview-questions-what-trade-offs-did-you-make-to-implement-browser-media-negotiation-and-mute-controls",
+                "title": "What Trade-Offs Did You Make to implement browser media negotiation and mute controls?",
+                "type": "interview-question",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application",
+        "title": "Multiplayer Quiz Application",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-functional-and-non-functional-requirements-define-join-answer-deadline-and-score-rules",
+                "title": "Define join, answer deadline and score rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-capacity-and-architecture-estimate-multiplayer-quiz-application-peak-throughput-and-state-size",
+                "title": "Estimate Multiplayer Quiz Application Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-protocol-and-state-design-write-multiplayer-quiz-application-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Multiplayer Quiz Application Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-core-implementation-broadcast-authoritative-game-state-and-score-updates",
+                "title": "Broadcast authoritative game state and score updates",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-validation-and-error-handling-demonstrate-an-invalid-multiplayer-quiz-application-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Multiplayer Quiz Application Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-failure-handling-and-local-load-testing-simulate-stragglers-and-duplicate-answers",
+                "title": "Simulate stragglers and duplicate answers",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-scaling-deployment-and-observability-smoke-test-multiplayer-quiz-application-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Multiplayer Quiz Application in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-documentation-document-the-multiplayer-quiz-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Multiplayer Quiz Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-multiplayer-quiz-application-interview-questions-what-trade-offs-did-you-make-to-broadcast-authoritative-game-state-and-score-updates",
+                "title": "What Trade-Offs Did You Make to broadcast authoritative game state and score updates?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board",
+        "title": "Real-Time Task Board",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-functional-and-non-functional-requirements-define-board-revisions-and-moving-permissions",
+                "title": "Define board revisions and moving permissions",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-capacity-and-architecture-estimate-real-time-task-board-peak-throughput-and-state-size",
+                "title": "Estimate Real-Time Task Board Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-protocol-and-state-design-write-real-time-task-board-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Real-Time Task Board Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-core-implementation-publish-task-updates-across-connected-clients",
+                "title": "Publish task updates across connected clients",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-validation-and-error-handling-demonstrate-an-invalid-real-time-task-board-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Real-Time Task Board Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-failure-handling-and-local-load-testing-recover-lost-updates",
+                "title": "Recover lost updates",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-failure-handling-and-local-load-testing-reconcile-competing-moves",
+                "title": "Reconcile competing moves",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-scaling-deployment-and-observability-smoke-test-real-time-task-board-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Real-Time Task Board in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-documentation-document-the-real-time-task-board-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Real-Time Task Board Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-real-time-projects-real-time-task-board-interview-questions-what-trade-offs-did-you-make-to-publish-task-updates-across-connected-clients",
+                "title": "What Trade-Offs Did You Make to publish task updates across connected clients?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects",
+    "title": "Distributed Systems Projects",
+    "topics": [
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter",
+        "title": "Distributed Rate Limiter",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-functional-and-non-functional-requirements-define-rate-windows-and-failure-policy",
+                "title": "Define rate windows and failure policy",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-capacity-and-architecture-estimate-distributed-rate-limiter-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Rate Limiter Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-protocol-and-state-design-write-distributed-rate-limiter-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Rate Limiter Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-core-implementation-share-atomic-counters-between-local-replicas",
+                "title": "Share atomic counters between local replicas",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-validation-and-error-handling-demonstrate-an-invalid-distributed-rate-limiter-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Rate Limiter Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-failure-handling-and-local-load-testing-measure-overshoot-under-concurrent-local-requests",
+                "title": "Measure overshoot under concurrent local requests",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-scaling-deployment-and-observability-smoke-test-distributed-rate-limiter-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Rate Limiter in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-documentation-document-the-distributed-rate-limiter-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Rate Limiter Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-rate-limiter-interview-questions-what-trade-offs-did-you-make-to-share-atomic-counters-between-local-replicas",
+                "title": "What Trade-Offs Did You Make to share atomic counters between local replicas?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache",
+        "title": "Distributed Cache",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-functional-and-non-functional-requirements-define-eviction-ttl-and-consistency-policies",
+                "title": "Define eviction, TTL and consistency policies",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-capacity-and-architecture-estimate-distributed-cache-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Cache Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-protocol-and-state-design-write-distributed-cache-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Cache Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-core-implementation-distribute-keys",
+                "title": "Distribute keys",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-core-implementation-invalidate-on-change",
+                "title": "Invalidate on change",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-validation-and-error-handling-demonstrate-an-invalid-distributed-cache-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Cache Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-failure-handling-and-local-load-testing-test-cache-node-loss-and-recovery-from-stale-entries",
+                "title": "Test cache node loss and recovery from stale entries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-scaling-deployment-and-observability-smoke-test-distributed-cache-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Cache in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-documentation-document-the-distributed-cache-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Cache Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-cache-interview-questions-what-trade-offs-did-you-make-to-distribute-keys",
+                "title": "What Trade-Offs Did You Make to distribute keys?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue",
+        "title": "Distributed Task Queue",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-functional-and-non-functional-requirements-define-delivery-and-retry-guarantees",
+                "title": "Define delivery and retry guarantees",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-capacity-and-architecture-estimate-distributed-task-queue-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Task Queue Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-protocol-and-state-design-write-distributed-task-queue-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Task Queue Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-core-implementation-claim-jobs-using-leases-and-support-a-failed-job-queue",
+                "title": "Claim jobs using leases and support a failed-job queue",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-validation-and-error-handling-demonstrate-an-invalid-distributed-task-queue-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Task Queue Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-failure-handling-and-local-load-testing-test-worker-crashes-retries-and-duplicate-delivery",
+                "title": "Test worker crashes, retries and duplicate delivery",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-scaling-deployment-and-observability-smoke-test-distributed-task-queue-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Task Queue in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-documentation-document-the-distributed-task-queue-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Task Queue Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-task-queue-interview-questions-what-trade-offs-did-you-make-to-claim-jobs-using-leases-and-support-a-failed-job-queue",
+                "title": "What Trade-Offs Did You Make to claim jobs using leases and support a failed-job queue?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler",
+        "title": "Distributed Job Scheduler",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-functional-and-non-functional-requirements-define-scheduled-executions-and-missed-run-policies",
+                "title": "Define scheduled executions and missed-run policies",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-capacity-and-architecture-estimate-distributed-job-scheduler-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Job Scheduler Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-protocol-and-state-design-write-distributed-job-scheduler-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Job Scheduler Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-core-implementation-coordinate-job-claims-with-leases",
+                "title": "Coordinate job claims with leases",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-validation-and-error-handling-demonstrate-an-invalid-distributed-job-scheduler-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Job Scheduler Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-failure-handling-and-local-load-testing-test-overlapping-schedules-and-expired-worker-ownership",
+                "title": "Test overlapping schedules and expired worker ownership",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-scaling-deployment-and-observability-smoke-test-distributed-job-scheduler-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Job Scheduler in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-documentation-document-the-distributed-job-scheduler-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Job Scheduler Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-job-scheduler-interview-questions-what-trade-offs-did-you-make-to-coordinate-job-claims-with-leases",
+                "title": "What Trade-Offs Did You Make to coordinate job claims with leases?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator",
+        "title": "Distributed Unique ID Generator",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-functional-and-non-functional-requirements-define-identifier-uniqueness-and-ordering-constraints",
+                "title": "Define identifier uniqueness and ordering constraints",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-capacity-and-architecture-estimate-distributed-unique-id-generator-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Unique ID Generator Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-protocol-and-state-design-write-distributed-unique-id-generator-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Unique ID Generator Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-core-implementation-allocate-node-identifiers-and-generate-ids-under-load",
+                "title": "Allocate node identifiers and generate IDs under load",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-validation-and-error-handling-demonstrate-an-invalid-distributed-unique-id-generator-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Unique ID Generator Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-failure-handling-and-local-load-testing-simulate-clock-rollback",
+                "title": "Simulate clock rollback",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-failure-handling-and-local-load-testing-verify-collision-free-samples",
+                "title": "Verify collision-free samples",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-scaling-deployment-and-observability-smoke-test-distributed-unique-id-generator-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Unique ID Generator in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-documentation-document-the-distributed-unique-id-generator-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Unique ID Generator Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-unique-id-generator-interview-questions-what-trade-offs-did-you-make-to-allocate-node-identifiers-and-generate-ids-under-load",
+                "title": "What Trade-Offs Did You Make to allocate node identifiers and generate IDs under load?",
+                "type": "interview-question",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system",
+        "title": "Event-Driven Order Processing System",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-functional-and-non-functional-requirements-define-order-state-transitions-and-event-contracts",
+                "title": "Define order state transitions and event contracts",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-capacity-and-architecture-estimate-event-driven-order-processing-system-peak-throughput-and-state-size",
+                "title": "Estimate Event-Driven Order Processing System Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-protocol-and-state-design-write-event-driven-order-processing-system-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Event-Driven Order Processing System Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-core-implementation-dispatch-outbox-events-and-idempotent-consumers",
+                "title": "Dispatch outbox events and idempotent consumers",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-validation-and-error-handling-demonstrate-an-invalid-event-driven-order-processing-system-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Event-Driven Order Processing System Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-failure-handling-and-local-load-testing-test-duplicate-events-and-compensation-after-a-failed-step",
+                "title": "Test duplicate events and compensation after a failed step",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-scaling-deployment-and-observability-smoke-test-event-driven-order-processing-system-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Event-Driven Order Processing System in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-documentation-document-the-event-driven-order-processing-system-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Event-Driven Order Processing System Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-event-driven-order-processing-system-interview-questions-what-trade-offs-did-you-make-to-dispatch-outbox-events-and-idempotent-consumers",
+                "title": "What Trade-Offs Did You Make to dispatch outbox events and idempotent consumers?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service",
+        "title": "Distributed Notification Service",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-functional-and-non-functional-requirements-define-audience-preferences-and-channel-quotas",
+                "title": "Define audience preferences and channel quotas",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-capacity-and-architecture-estimate-distributed-notification-service-peak-throughput-and-state-size",
+                "title": "Estimate Distributed Notification Service Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-protocol-and-state-design-write-distributed-notification-service-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed Notification Service Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-core-implementation-use-durable-queues-for-delivery-and-provider-retries",
+                "title": "Use durable queues for delivery and provider retries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-validation-and-error-handling-demonstrate-an-invalid-distributed-notification-service-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed Notification Service Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-failure-handling-and-local-load-testing-verify-deduplication-and-denied-destinations",
+                "title": "Verify deduplication and denied destinations",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-scaling-deployment-and-observability-smoke-test-distributed-notification-service-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed Notification Service in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-documentation-document-the-distributed-notification-service-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed Notification Service Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-notification-service-interview-questions-what-trade-offs-did-you-make-to-use-durable-queues-for-delivery-and-provider-retries",
+                "title": "What Trade-Offs Did You Make to use durable queues for delivery and provider retries?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype",
+        "title": "Distributed File Storage Prototype",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-functional-and-non-functional-requirements-define-replication-and-repair-objectives",
+                "title": "Define replication and repair objectives",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-capacity-and-architecture-estimate-distributed-file-storage-prototype-peak-throughput-and-state-size",
+                "title": "Estimate Distributed File Storage Prototype Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-protocol-and-state-design-write-distributed-file-storage-prototype-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Distributed File Storage Prototype Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-core-implementation-store-chunks-with-integrity-checks-and-replicated-metadata",
+                "title": "Store chunks with integrity checks and replicated metadata",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-validation-and-error-handling-demonstrate-an-invalid-distributed-file-storage-prototype-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Distributed File Storage Prototype Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-failure-handling-and-local-load-testing-simulate-disk-loss",
+                "title": "Simulate disk loss",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-failure-handling-and-local-load-testing-verify-recovery",
+                "title": "Verify recovery",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-scaling-deployment-and-observability-smoke-test-distributed-file-storage-prototype-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Distributed File Storage Prototype in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-documentation-document-the-distributed-file-storage-prototype-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Distributed File Storage Prototype Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-distributed-file-storage-prototype-interview-questions-what-trade-offs-did-you-make-to-store-chunks-with-integrity-checks-and-replicated-metadata",
+                "title": "What Trade-Offs Did You Make to store chunks with integrity checks and replicated metadata?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform",
+        "title": "Centralized Logging Platform",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-functional-and-non-functional-requirements-define-event-envelopes-and-retention-limits",
+                "title": "Define event envelopes and retention limits",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-capacity-and-architecture-estimate-centralized-logging-platform-peak-throughput-and-state-size",
+                "title": "Estimate Centralized Logging Platform Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-protocol-and-state-design-write-centralized-logging-platform-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Centralized Logging Platform Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-core-implementation-collect",
+                "title": "Collect",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-core-implementation-index-sanitized-events-from-local-services",
+                "title": "Index sanitized events from local services",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-validation-and-error-handling-demonstrate-an-invalid-centralized-logging-platform-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Centralized Logging Platform Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-failure-handling-and-local-load-testing-verify-backpressure-and-search-during-collector-outages",
+                "title": "Verify backpressure and search during collector outages",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-scaling-deployment-and-observability-smoke-test-centralized-logging-platform-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Centralized Logging Platform in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-documentation-document-the-centralized-logging-platform-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Centralized Logging Platform Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-centralized-logging-platform-interview-questions-what-trade-offs-did-you-make-to-collect",
+                "title": "What Trade-Offs Did You Make to collect?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services",
+        "title": "API Gateway with Multiple Services",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-functional-and-non-functional-requirements-define-routing-and-authentication-boundaries",
+                "title": "Define routing and authentication boundaries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-capacity-and-architecture-estimate-api-gateway-with-multiple-services-peak-throughput-and-state-size",
+                "title": "Estimate API Gateway with Multiple Services Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-protocol-and-state-design-write-api-gateway-with-multiple-services-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write API Gateway with Multiple Services Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-core-implementation-proxy-requests-to-multiple-fixture-services-with-request-tracing",
+                "title": "Proxy requests to multiple fixture services with request tracing",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-validation-and-error-handling-demonstrate-an-invalid-api-gateway-with-multiple-services-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid API Gateway with Multiple Services Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-failure-handling-and-local-load-testing-simulate-upstream-failures",
+                "title": "Simulate upstream failures",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-failure-handling-and-local-load-testing-verify-bounded-timeouts",
+                "title": "Verify bounded timeouts",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-scaling-deployment-and-observability-smoke-test-api-gateway-with-multiple-services-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test API Gateway with Multiple Services in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-documentation-document-the-api-gateway-with-multiple-services-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the API Gateway with Multiple Services Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-api-gateway-with-multiple-services-interview-questions-what-trade-offs-did-you-make-to-proxy-requests-to-multiple-fixture-services-with-request-tracing",
+                "title": "What Trade-Offs Did You Make to proxy requests to multiple fixture services with request tracing?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system",
+        "title": "Inventory Reservation System",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-functional-and-non-functional-requirements-define-reservation-expiry-and-stock-invariants",
+                "title": "Define reservation expiry and stock invariants",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-capacity-and-architecture-estimate-inventory-reservation-system-peak-throughput-and-state-size",
+                "title": "Estimate Inventory Reservation System Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-protocol-and-state-design-write-inventory-reservation-system-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Inventory Reservation System Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-core-implementation-implement-atomic-holds-release-and-checkout",
+                "title": "Implement atomic holds, release and checkout",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-validation-and-error-handling-demonstrate-an-invalid-inventory-reservation-system-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Inventory Reservation System Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-failure-handling-and-local-load-testing-validate-stock-counts-under-concurrent-local-requests",
+                "title": "Validate stock counts under concurrent local requests",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-scaling-deployment-and-observability-smoke-test-inventory-reservation-system-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Inventory Reservation System in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-documentation-document-the-inventory-reservation-system-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Inventory Reservation System Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-inventory-reservation-system-interview-questions-what-trade-offs-did-you-make-to-implement-atomic-holds-release-and-checkout",
+                "title": "What Trade-Offs Did You Make to implement atomic holds, release and checkout?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service",
+        "title": "Search Index Synchronization Service",
+        "type": "project",
+        "category": "distributed-systems",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-functional-and-non-functional-requirements",
+            "title": "Functional and Non-Functional Requirements",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-functional-and-non-functional-requirements-define-indexing-lag-and-document-version-rules",
+                "title": "Define indexing lag and document version rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-capacity-and-architecture",
+            "title": "Capacity and Architecture",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-capacity-and-architecture-estimate-search-index-synchronization-service-peak-throughput-and-state-size",
+                "title": "Estimate Search Index Synchronization Service Peak Throughput and State Size",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-capacity-and-architecture-draw-the-message-flow-and-document-protocol-and-storage-choices",
+                "title": "Draw the Message Flow and Document Protocol and Storage Choices",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-protocol-and-state-design",
+            "title": "Protocol and State Design",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-protocol-and-state-design-write-search-index-synchronization-service-event-contracts-and-specify-ordering-retry-and-idempotency-rules",
+                "title": "Write Search Index Synchronization Service Event Contracts and Specify Ordering, Retry and Idempotency Rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-core-implementation-apply-versioned-update-and-delete-events",
+                "title": "Apply versioned update and delete events",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-validation-and-error-handling",
+            "title": "Validation and Error Handling",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-validation-and-error-handling-demonstrate-an-invalid-search-index-synchronization-service-input-and-verify-a-recoverable-error-without-losing-valid-state",
+                "title": "Demonstrate an Invalid Search Index Synchronization Service Input and Verify a Recoverable Error Without Losing Valid State",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-failure-handling-and-local-load-testing",
+            "title": "Failure Handling and Local Load Testing",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-failure-handling-and-local-load-testing-replay-missed-events",
+                "title": "Replay missed events",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-failure-handling-and-local-load-testing-verify-stale-updates-are-ignored",
+                "title": "Verify stale updates are ignored",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-scaling-deployment-and-observability",
+            "title": "Scaling, Deployment and Observability",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-scaling-deployment-and-observability-smoke-test-search-index-synchronization-service-in-a-production-like-environment-and-measure-throughput-failure-rate-and-recovery-time-with-local-traffic",
+                "title": "Smoke-Test Search Index Synchronization Service in a Production-Like Environment and Measure Throughput, Failure Rate and Recovery Time with Local Traffic",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-documentation-document-the-search-index-synchronization-service-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Search Index Synchronization Service Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-real-time-and-distributed-systems-projects-distributed-systems-projects-search-index-synchronization-service-interview-questions-what-trade-offs-did-you-make-to-apply-versioned-update-and-delete-events",
+                "title": "What Trade-Offs Did You Make to apply versioned update and delete events?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

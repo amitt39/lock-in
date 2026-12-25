@@ -1,0 +1,375 @@
+[
+  {
+    "id": "prep-portfolio-development-planning",
+    "title": "Planning",
+    "topics": [
+      {
+        "id": "prep-portfolio-development-planning-define-target-roles",
+        "title": "Define Target Roles",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-planning-identify-personal-strengths",
+        "title": "Identify Personal Strengths",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-planning-select-featured-projects",
+        "title": "Select Featured Projects",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-planning-define-portfolio-information-architecture",
+        "title": "Define Portfolio Information Architecture",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-planning-choose-a-design-direction",
+        "title": "Choose a Design Direction",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-planning-plan-portfolio-content",
+        "title": "Plan Portfolio Content",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-portfolio-development-implementation",
+    "title": "Implementation",
+    "topics": [
+      {
+        "id": "prep-portfolio-development-implementation-build-a-personal-introduction-section",
+        "title": "Build a Personal Introduction Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-build-an-about-section",
+        "title": "Build an About Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-build-a-skills-section",
+        "title": "Build a Skills Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-build-a-featured-projects-section",
+        "title": "Build a Featured Projects Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-build-individual-project-details",
+        "title": "Build Individual Project Details",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-github-links",
+        "title": "Add GitHub Links",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-live-demo-links",
+        "title": "Add Live Demo Links",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-resume-download",
+        "title": "Add Resume Download",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-contact-information",
+        "title": "Add Contact Information",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-experience-section",
+        "title": "Add Experience Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-education-section",
+        "title": "Add Education Section",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-open-source-contributions",
+        "title": "Add Open Source Contributions",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-implement-responsive-design",
+        "title": "Implement Responsive Design",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-implement-accessible-navigation",
+        "title": "Implement Accessible Navigation",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-configure-seo-metadata",
+        "title": "Configure SEO Metadata",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-add-social-preview-metadata",
+        "title": "Add Social Preview Metadata",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-optimize-performance",
+        "title": "Optimize Performance",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-configure-a-custom-domain",
+        "title": "Configure a Custom Domain",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-implementation-deploy-portfolio",
+        "title": "Deploy Portfolio",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-portfolio-development-project-presentation",
+    "title": "Project Presentation",
+    "topics": [
+      {
+        "id": "prep-portfolio-development-project-presentation-write-problem-statements",
+        "title": "Write Problem Statements",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-explain-personal-contributions",
+        "title": "Explain Personal Contributions",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-highlight-technical-challenges",
+        "title": "Highlight Technical Challenges",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-highlight-engineering-decisions",
+        "title": "Highlight Engineering Decisions",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-include-architecture-diagrams",
+        "title": "Include Architecture Diagrams",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-include-measurable-results-where-available",
+        "title": "Include Measurable Results Where Available",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-describe-lessons-learned",
+        "title": "Describe Lessons Learned",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-project-presentation-document-project-limitations",
+        "title": "Document Project Limitations",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-portfolio-development-common-mistakes",
+    "title": "Common Mistakes",
+    "topics": [
+      {
+        "id": "prep-portfolio-development-common-mistakes-excessive-animations",
+        "title": "Excessive Animations",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-broken-project-links",
+        "title": "Broken Project Links",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-generic-project-descriptions",
+        "title": "Generic Project Descriptions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-listing-technologies-without-demonstrated-experience",
+        "title": "Listing Technologies Without Demonstrated Experience",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-overcrowded-design",
+        "title": "Overcrowded Design",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-poor-mobile-experience",
+        "title": "Poor Mobile Experience",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-common-mistakes-inaccurate-skill-claims",
+        "title": "Inaccurate Skill Claims",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-portfolio-development-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-portfolio-development-final-checklist-professional-introduction",
+        "title": "Professional Introduction",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-three-strong-featured-projects",
+        "title": "Three Strong Featured Projects",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-working-live-demos",
+        "title": "Working Live Demos",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-working-github-links",
+        "title": "Working GitHub Links",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-downloadable-resume",
+        "title": "Downloadable Resume",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-responsive-layout",
+        "title": "Responsive Layout",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-accessible-interface",
+        "title": "Accessible Interface",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-fast-loading",
+        "title": "Fast Loading",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-portfolio-development-final-checklist-correct-contact-details",
+        "title": "Correct Contact Details",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

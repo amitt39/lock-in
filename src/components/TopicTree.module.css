@@ -1,0 +1,202 @@
+.tree {
+  --indent: clamp(1.25rem, 4vw, 1.75rem);
+  --anchor: 9px;
+  --row-inset: 8px;
+  display: grid;
+  flex: 1;
+  min-block-size: 0;
+  align-content: start;
+  overflow-y: auto;
+  padding-block-end: 1rem;
+  /* Size headings first, then share the remaining space between panels. */
+  grid-auto-rows: max-content minmax(auto, max-content);
+}
+
+.subject {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+
+.row {
+  padding-inline: var(--row-inset);
+  border-radius: 8px;
+  text-align: start;
+  transition: background-color 150ms ease;
+}
+
+.row:focus-visible {
+  outline: 1px solid color-mix(in srgb, var(--text) 56%, var(--bg));
+  outline-offset: -1px;
+}
+
+@media (hover: hover) {
+  .row:hover {
+    background-color: var(--tint);
+  }
+}
+
+.chevron {
+  flex: none;
+  color: var(--text-muted);
+  transition: transform 200ms ease-out;
+}
+
+.priorityBadge {
+  flex: none;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background-color: color-mix(in srgb, var(--priority-color) 9%, transparent);
+  color: var(--priority-color);
+  font-size: 0.6875rem;
+  font-weight: var(--weight-medium);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.priorityBadge[data-priority="P0"] { --priority-color: #f87171; }
+.priorityBadge[data-priority="P1"] { --priority-color: #fbbf24; }
+.priorityBadge[data-priority="P2"] { --priority-color: #9ca3af; }
+:global(.light) .priorityBadge[data-priority="P0"] { --priority-color: #a52b2b; }
+:global(.light) .priorityBadge[data-priority="P1"] { --priority-color: #855100; }
+:global(.light) .priorityBadge[data-priority="P2"] { --priority-color: #4b5563; }
+
+.row[aria-expanded="true"] .chevron {
+  transform: rotate(90deg);
+}
+
+.panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 160ms ease-out;
+}
+
+.panel[data-expanded="true"] {
+  grid-template-rows: 1fr;
+  transition-duration: 200ms;
+}
+
+.subject > .panel {
+  min-block-size: 0;
+  transition-property: grid-template-rows, min-block-size;
+}
+
+/* Keep the branch reachable if the headings alone exceed the viewport. */
+.subject > .panel[data-expanded="true"]:has(.subjectBranch) {
+  min-block-size: 1lh;
+}
+
+.branch {
+  min-block-size: 0;
+  overflow: clip;
+  padding-inline-start: var(--indent);
+}
+
+.subjectViewport {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+  overflow: clip;
+}
+
+.subjectViewport::before,
+.subjectViewport::after {
+  position: absolute;
+  inset-inline: 0 var(--scrollbar-width, 0px);
+  block-size: min(32px, 50%);
+  z-index: 1;
+  pointer-events: none;
+  backdrop-filter: blur(5px);
+  mask-image: linear-gradient(var(--fade-direction), #000, rgb(0 0 0 / 55%) 45%, transparent);
+  background: linear-gradient(var(--fade-direction), color-mix(in srgb, var(--bg) 78%, transparent), transparent);
+  opacity: 0;
+  transition: opacity 200ms ease-out;
+  content: "";
+}
+
+.subjectViewport::before {
+  --fade-direction: to bottom;
+  inset-block-start: 0;
+}
+
+.subjectViewport::after {
+  --fade-direction: to top;
+  inset-block-end: 0;
+}
+
+.panel[data-expanded="true"] > .subjectViewport[data-more-above]::before,
+.panel[data-expanded="true"] > .subjectViewport[data-more-below]::after {
+  opacity: 1;
+}
+
+.subjectBranch {
+  min-block-size: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+@supports selector(::-webkit-scrollbar) {
+  .subjectBranch {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  .subjectBranch::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .subjectBranch::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .subjectBranch::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: var(--radius-full);
+  }
+}
+
+.node,
+.rowSlot {
+  position: relative;
+}
+
+.rowSlot {
+  isolation: isolate;
+}
+
+/* Extend past an open branch only when another sibling follows it. */
+.node:not(:last-child)::before,
+.node > .rowSlot::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: calc(var(--row-inset) + var(--anchor) - var(--indent));
+  border-inline-start: 1px solid var(--border);
+  pointer-events: none;
+  content: "";
+}
+
+.node:not(:last-child)::before {
+  inset-block-end: 0;
+}
+
+.node > .rowSlot::before {
+  z-index: 1;
+  block-size: 50%;
+  inline-size: calc(var(--indent) - var(--anchor) - 3px);
+  border-block-end: 1px solid var(--border);
+  border-end-start-radius: 7px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row,
+  .panel,
+  .panel[data-expanded="true"],
+  .chevron,
+  .subjectViewport::before,
+  .subjectViewport::after {
+    transition: none;
+  }
+}

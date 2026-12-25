@@ -1,0 +1,389 @@
+[
+  {
+    "id": "prep-job-search-and-application-strategy-job-search-fundamentals",
+    "title": "Job Search Fundamentals",
+    "topics": [
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-understanding-software-engineering-roles",
+        "title": "Understanding Software Engineering Roles",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-internship-vs-full-time-roles",
+        "title": "Internship vs Full-Time Roles",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-entry-level-job-requirements",
+        "title": "Entry-Level Job Requirements",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-product-based-companies",
+        "title": "Product-Based Companies",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-service-based-companies",
+        "title": "Service-Based Companies",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-startups",
+        "title": "Startups",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-remote-vs-on-site-opportunities",
+        "title": "Remote vs On-Site Opportunities",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-campus-vs-off-campus-recruitment",
+        "title": "Campus vs Off-Campus Recruitment",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-search-fundamentals-understanding-job-descriptions",
+        "title": "Understanding Job Descriptions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-job-search-and-application-strategy-job-platforms",
+    "title": "Job Platforms",
+    "topics": [
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-linkedin-jobs",
+        "title": "LinkedIn Jobs",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-company-career-pages",
+        "title": "Company Career Pages",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-wellfound",
+        "title": "Wellfound",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-indeed",
+        "title": "Indeed",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-naukri",
+        "title": "Naukri",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-internshala",
+        "title": "Internshala",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-unstop",
+        "title": "Unstop",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-hackerrank-hiring-challenges",
+        "title": "HackerRank Hiring Challenges",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-job-platforms-relevant-developer-communities",
+        "title": "Relevant Developer Communities",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-job-search-and-application-strategy-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-define-target-job-roles",
+        "title": "Define Target Job Roles",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-create-a-target-company-list",
+        "title": "Create a Target Company List",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-identify-required-skills",
+        "title": "Identify Required Skills",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-analyze-skill-gaps",
+        "title": "Analyze Skill Gaps",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-create-a-job-application-tracker",
+        "title": "Create a Job Application Tracker",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-create-role-specific-resume-versions",
+        "title": "Create Role-Specific Resume Versions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-prepare-cover-letter-templates",
+        "title": "Prepare Cover Letter Templates",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-prepare-referral-messages",
+        "title": "Prepare Referral Messages",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-prepare-recruiter-messages",
+        "title": "Prepare Recruiter Messages",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-prepare-follow-up-templates",
+        "title": "Prepare Follow-Up Templates",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-track-application-status",
+        "title": "Track Application Status",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-track-interview-dates",
+        "title": "Track Interview Dates",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-track-rejection-reasons",
+        "title": "Track Rejection Reasons",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-practical-tasks-review-application-conversion-rates",
+        "title": "Review Application Conversion Rates",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-job-search-and-application-strategy-application-tracker-fields",
+    "title": "Application Tracker Fields",
+    "topics": [
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-company-name",
+        "title": "Company Name",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-role",
+        "title": "Role",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-job-description-url",
+        "title": "Job Description URL",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-application-date",
+        "title": "Application Date",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-application-source",
+        "title": "Application Source",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-resume-version",
+        "title": "Resume Version",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-referral-status",
+        "title": "Referral Status",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-application-status",
+        "title": "Application Status",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-interview-rounds",
+        "title": "Interview Rounds",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-feedback",
+        "title": "Feedback",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-follow-up-date",
+        "title": "Follow-Up Date",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-application-tracker-fields-final-outcome",
+        "title": "Final Outcome",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-job-search-and-application-strategy-best-practices",
+    "title": "Best Practices",
+    "topics": [
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-apply-to-relevant-opportunities",
+        "title": "Apply to Relevant Opportunities",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-customize-applications",
+        "title": "Customize Applications",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-verify-job-legitimacy",
+        "title": "Verify Job Legitimacy",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-avoid-false-experience-claims",
+        "title": "Avoid False Experience Claims",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-track-applications-consistently",
+        "title": "Track Applications Consistently",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-review-rejections-constructively",
+        "title": "Review Rejections Constructively",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-job-search-and-application-strategy-best-practices-avoid-sharing-sensitive-personal-information-unnecessarily",
+        "title": "Avoid Sharing Sensitive Personal Information Unnecessarily",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

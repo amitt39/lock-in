@@ -1,0 +1,624 @@
+[
+  {
+    "id": "prep-dsa-interview-preparation-revision-checklist",
+    "title": "Revision Checklist",
+    "relatedTopicIds": [
+      "dsa-programming-fundamentals",
+      "dsa-time-and-space-complexity",
+      "dsa-mathematics",
+      "dsa-recursion",
+      "dsa-arrays",
+      "dsa-strings",
+      "dsa-hashing",
+      "dsa-sorting-algorithms",
+      "dsa-binary-search",
+      "dsa-two-pointers",
+      "dsa-sliding-window",
+      "dsa-prefix-sum-and-difference-arrays",
+      "dsa-linked-lists",
+      "dsa-stacks",
+      "dsa-queues-and-deques",
+      "dsa-monotonic-stacks-and-queues",
+      "dsa-bit-manipulation",
+      "dsa-backtracking",
+      "dsa-greedy-algorithms",
+      "dsa-intervals",
+      "dsa-binary-trees",
+      "dsa-binary-search-trees",
+      "dsa-heaps-and-priority-queues",
+      "dsa-tries",
+      "dsa-graphs",
+      "dsa-disjoint-set-union",
+      "dsa-shortest-path-algorithms",
+      "dsa-minimum-spanning-trees",
+      "dsa-dynamic-programming",
+      "dsa-advanced-data-structures",
+      "dsa-advanced-string-algorithms",
+      "dsa-mixed-interview-problems"
+    ],
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-time-and-space-complexity",
+        "title": "Time and Space Complexity",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-arrays",
+        "title": "Arrays",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-strings",
+        "title": "Strings",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-hashing",
+        "title": "Hashing",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-sorting",
+        "title": "Sorting",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-binary-search",
+        "title": "Binary Search",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-two-pointers",
+        "title": "Two Pointers",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-sliding-window",
+        "title": "Sliding Window",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-prefix-sum",
+        "title": "Prefix Sum",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-linked-lists",
+        "title": "Linked Lists",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-stacks",
+        "title": "Stacks",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-queues",
+        "title": "Queues",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-monotonic-structures",
+        "title": "Monotonic Structures",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-recursion",
+        "title": "Recursion",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-backtracking",
+        "title": "Backtracking",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-greedy-algorithms",
+        "title": "Greedy Algorithms",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-intervals",
+        "title": "Intervals",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-trees",
+        "title": "Trees",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-binary-search-trees",
+        "title": "Binary Search Trees",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-heaps",
+        "title": "Heaps",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-tries",
+        "title": "Tries",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-graphs",
+        "title": "Graphs",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-dynamic-programming",
+        "title": "Dynamic Programming",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-revision-checklist-bit-manipulation",
+        "title": "Bit Manipulation",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-dsa-interview-preparation-coding-interview-skills",
+    "title": "Coding Interview Skills",
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-clarifying-problem-requirements",
+        "title": "Clarifying Problem Requirements",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-identifying-constraints",
+        "title": "Identifying Constraints",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-recognizing-problem-patterns",
+        "title": "Recognizing Problem Patterns",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-explaining-brute-force-solutions",
+        "title": "Explaining Brute Force Solutions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-deriving-optimized-solutions",
+        "title": "Deriving Optimized Solutions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-writing-pseudocode",
+        "title": "Writing Pseudocode",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-writing-clean-code",
+        "title": "Writing Clean Code",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-dry-running-solutions",
+        "title": "Dry Running Solutions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-explaining-correctness",
+        "title": "Explaining Correctness",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-calculating-time-complexity",
+        "title": "Calculating Time Complexity",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-calculating-space-complexity",
+        "title": "Calculating Space Complexity",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-testing-boundary-conditions",
+        "title": "Testing Boundary Conditions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-coding-interview-skills-handling-follow-up-questions",
+        "title": "Handling Follow-Up Questions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-dsa-interview-preparation-timed-challenges",
+    "title": "Timed Challenges",
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-an-unseen-easy-problem-in-15-minutes",
+        "title": "Solve an Unseen Easy Problem in 15 Minutes",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 15,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-an-unseen-medium-problem-in-30-minutes",
+        "title": "Solve an Unseen Medium Problem in 30 Minutes",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-an-unseen-hard-problem-in-45-minutes",
+        "title": "Solve an Unseen Hard Problem in 45 Minutes",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-two-problems-in-60-minutes",
+        "title": "Solve Two Problems in 60 Minutes",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-three-problems-in-90-minutes",
+        "title": "Solve Three Problems in 90 Minutes",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 90,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-without-ide-assistance",
+        "title": "Solve Without IDE Assistance",
+        "type": "coding-challenge",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-without-topic-hints",
+        "title": "Solve Without Topic Hints",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-solve-while-explaining-the-approach",
+        "title": "Solve While Explaining the Approach",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-optimize-a-brute-force-solution",
+        "title": "Optimize a Brute Force Solution",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-timed-challenges-review-and-correct-a-flawed-solution",
+        "title": "Review and Correct a Flawed Solution",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-dsa-interview-preparation-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-arrays-and-strings-mock-interview",
+        "title": "Arrays and Strings Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-binary-search-mock-interview",
+        "title": "Binary Search Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-linked-list-mock-interview",
+        "title": "Linked List Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-stack-and-queue-mock-interview",
+        "title": "Stack and Queue Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-tree-mock-interview",
+        "title": "Tree Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-graph-mock-interview",
+        "title": "Graph Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-dynamic-programming-mock-interview",
+        "title": "Dynamic Programming Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-mixed-dsa-mock-interview",
+        "title": "Mixed DSA Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-product-based-company-style-mock-interview",
+        "title": "Product-Based Company Style Mock Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview",
+        "title": "Complete 60-Minute DSA Interview",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-preparation-prepare-a-role-brief-and-timed-prompt-for-complete-60-minute-dsa-interview",
+                "title": "Prepare a Role Brief and Timed Prompt for Complete 60-Minute DSA Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-follow-up-questions-rehearse-follow-ups-from-complete-60-minute-dsa-interview",
+                "title": "Rehearse Follow-Ups from Complete 60-Minute DSA Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-dsa-interview-preparation-mock-interviews-complete-60-minute-dsa-interview-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-dsa-interview-preparation-final-readiness-checklist",
+    "title": "Final Readiness Checklist",
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-recognize-common-patterns-independently",
+        "title": "Recognize Common Patterns Independently",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-explain-brute-force-and-optimized-solutions",
+        "title": "Explain Brute Force and Optimized Solutions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-write-correct-code-without-hints",
+        "title": "Write Correct Code Without Hints",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-analyze-complexity-accurately",
+        "title": "Analyze Complexity Accurately",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-handle-edge-cases",
+        "title": "Handle Edge Cases",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-solve-under-time-constraints",
+        "title": "Solve Under Time Constraints",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-dsa-interview-preparation-final-readiness-checklist-communicate-clearly",
+        "title": "Communicate Clearly",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-dsa-interview-preparation-applied-revision",
+    "title": "Applied Revision",
+    "topics": [
+      {
+        "id": "prep-dsa-interview-preparation-applied-revision-solve-three-unseen-binary-search-problems-in-60-minutes",
+        "title": "Solve Three Unseen Binary Search Problems in 60 Minutes",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "relatedTopicIds": [
+          "dsa-binary-search"
+        ],
+        "topics": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "prep-linkedin-profile-optimization-profile-fundamentals",
+    "title": "Profile Fundamentals",
+    "topics": [
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-professional-profile-photo",
+        "title": "Professional Profile Photo",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-banner",
+        "title": "Banner",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-headline",
+        "title": "Headline",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-about-section",
+        "title": "About Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-experience-section",
+        "title": "Experience Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-education-section",
+        "title": "Education Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-skills-section",
+        "title": "Skills Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-projects-section",
+        "title": "Projects Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-featured-section",
+        "title": "Featured Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-certifications",
+        "title": "Certifications",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-profile-fundamentals-custom-profile-url",
+        "title": "Custom Profile URL",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-linkedin-profile-optimization-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-write-a-role-specific-headline",
+        "title": "Write a Role-Specific Headline",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-write-a-professional-about-section",
+        "title": "Write a Professional About Section",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-add-flagship-projects",
+        "title": "Add Flagship Projects",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-add-portfolio-links",
+        "title": "Add Portfolio Links",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-add-github-links",
+        "title": "Add GitHub Links",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-describe-technical-achievements",
+        "title": "Describe Technical Achievements",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-add-relevant-skills",
+        "title": "Add Relevant Skills",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-review-job-preferences",
+        "title": "Review Job Preferences",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-prepare-a-project-launch-post",
+        "title": "Prepare a Project Launch Post",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-prepare-a-professional-introduction",
+        "title": "Prepare a Professional Introduction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-practical-tasks-prepare-a-recruiter-outreach-message",
+        "title": "Prepare a Recruiter Outreach Message",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-linkedin-profile-optimization-common-mistakes",
+    "title": "Common Mistakes",
+    "topics": [
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-generic-headlines",
+        "title": "Generic Headlines",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-excessive-buzzwords",
+        "title": "Excessive Buzzwords",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-inconsistent-resume-and-linkedin-information",
+        "title": "Inconsistent Resume and LinkedIn Information",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-inflated-experience-claims",
+        "title": "Inflated Experience Claims",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-missing-project-evidence",
+        "title": "Missing Project Evidence",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-common-mistakes-unprofessional-communication",
+        "title": "Unprofessional Communication",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-linkedin-profile-optimization-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-profile-information-complete",
+        "title": "Profile Information Complete",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-resume-and-linkedin-consistent",
+        "title": "Resume and LinkedIn Consistent",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-portfolio-featured",
+        "title": "Portfolio Featured",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-projects-included",
+        "title": "Projects Included",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-skills-relevant",
+        "title": "Skills Relevant",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-linkedin-profile-optimization-final-checklist-contact-information-correct",
+        "title": "Contact Information Correct",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

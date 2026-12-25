@@ -121,8 +121,6 @@ const scheduled = new Set(
 const queues = tracks.dailyTracks.map(({ queueTopicIds }) =>
   queueTopicIds.filter((id) => !scheduled.has(id)).map((id) => topics.get(id)),
 );
-const required = new Set(tracks.dailyTracks.filter((t) => t.required).map((t) => t.id));
-
 // No additional verified problems are supplied. Rotate the original problems
 // by their last scheduled attempt, never labelling a repeat as new practice.
 const lastAttempt = new Map(dsa.initialAttempts.map((a) => [a.problemId, a.order]));
@@ -151,7 +149,7 @@ for (let i = 0; queues.some((queue) => i < queue.length); i++) {
 
 // Reference groups keep the original roadmap and dates navigable. Recommendations
 // below use the order within each track, independently of these boundaries.
-export const curriculumItems = [
+const curriculumItems = [
   ...firstPassDays.flatMap(({ group }) => group),
   ...continuation.flatMap(({ group }) => group),
 ];
@@ -162,15 +160,6 @@ const trackQueues = Object.fromEntries(
   ]),
 );
 const practiceQueue = curriculumItems.filter((item) => item.problemId);
-
-export function isMilestone(item) {
-  return (
-    required.has(item.track) &&
-    (item.stage === "job-first" ||
-      item.kind === "lab" ||
-      (!!item.problemId && item.scheduledDay != null))
-  );
-}
 
 // A studied foundation is enough. A promoted topic must not depend on a
 // deferred block that only appears later in the source order.
@@ -199,13 +188,11 @@ export function roadmap(
   const issued = (review) => assignedReviews.has(review.id) || completed.has(review.id);
 
   const objectives = {};
-  const blocked = new Set();
   for (const [track, queue] of Object.entries(trackQueues)) {
     if (track === "ai" && aiDone) continue;
     objectives[track] = queue.find(
       (item) => pending(item) && readyToStudy(item, completed),
     );
-    if (!objectives[track] && queue.some(pending)) blocked.add(track);
   }
   // A problem has its own slot, separate from DSA concept study. Keep missed
   // repeats on the queue even after another track has advanced past them.
@@ -221,46 +208,15 @@ export function roadmap(
     }
   }
 
-  const items = [];
-  const days = new Map();
-  function addDay(number, group) {
-    const start = items.length;
-    const done = group.reduce((n, item) => n + Number(completed.has(item.id)), 0);
-    days.set(start, { number, start, done, total: group.length });
+  const items = firstPassDays.flatMap(({ group }) => group);
+  for (const entry of continuation) {
+    const group = entry === repeat || issued(entry.review) ? entry.withReview : entry.group;
     items.push(...group);
   }
-  for (const day of firstPassDays) addDay(day.number, day.group);
-  for (const [index, entry] of continuation.entries()) {
-    const group = entry === repeat || issued(entry.review) ? entry.withReview : entry.group;
-    addDay(tracks.initialScheduleDays + index + 1, group);
-  }
 
-  const today = new Set(
-    Object.values(objectives)
-      .filter(Boolean)
-      .map((item) => item.id),
-  );
-  const core = [objectives.fullstack, objectives.dsa, objectives.problem, objectives.ai]
-    .filter(Boolean)
-    .map((item) => items.indexOf(item));
-  const nextIndex = core.length
-    ? Math.min(...core)
-    : items.indexOf(objectives.complementary);
-  const first = nextIndex < 0 ? items.length - 1 : nextIndex;
-  // Independent tracks can be thousands of rows apart. Center a nearby group
-  // or the first recommendation, never an unrelated point between tracks.
-  const last = Math.max(first, ...core.filter((index) => index - first <= 8));
   return {
     items,
-    days,
     objectives,
-    blocked,
-    today,
-    nextIndex,
-    first,
-    last,
-    aiDone,
-    problemDone,
     reviewId: repeat?.review.id,
   };
 }

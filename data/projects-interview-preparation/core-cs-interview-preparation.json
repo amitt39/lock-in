@@ -1,0 +1,540 @@
+[
+  {
+    "id": "prep-core-cs-interview-preparation-revision-groups",
+    "title": "Revision Groups",
+    "relatedTopicIds": [
+      "oop-introduction",
+      "oop-classes-and-objects",
+      "oop-attributes-and-methods",
+      "oop-constructors-and-destructors",
+      "oop-access-modifiers",
+      "oop-encapsulation",
+      "oop-abstraction",
+      "oop-inheritance",
+      "oop-polymorphism",
+      "oop-method-overloading-and-overriding",
+      "oop-abstract-classes-and-interfaces",
+      "oop-static-and-instance-members",
+      "oop-object-relationships",
+      "oop-composition-vs-inheritance",
+      "oop-object-copying-and-cloning",
+      "oop-coupling-and-cohesion",
+      "oop-solid-principles",
+      "oop-interview-questions",
+      "dbms-introduction",
+      "dbms-database-architecture",
+      "dbms-data-models",
+      "dbms-entity-relationship-model",
+      "dbms-relational-model",
+      "dbms-keys-and-constraints",
+      "dbms-relational-algebra",
+      "dbms-functional-dependencies",
+      "dbms-normalization-and-denormalization",
+      "dbms-sql-fundamentals",
+      "dbms-joins-and-subqueries",
+      "dbms-advanced-sql",
+      "dbms-indexing-and-hashing",
+      "dbms-transactions-and-acid-properties",
+      "dbms-concurrency-control",
+      "dbms-isolation-levels",
+      "dbms-deadlocks",
+      "dbms-database-recovery",
+      "dbms-sql-vs-nosql",
+      "dbms-interview-questions",
+      "os-introduction-to-operating-systems",
+      "os-types-of-operating-systems",
+      "os-architecture-and-kernel",
+      "os-system-calls-and-interrupts",
+      "os-processes-and-process-management",
+      "os-threads-and-multithreading",
+      "os-cpu-scheduling",
+      "os-inter-process-communication",
+      "os-process-synchronization",
+      "os-mutexes-semaphores-and-monitors",
+      "os-classical-synchronization-problems",
+      "os-deadlocks",
+      "os-memory-management",
+      "os-paging-and-segmentation",
+      "os-virtual-memory",
+      "os-page-replacement-algorithms",
+      "os-file-systems",
+      "os-disk-management-and-scheduling",
+      "os-io-management",
+      "os-protection-and-security",
+      "os-linux-and-os-internals",
+      "os-interview-questions",
+      "cn-introduction-to-computer-networks",
+      "cn-network-types-and-topologies",
+      "cn-networking-devices",
+      "cn-osi-model",
+      "cn-tcp-ip-model",
+      "cn-physical-layer-and-transmission-media",
+      "cn-data-link-layer",
+      "cn-error-detection-and-correction",
+      "cn-ethernet-and-mac-addressing",
+      "cn-network-layer-and-ip-addressing",
+      "cn-subnetting-and-cidr",
+      "cn-routing-and-routing-protocols",
+      "cn-arp-icmp-and-dhcp",
+      "cn-transport-layer",
+      "cn-tcp-and-udp",
+      "cn-flow-control-and-congestion-control",
+      "cn-application-layer-protocols",
+      "cn-domain-name-system-dns",
+      "cn-http-and-https",
+      "cn-ssl-tls-and-network-security",
+      "cn-sockets-and-network-programming",
+      "cn-proxies-nat-firewalls-and-vpns",
+      "cn-network-performance-and-troubleshooting",
+      "cn-computer-networks-interview-questions"
+    ],
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-revision-groups-oop-rapid-revision",
+        "title": "OOP Rapid Revision",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-revision-groups-dbms-rapid-revision",
+        "title": "DBMS Rapid Revision",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-revision-groups-operating-systems-rapid-revision",
+        "title": "Operating Systems Rapid Revision",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-revision-groups-computer-networks-rapid-revision",
+        "title": "Computer Networks Rapid Revision",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-oop-interview-practice",
+    "title": "OOP Interview Practice",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-the-four-pillars-using-one-example",
+        "title": "Explain the Four Pillars Using One Example",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-abstraction-vs-encapsulation",
+        "title": "Explain Abstraction vs Encapsulation",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-runtime-polymorphism",
+        "title": "Explain Runtime Polymorphism",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-composition-vs-inheritance",
+        "title": "Explain Composition vs Inheritance",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-abstract-classes-vs-interfaces",
+        "title": "Explain Abstract Classes vs Interfaces",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-explain-solid-principles",
+        "title": "Explain SOLID Principles",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-identify-oop-design-mistakes",
+        "title": "Identify OOP Design Mistakes",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-oop-interview-practice-predict-oop-code-output",
+        "title": "Predict OOP Code Output",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-dbms-interview-practice",
+    "title": "DBMS Interview Practice",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-normalization-with-an-example",
+        "title": "Explain Normalization with an Example",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-acid-using-a-bank-transaction",
+        "title": "Explain ACID Using a Bank Transaction",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-indexing",
+        "title": "Explain Indexing",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-isolation-levels",
+        "title": "Explain Isolation Levels",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-database-deadlocks",
+        "title": "Explain Database Deadlocks",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-explain-query-optimization",
+        "title": "Explain Query Optimization",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-solve-sql-join-problems",
+        "title": "Solve SQL Join Problems",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-solve-window-function-problems",
+        "title": "Solve Window Function Problems",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-dbms-interview-practice-design-a-relational-schema",
+        "title": "Design a Relational Schema",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice",
+    "title": "Operating Systems Interview Practice",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-processes-vs-threads",
+        "title": "Explain Processes vs Threads",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-context-switching",
+        "title": "Explain Context Switching",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-cpu-scheduling",
+        "title": "Explain CPU Scheduling",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-mutex-vs-semaphore",
+        "title": "Explain Mutex vs Semaphore",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-deadlocks",
+        "title": "Explain Deadlocks",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-virtual-memory",
+        "title": "Explain Virtual Memory",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-paging",
+        "title": "Explain Paging",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-explain-memory-leaks",
+        "title": "Explain Memory Leaks",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-operating-systems-interview-practice-predict-process-creation-output",
+        "title": "Predict Process Creation Output",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice",
+    "title": "Computer Networks Interview Practice",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-browser-to-server-communication",
+        "title": "Explain Browser-to-Server Communication",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-tcp-handshake",
+        "title": "Explain TCP Handshake",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-tcp-vs-udp",
+        "title": "Explain TCP vs UDP",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-dns-resolution",
+        "title": "Explain DNS Resolution",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-http-vs-https",
+        "title": "Explain HTTP vs HTTPS",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-tls",
+        "title": "Explain TLS",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-explain-proxies-and-load-balancers",
+        "title": "Explain Proxies and Load Balancers",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-computer-networks-interview-practice-diagnose-network-connectivity-problems",
+        "title": "Diagnose Network Connectivity Problems",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-30-minute-oop-interview",
+        "title": "30-Minute OOP Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-30-minute-dbms-interview",
+        "title": "30-Minute DBMS Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-30-minute-operating-systems-interview",
+        "title": "30-Minute Operating Systems Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-30-minute-computer-networks-interview",
+        "title": "30-Minute Computer Networks Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview",
+        "title": "60-Minute Mixed Core CS Interview",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-preparation-prepare-a-role-brief-and-timed-prompt-for-60-minute-mixed-core-cs-interview",
+                "title": "Prepare a Role Brief and Timed Prompt for 60-Minute Mixed Core CS Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-follow-up-questions-rehearse-follow-ups-from-60-minute-mixed-core-cs-interview",
+                "title": "Rehearse Follow-Ups from 60-Minute Mixed Core CS Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-core-cs-interview-preparation-mock-interviews-60-minute-mixed-core-cs-interview-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-sql-and-database-practical-interview",
+        "title": "SQL and Database Practical Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-core-cs-interview-preparation-mock-interviews-rapid-fire-core-cs-interview",
+        "title": "Rapid-Fire Core CS Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 15,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-core-cs-interview-preparation-applied-revision",
+    "title": "Applied Revision",
+    "topics": [
+      {
+        "id": "prep-core-cs-interview-preparation-applied-revision-explain-transaction-isolation-using-a-booking-system",
+        "title": "Explain Transaction Isolation Using a Booking System",
+        "type": "revision",
+        "priority": "P0",
+        "relatedTopicIds": [
+          "dbms-isolation-levels"
+        ],
+        "topics": []
+      }
+    ]
+  }
+]

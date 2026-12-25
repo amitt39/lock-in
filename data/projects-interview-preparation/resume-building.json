@@ -1,0 +1,451 @@
+[
+  {
+    "id": "prep-resume-building-resume-fundamentals",
+    "title": "Resume Fundamentals",
+    "topics": [
+      {
+        "id": "prep-resume-building-resume-fundamentals-purpose-of-a-technical-resume",
+        "title": "Purpose of a Technical Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-recruiter-screening",
+        "title": "Recruiter Screening",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-ats-fundamentals",
+        "title": "ATS Fundamentals",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-resume-length",
+        "title": "Resume Length",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-resume-structure",
+        "title": "Resume Structure",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-readable-typography",
+        "title": "Readable Typography",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-section-ordering",
+        "title": "Section Ordering",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-fundamentals-role-specific-positioning",
+        "title": "Role-Specific Positioning",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-resume-building-resume-sections",
+    "title": "Resume Sections",
+    "topics": [
+      {
+        "id": "prep-resume-building-resume-sections-contact-information",
+        "title": "Contact Information",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-professional-summary-where-useful",
+        "title": "Professional Summary Where Useful",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-technical-skills",
+        "title": "Technical Skills",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-work-experience",
+        "title": "Work Experience",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-internships",
+        "title": "Internships",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-projects",
+        "title": "Projects",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-education",
+        "title": "Education",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-certifications",
+        "title": "Certifications",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-achievements",
+        "title": "Achievements",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-open-source-contributions",
+        "title": "Open Source Contributions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-sections-relevant-links",
+        "title": "Relevant Links",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-resume-building-resume-writing",
+    "title": "Resume Writing",
+    "topics": [
+      {
+        "id": "prep-resume-building-resume-writing-action-verbs",
+        "title": "Action Verbs",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-achievement-based-bullet-points",
+        "title": "Achievement-Based Bullet Points",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-problem-action-result-framework",
+        "title": "Problem-Action-Result Framework",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-quantifying-engineering-impact",
+        "title": "Quantifying Engineering Impact",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-describing-technical-decisions",
+        "title": "Describing Technical Decisions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-describing-individual-contributions",
+        "title": "Describing Individual Contributions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-highlighting-project-complexity",
+        "title": "Highlighting Project Complexity",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-demonstrating-ownership",
+        "title": "Demonstrating Ownership",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-resume-writing-describing-team-contributions",
+        "title": "Describing Team Contributions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-resume-building-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-resume-building-practical-tasks-create-a-master-resume",
+        "title": "Create a Master Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-create-a-one-page-fresher-resume",
+        "title": "Create a One-Page Fresher Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-create-a-frontend-resume",
+        "title": "Create a Frontend Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-create-a-backend-resume",
+        "title": "Create a Backend Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-create-a-full-stack-resume",
+        "title": "Create a Full-Stack Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-create-an-ai-engineering-resume",
+        "title": "Create an AI Engineering Resume",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-write-project-bullet-points",
+        "title": "Write Project Bullet Points",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-tailor-resume-to-a-job-description",
+        "title": "Tailor Resume to a Job Description",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-review-keyword-relevance",
+        "title": "Review Keyword Relevance",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-review-resume-readability",
+        "title": "Review Resume Readability",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-verify-all-technical-claims",
+        "title": "Verify All Technical Claims",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-test-pdf-text-extraction",
+        "title": "Test PDF Text Extraction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-practical-tasks-review-resume-with-a-peer",
+        "title": "Review Resume with a Peer",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-resume-building-common-mistakes",
+    "title": "Common Mistakes",
+    "topics": [
+      {
+        "id": "prep-resume-building-common-mistakes-fabricated-metrics",
+        "title": "Fabricated Metrics",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-exaggerated-skills",
+        "title": "Exaggerated Skills",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-generic-objectives",
+        "title": "Generic Objectives",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-unnecessary-personal-information",
+        "title": "Unnecessary Personal Information",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-unclear-project-contributions",
+        "title": "Unclear Project Contributions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-keyword-stuffing",
+        "title": "Keyword Stuffing",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-excessive-formatting",
+        "title": "Excessive Formatting",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-spelling-and-grammar-errors",
+        "title": "Spelling and Grammar Errors",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-common-mistakes-broken-links",
+        "title": "Broken Links",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-resume-building-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-resume-building-final-checklist-contact-information-verified",
+        "title": "Contact Information Verified",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-relevant-skills-included",
+        "title": "Relevant Skills Included",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-strongest-projects-featured",
+        "title": "Strongest Projects Featured",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-every-claim-defensible",
+        "title": "Every Claim Defensible",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-metrics-supported-by-evidence",
+        "title": "Metrics Supported by Evidence",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-formatting-consistent",
+        "title": "Formatting Consistent",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-pdf-readable",
+        "title": "PDF Readable",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-links-working",
+        "title": "Links Working",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-resume-building-final-checklist-resume-tailored-to-target-role",
+        "title": "Resume Tailored to Target Role",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

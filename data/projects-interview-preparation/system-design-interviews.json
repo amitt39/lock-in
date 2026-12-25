@@ -1,0 +1,590 @@
+[
+  {
+    "id": "prep-system-design-interviews-revision-checklist",
+    "title": "Revision Checklist",
+    "topics": [
+      {
+        "id": "prep-system-design-interviews-revision-checklist-requirement-clarification",
+        "title": "Requirement Clarification",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-capacity-estimation",
+        "title": "Capacity Estimation",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-api-design",
+        "title": "API Design",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-database-selection",
+        "title": "Database Selection",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-database-scaling",
+        "title": "Database Scaling",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-replication",
+        "title": "Replication",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-sharding",
+        "title": "Sharding",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-caching",
+        "title": "Caching",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-load-balancing",
+        "title": "Load Balancing",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-message-queues",
+        "title": "Message Queues",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-distributed-consistency",
+        "title": "Distributed Consistency",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-rate-limiting",
+        "title": "Rate Limiting",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-idempotency",
+        "title": "Idempotency",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-fault-tolerance",
+        "title": "Fault Tolerance",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-security",
+        "title": "Security",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-revision-checklist-monitoring",
+        "title": "Monitoring",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-system-design-interviews-interview-execution",
+    "title": "Interview Execution",
+    "topics": [
+      {
+        "id": "prep-system-design-interviews-interview-execution-clarify-scope",
+        "title": "Clarify Scope",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-establish-assumptions",
+        "title": "Establish Assumptions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-estimate-dau-and-qps",
+        "title": "Estimate DAU and QPS",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-estimate-storage",
+        "title": "Estimate Storage",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-estimate-bandwidth",
+        "title": "Estimate Bandwidth",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-define-core-apis",
+        "title": "Define Core APIs",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-define-data-models",
+        "title": "Define Data Models",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-draw-high-level-architecture",
+        "title": "Draw High-Level Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-explain-critical-request-flows",
+        "title": "Explain Critical Request Flows",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-identify-bottlenecks",
+        "title": "Identify Bottlenecks",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-deep-dive-into-key-components",
+        "title": "Deep Dive into Key Components",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-address-failure-scenarios",
+        "title": "Address Failure Scenarios",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-explain-trade-offs",
+        "title": "Explain Trade-Offs",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-interview-execution-summarize-design",
+        "title": "Summarize Design",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-system-design-interviews-timed-design-exercises",
+    "title": "Timed Design Exercises",
+    "topics": [
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-url-shortener",
+        "title": "URL Shortener",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-pastebin",
+        "title": "Pastebin",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-rate-limiter",
+        "title": "Rate Limiter",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-notification-system",
+        "title": "Notification System",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-chat-application",
+        "title": "Chat Application",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-instagram",
+        "title": "Instagram",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-youtube",
+        "title": "YouTube",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-twitter-x",
+        "title": "Twitter/X",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-e-commerce-platform",
+        "title": "E-Commerce Platform",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-food-delivery-platform",
+        "title": "Food Delivery Platform",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-uber",
+        "title": "Uber",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-payment-gateway",
+        "title": "Payment Gateway",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-bookmyshow",
+        "title": "BookMyShow",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-dropbox",
+        "title": "Dropbox",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-distributed-cache",
+        "title": "Distributed Cache",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-search-autocomplete",
+        "title": "Search Autocomplete",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-timed-design-exercises-ai-chat-application",
+        "title": "AI Chat Application",
+        "type": "assessment",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-system-design-interviews-follow-up-scenarios",
+    "title": "Follow-Up Scenarios",
+    "topics": [
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-increase-traffic-tenfold",
+        "title": "Increase Traffic Tenfold",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-handle-a-database-failure",
+        "title": "Handle a Database Failure",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-handle-a-regional-outage",
+        "title": "Handle a Regional Outage",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-handle-a-celebrity-hot-key",
+        "title": "Handle a Celebrity Hot Key",
+        "type": "practical-task",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-prevent-duplicate-transactions",
+        "title": "Prevent Duplicate Transactions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-reduce-infrastructure-costs",
+        "title": "Reduce Infrastructure Costs",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-handle-unavailable-external-services",
+        "title": "Handle Unavailable External Services",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-improve-p99-latency",
+        "title": "Improve P99 Latency",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-introduce-multi-region-support",
+        "title": "Introduce Multi-Region Support",
+        "type": "practical-task",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-follow-up-scenarios-improve-data-consistency",
+        "title": "Improve Data Consistency",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-system-design-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-system-design-interviews-mock-interviews-30-minute-beginner-system-design-interview",
+        "title": "30-Minute Beginner System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-45-minute-system-design-interview",
+        "title": "45-Minute System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview",
+        "title": "60-Minute Advanced System Design Interview",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-preparation-prepare-a-role-brief-and-timed-prompt-for-60-minute-advanced-system-design-interview",
+                "title": "Prepare a Role Brief and Timed Prompt for 60-Minute Advanced System Design Interview",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-follow-up-questions-rehearse-follow-ups-from-60-minute-advanced-system-design-interview",
+                "title": "Rehearse Follow-Ups from 60-Minute Advanced System Design Interview",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-system-design-interviews-mock-interviews-60-minute-advanced-system-design-interview-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-read-heavy-system-design-interview",
+        "title": "Read-Heavy System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-write-heavy-system-design-interview",
+        "title": "Write-Heavy System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-real-time-system-design-interview",
+        "title": "Real-Time System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-ai-system-design-interview",
+        "title": "AI System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-system-design-interviews-mock-interviews-architecture-follow-up-interview",
+        "title": "Architecture Follow-Up Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      }
+    ]
+  }
+]

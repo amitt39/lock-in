@@ -1,0 +1,368 @@
+[
+  {
+    "id": "prep-open-source-contributions-concepts",
+    "title": "Concepts",
+    "topics": [
+      {
+        "id": "prep-open-source-contributions-concepts-open-source-fundamentals",
+        "title": "Open Source Fundamentals",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-open-source-licenses",
+        "title": "Open Source Licenses",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-repository-structure",
+        "title": "Repository Structure",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-contribution-guidelines",
+        "title": "Contribution Guidelines",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-code-of-conduct",
+        "title": "Code of Conduct",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-maintainer-responsibilities",
+        "title": "Maintainer Responsibilities",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-forking",
+        "title": "Forking",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-upstream-remotes",
+        "title": "Upstream Remotes",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-issues",
+        "title": "Issues",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-pull-requests",
+        "title": "Pull Requests",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-code-reviews",
+        "title": "Code Reviews",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-continuous-integration",
+        "title": "Continuous Integration",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-concepts-release-management",
+        "title": "Release Management",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-open-source-contributions-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-open-source-contributions-practical-tasks-identify-relevant-open-source-projects",
+        "title": "Identify Relevant Open Source Projects",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-read-a-contributing-file",
+        "title": "Read a CONTRIBUTING File",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-understand-repository-architecture",
+        "title": "Understand Repository Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-set-up-a-project-locally",
+        "title": "Set Up a Project Locally",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-run-existing-tests",
+        "title": "Run Existing Tests",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-identify-beginner-friendly-issues",
+        "title": "Identify Beginner-Friendly Issues",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-reproduce-a-documented-bug",
+        "title": "Reproduce a Documented Bug",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-improve-documentation",
+        "title": "Improve Documentation",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-add-missing-test-coverage",
+        "title": "Add Missing Test Coverage",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-fix-a-small-bug",
+        "title": "Fix a Small Bug",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-implement-a-small-feature",
+        "title": "Implement a Small Feature",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-create-a-focused-branch",
+        "title": "Create a Focused Branch",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-prepare-a-pull-request-description",
+        "title": "Prepare a Pull Request Description",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-review-maintainer-feedback",
+        "title": "Review Maintainer Feedback",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-update-a-contribution-after-review",
+        "title": "Update a Contribution After Review",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-practical-tasks-document-lessons-learned",
+        "title": "Document Lessons Learned",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-open-source-contributions-contribution-milestones",
+    "title": "Contribution Milestones",
+    "topics": [
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-documentation-contribution",
+        "title": "First Documentation Contribution",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-test-contribution",
+        "title": "First Test Contribution",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-bug-fix",
+        "title": "First Bug Fix",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-feature-contribution",
+        "title": "First Feature Contribution",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-merged-pull-request",
+        "title": "First Merged Pull Request",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-contribution-to-an-unfamiliar-codebase",
+        "title": "First Contribution to an Unfamiliar Codebase",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-contribution-milestones-first-substantial-open-source-contribution",
+        "title": "First Substantial Open Source Contribution",
+        "type": "practical-task",
+        "priority": "P2",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-open-source-contributions-best-practices",
+    "title": "Best Practices",
+    "topics": [
+      {
+        "id": "prep-open-source-contributions-best-practices-read-contribution-guidelines",
+        "title": "Read Contribution Guidelines",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-avoid-unrequested-large-refactoring",
+        "title": "Avoid Unrequested Large Refactoring",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-keep-contributions-focused",
+        "title": "Keep Contributions Focused",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-communicate-respectfully",
+        "title": "Communicate Respectfully",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-explain-changes-clearly",
+        "title": "Explain Changes Clearly",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-include-tests-where-appropriate",
+        "title": "Include Tests Where Appropriate",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-best-practices-avoid-low-quality-contribution-spam",
+        "title": "Avoid Low-Quality Contribution Spam",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-open-source-contributions-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-open-source-contributions-interview-questions-explain-your-open-source-contributions",
+        "title": "Explain Your Open Source Contributions",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-interview-questions-how-did-you-understand-an-unfamiliar-codebase",
+        "title": "How Did You Understand an Unfamiliar Codebase?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-interview-questions-what-problem-did-your-contribution-solve",
+        "title": "What Problem Did Your Contribution Solve?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-interview-questions-how-did-you-handle-code-review-feedback",
+        "title": "How Did You Handle Code Review Feedback?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-open-source-contributions-interview-questions-how-did-you-verify-your-changes",
+        "title": "How Did You Verify Your Changes?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  }
+]

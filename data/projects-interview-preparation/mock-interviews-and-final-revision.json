@@ -1,0 +1,2728 @@
+[
+  {
+    "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews",
+    "title": "Technical Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-javascript-fundamentals-mock",
+        "title": "JavaScript Fundamentals Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-advanced-javascript-mock",
+        "title": "Advanced JavaScript Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-typescript-mock",
+        "title": "TypeScript Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-react-mock",
+        "title": "React Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-next-js-mock",
+        "title": "Next.js Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-node-js-mock",
+        "title": "Node.js Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-backend-api-mock",
+        "title": "Backend API Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-database-mock",
+        "title": "Database Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-sql-coding-mock",
+        "title": "SQL Coding Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-full-stack-technical-mock",
+        "title": "Full-Stack Technical Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-ai-fundamentals-mock",
+        "title": "AI Fundamentals Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-llm-and-rag-mock",
+        "title": "LLM and RAG Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-ai-agent-mock",
+        "title": "AI Agent Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-technical-mock-interviews-ai-engineering-mock",
+        "title": "AI Engineering Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews",
+    "title": "Core CS Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews-oop-mock",
+        "title": "OOP Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews-dbms-mock",
+        "title": "DBMS Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews-operating-systems-mock",
+        "title": "Operating Systems Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews-computer-networks-mock",
+        "title": "Computer Networks Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-core-cs-mock-interviews-mixed-core-cs-rapid-fire-mock",
+        "title": "Mixed Core CS Rapid-Fire Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 15,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews",
+    "title": "DSA Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-easy-dsa-mock",
+        "title": "Easy DSA Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-medium-dsa-mock",
+        "title": "Medium DSA Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-hard-dsa-mock",
+        "title": "Hard DSA Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-arrays-and-strings-mock",
+        "title": "Arrays and Strings Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-linked-list-and-stack-mock",
+        "title": "Linked List and Stack Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-trees-and-graphs-mock",
+        "title": "Trees and Graphs Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-dynamic-programming-mock",
+        "title": "Dynamic Programming Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-unseen-mixed-problem-mock",
+        "title": "Unseen Mixed Problem Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-two-problem-timed-mock",
+        "title": "Two-Problem Timed Mock",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation",
+        "title": "Complete DSA Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-complete-dsa-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Complete DSA Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-follow-up-questions-rehearse-follow-ups-from-complete-dsa-interview-simulation",
+                "title": "Rehearse Follow-Ups from Complete DSA Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-dsa-mock-interviews-complete-dsa-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-design-mock-interviews",
+    "title": "Design Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-object-oriented-design-mock",
+        "title": "Object-Oriented Design Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-low-level-design-mock",
+        "title": "Low-Level Design Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-machine-coding-mock",
+        "title": "Machine Coding Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 90,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-system-design-mock",
+        "title": "System Design Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-ai-system-design-mock",
+        "title": "AI System Design Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-design-mock-interviews-architecture-trade-off-mock",
+        "title": "Architecture Trade-Off Mock",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews",
+    "title": "Non-Technical Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-resume-walkthrough",
+        "title": "Resume Walkthrough",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-project-based-interview",
+        "title": "Project-Based Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-behavioural-interview",
+        "title": "Behavioural Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-hr-interview",
+        "title": "HR Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-hiring-manager-interview",
+        "title": "Hiring Manager Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-company-specific-interview",
+        "title": "Company-Specific Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation",
+        "title": "Salary Negotiation Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-salary-negotiation-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Salary Negotiation Simulation",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P2",
+                "durationMinutes": 45,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-follow-up-questions-rehearse-follow-ups-from-salary-negotiation-simulation",
+                "title": "Rehearse Follow-Ups from Salary Negotiation Simulation",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-non-technical-mock-interviews-salary-negotiation-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations",
+    "title": "Complete Interview Simulations",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation",
+        "title": "Frontend Developer Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-frontend-developer-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Frontend Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-the-frontend-developer-technical-round",
+                "title": "Complete the Frontend Developer Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-follow-up-questions-rehearse-follow-ups-from-frontend-developer-interview-simulation",
+                "title": "Rehearse Follow-Ups from Frontend Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-frontend-developer-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation",
+        "title": "Backend Developer Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-backend-developer-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Backend Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-the-backend-developer-technical-round",
+                "title": "Complete the Backend Developer Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-follow-up-questions-rehearse-follow-ups-from-backend-developer-interview-simulation",
+                "title": "Rehearse Follow-Ups from Backend Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-backend-developer-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation",
+        "title": "Full-Stack Developer Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-full-stack-developer-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Full-Stack Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-the-full-stack-developer-technical-round",
+                "title": "Complete the Full-Stack Developer Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-follow-up-questions-rehearse-follow-ups-from-full-stack-developer-interview-simulation",
+                "title": "Rehearse Follow-Ups from Full-Stack Developer Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-full-stack-developer-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation",
+        "title": "AI Engineer Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-ai-engineer-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for AI Engineer Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-the-ai-engineer-technical-round",
+                "title": "Complete the AI Engineer Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-follow-up-questions-rehearse-follow-ups-from-ai-engineer-interview-simulation",
+                "title": "Rehearse Follow-Ups from AI Engineer Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-ai-engineer-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation",
+        "title": "Software Development Engineer Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-software-development-engineer-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Software Development Engineer Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-the-software-development-engineer-technical-round",
+                "title": "Complete the Software Development Engineer Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-follow-up-questions-rehearse-follow-ups-from-software-development-engineer-interview-simulation",
+                "title": "Rehearse Follow-Ups from Software Development Engineer Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-software-development-engineer-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation",
+        "title": "Internship Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-internship-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Internship Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-the-internship-technical-round",
+                "title": "Complete the Internship Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-follow-up-questions-rehearse-follow-ups-from-internship-interview-simulation",
+                "title": "Rehearse Follow-Ups from Internship Interview Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-internship-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation",
+        "title": "Campus Placement Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-campus-placement-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Campus Placement Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-the-campus-placement-simulation-technical-round",
+                "title": "Complete the Campus Placement Simulation Technical Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P0",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-follow-up-questions-rehearse-follow-ups-from-campus-placement-simulation",
+                "title": "Rehearse Follow-Ups from Campus Placement Simulation",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-campus-placement-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation",
+        "title": "Startup Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-startup-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Startup Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-the-startup-technical-round",
+                "title": "Complete the Startup Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-follow-up-questions-rehearse-follow-ups-from-startup-interview-simulation",
+                "title": "Rehearse Follow-Ups from Startup Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-startup-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation",
+        "title": "Service-Based Company Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-service-based-company-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Service-Based Company Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-the-service-based-company-technical-round",
+                "title": "Complete the Service-Based Company Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-follow-up-questions-rehearse-follow-ups-from-service-based-company-interview-simulation",
+                "title": "Rehearse Follow-Ups from Service-Based Company Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-service-based-company-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation",
+        "title": "Product-Based Company Interview Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-product-based-company-interview-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Product-Based Company Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-practise-resume-screening",
+                "title": "Practise Resume Screening",
+                "type": "career-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-timed-online-assessment",
+                "title": "Complete a Timed Online Assessment",
+                "type": "assessment",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-dsa-coding-round",
+                "title": "Complete a DSA Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 60,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-core-cs-technical-round",
+                "title": "Complete a Core CS Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-the-product-based-company-technical-round",
+                "title": "Complete the Product-Based Company Technical Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-role-specific-machine-coding-round",
+                "title": "Complete a Role-Specific Machine Coding Round",
+                "type": "coding-challenge",
+                "priority": "P1",
+                "durationMinutes": 90,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-role-specific-design-round",
+                "title": "Complete a Role-Specific Design Round",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-present-a-project-deep-dive",
+                "title": "Present a Project Deep Dive",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-a-behavioural-round",
+                "title": "Complete a Behavioural Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              },
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-interview-session-complete-an-hr-round",
+                "title": "Complete an HR Round",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 30,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-follow-up-questions-rehearse-follow-ups-from-product-based-company-interview-simulation",
+                "title": "Rehearse Follow-Ups from Product-Based Company Interview Simulation",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-self-evaluation-complete-the-performance-review",
+                "title": "Complete the Performance Review",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-mock-interviews-and-final-revision-complete-interview-simulations-product-based-company-interview-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation",
+    "title": "Mock Interview Evaluation",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-technical-accuracy",
+        "title": "Technical Accuracy",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-problem-understanding",
+        "title": "Problem Understanding",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-requirement-clarification",
+        "title": "Requirement Clarification",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-approach-selection",
+        "title": "Approach Selection",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-coding-correctness",
+        "title": "Coding Correctness",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-code-quality",
+        "title": "Code Quality",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-time-management",
+        "title": "Time Management",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-communication",
+        "title": "Communication",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-complexity-analysis",
+        "title": "Complexity Analysis",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-edge-case-handling",
+        "title": "Edge Case Handling",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-design-quality",
+        "title": "Design Quality",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-trade-off-explanation",
+        "title": "Trade-Off Explanation",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-confidence",
+        "title": "Confidence",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-mock-interview-evaluation-ability-to-handle-follow-up-questions",
+        "title": "Ability to Handle Follow-Up Questions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-post-interview-review",
+    "title": "Post-Interview Review",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-record-questions-asked",
+        "title": "Record Questions Asked",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-record-incorrect-answers",
+        "title": "Record Incorrect Answers",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-record-partially-correct-answers",
+        "title": "Record Partially Correct Answers",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-identify-missing-concepts",
+        "title": "Identify Missing Concepts",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-identify-communication-problems",
+        "title": "Identify Communication Problems",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-identify-time-management-problems",
+        "title": "Identify Time Management Problems",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-identify-weak-dsa-patterns",
+        "title": "Identify Weak DSA Patterns",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-identify-weak-technical-subjects",
+        "title": "Identify Weak Technical Subjects",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-schedule-targeted-revision",
+        "title": "Schedule Targeted Revision",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-repeat-failed-questions",
+        "title": "Repeat Failed Questions",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-post-interview-review-conduct-a-follow-up-mock-interview",
+        "title": "Conduct a Follow-Up Mock Interview",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan",
+    "title": "30-Day Revision Plan",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-review-must-know-technical-topics",
+        "title": "Review Must Know Technical Topics",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-revise-essential-dsa-patterns",
+        "title": "Revise Essential DSA Patterns",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-revise-core-cs-fundamentals",
+        "title": "Revise Core CS Fundamentals",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-revise-full-stack-concepts",
+        "title": "Revise Full-Stack Concepts",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-revise-ai-engineering-fundamentals",
+        "title": "Revise AI Engineering Fundamentals",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-practise-machine-coding",
+        "title": "Practise Machine Coding",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-practise-lld",
+        "title": "Practise LLD",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-practise-system-design",
+        "title": "Practise System Design",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-review-portfolio-projects",
+        "title": "Review Portfolio Projects",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-conduct-weekly-mock-interviews",
+        "title": "Conduct Weekly Mock Interviews",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-30-day-revision-plan-review-weak-topics",
+        "title": "Review Weak Topics",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan",
+    "title": "14-Day Revision Plan",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-revise-high-priority-dsa-problems",
+        "title": "Revise High-Priority DSA Problems",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-revise-frequently-relevant-technical-questions",
+        "title": "Revise Frequently Relevant Technical Questions",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-practise-sql-queries",
+        "title": "Practise SQL Queries",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-revise-oop-dbms-os-and-networks",
+        "title": "Revise OOP, DBMS, OS and Networks",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-practise-role-specific-coding-challenges",
+        "title": "Practise Role-Specific Coding Challenges",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-review-project-architecture",
+        "title": "Review Project Architecture",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-conduct-full-interview-simulations",
+        "title": "Conduct Full Interview Simulations",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-14-day-revision-plan-review-repeated-mistakes",
+        "title": "Review Repeated Mistakes",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan",
+    "title": "7-Day Revision Plan",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-revise-must-know-topics",
+        "title": "Revise Must Know Topics",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-revise-previously-failed-questions",
+        "title": "Revise Previously Failed Questions",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-revise-important-dsa-patterns",
+        "title": "Revise Important DSA Patterns",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-review-project-explanations",
+        "title": "Review Project Explanations",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-practise-technical-introductions",
+        "title": "Practise Technical Introductions",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-research-target-company",
+        "title": "Research Target Company",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-conduct-two-mock-interviews",
+        "title": "Conduct Two Mock Interviews",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-7-day-revision-plan-review-resume",
+        "title": "Review Resume",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist",
+    "title": "24-Hour Interview Checklist",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-job-description",
+        "title": "Review Job Description",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-company-information",
+        "title": "Review Company Information",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-resume",
+        "title": "Review Resume",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-flagship-projects",
+        "title": "Review Flagship Projects",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-important-technical-concepts",
+        "title": "Review Important Technical Concepts",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-common-dsa-patterns",
+        "title": "Review Common DSA Patterns",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-review-personal-star-stories",
+        "title": "Review Personal STAR Stories",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-prepare-questions-for-interviewers",
+        "title": "Prepare Questions for Interviewers",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-verify-interview-time",
+        "title": "Verify Interview Time",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-verify-meeting-link",
+        "title": "Verify Meeting Link",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-test-microphone-and-camera",
+        "title": "Test Microphone and Camera",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-test-internet-connection",
+        "title": "Test Internet Connection",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-prepare-coding-environment",
+        "title": "Prepare Coding Environment",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-prepare-required-documents",
+        "title": "Prepare Required Documents",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-24-hour-interview-checklist-get-adequate-rest",
+        "title": "Get Adequate Rest",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist",
+    "title": "Final Job Readiness Checklist",
+    "topics": [
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-professional-resume-ready",
+        "title": "Professional Resume Ready",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-github-profile-ready",
+        "title": "GitHub Profile Ready",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-linkedin-profile-ready",
+        "title": "LinkedIn Profile Ready",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-portfolio-deployed",
+        "title": "Portfolio Deployed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-flagship-projects-completed",
+        "title": "Flagship Projects Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-project-documentation-completed",
+        "title": "Project Documentation Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-project-demonstrations-working",
+        "title": "Project Demonstrations Working",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-core-cs-revision-completed",
+        "title": "Core CS Revision Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-dsa-interview-practice-completed",
+        "title": "DSA Interview Practice Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-technical-interview-practice-completed",
+        "title": "Technical Interview Practice Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-machine-coding-practice-completed",
+        "title": "Machine Coding Practice Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-system-design-practice-completed",
+        "title": "System Design Practice Completed",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-lld-practice-completed",
+        "title": "LLD Practice Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-ai-interview-practice-completed-where-relevant",
+        "title": "AI Interview Practice Completed Where Relevant",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-behavioural-answers-prepared",
+        "title": "Behavioural Answers Prepared",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-mock-interviews-completed",
+        "title": "Mock Interviews Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-weak-topics-reviewed",
+        "title": "Weak Topics Reviewed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-job-application-tracker-prepared",
+        "title": "Job Application Tracker Prepared",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-mock-interviews-and-final-revision-final-job-readiness-checklist-ready-to-apply",
+        "title": "Ready to Apply",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

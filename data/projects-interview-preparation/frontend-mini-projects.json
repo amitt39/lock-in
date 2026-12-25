@@ -1,0 +1,4244 @@
+[
+  {
+    "id": "prep-frontend-mini-projects-beginner-projects",
+    "title": "Beginner Projects",
+    "topics": [
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website",
+        "title": "Personal Portfolio Website",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-requirements-design-a-project-gallery-and-contact-section",
+                "title": "Design a project gallery and contact section",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-core-implementation-build-responsive-case-study-cards",
+                "title": "Build responsive case-study cards",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-testing-test-navigation-using-only-the-keyboard",
+                "title": "Test navigation using only the keyboard",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-documentation-document-the-personal-portfolio-website-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Personal Portfolio Website Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-personal-portfolio-website-interview-questions-what-trade-offs-did-you-make-to-build-responsive-case-study-cards",
+                "title": "What Trade-Offs Did You Make to build responsive case-study cards?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page",
+        "title": "Responsive Landing Page",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-requirements-map-the-primary-call-to-action",
+                "title": "Map the primary call to action",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-core-implementation-build-a-hero-features-and-signup-section",
+                "title": "Build a hero, features and signup section",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-testing-check-mobile-typography-and-layout",
+                "title": "Check mobile typography and layout",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-responsive-landing-page-interview-questions-what-trade-offs-did-you-make-to-build-a-hero-features-and-signup-section",
+                "title": "What Trade-Offs Did You Make to build a hero, features and signup section?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-calculator",
+        "title": "Calculator",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-calculator-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-calculator-requirements-define-valid-arithmetic-operations",
+                "title": "Define valid arithmetic operations",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-calculator-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-calculator-core-implementation-build-keypad-and-calculation-state",
+                "title": "Build keypad and calculation state",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-calculator-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-calculator-testing-test-decimal-inputs-and-division-by-zero",
+                "title": "Test decimal inputs and division by zero",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-calculator-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-calculator-interview-questions-what-trade-offs-did-you-make-to-build-keypad-and-calculation-state",
+                "title": "What Trade-Offs Did You Make to build keypad and calculation state?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-digital-clock",
+        "title": "Digital Clock",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-requirements-choose-local-and-24-hour-display-formats",
+                "title": "Choose local and 24-hour display formats",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-core-implementation-update-the-clock-on-second-boundaries",
+                "title": "Update the clock on second boundaries",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-testing-check-changes-after-a-hidden-tab-resumes",
+                "title": "Check changes after a hidden tab resumes",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-digital-clock-interview-questions-what-trade-offs-did-you-make-to-update-the-clock-on-second-boundaries",
+                "title": "What Trade-Offs Did You Make to update the clock on second boundaries?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer",
+        "title": "Countdown Timer",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-requirements-define-accepted-durations",
+                "title": "Define accepted durations",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-core-implementation-start-pause-and-reset-a-countdown",
+                "title": "Start, pause and reset a countdown",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-testing-prevent-drift",
+                "title": "Prevent drift",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-testing-clamp-the-timer-to-zero",
+                "title": "Clamp the timer to zero",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-countdown-timer-interview-questions-what-trade-offs-did-you-make-to-start-pause-and-reset-a-countdown",
+                "title": "What Trade-Offs Did You Make to start, pause and reset a countdown?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-stopwatch",
+        "title": "Stopwatch",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-requirements-track-elapsed-time-independently-of-renders",
+                "title": "Track elapsed time independently of renders",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-core-implementation-record-and-reset-lap-times",
+                "title": "Record and reset lap times",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-testing-test-pause-and-resume",
+                "title": "Test pause and resume",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-stopwatch-interview-questions-what-trade-offs-did-you-make-to-record-and-reset-lap-times",
+                "title": "What Trade-Offs Did You Make to record and reset lap times?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-todo-application",
+        "title": "Todo Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-todo-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-todo-application-requirements-define-active-and-completed-task-states",
+                "title": "Define active and completed task states",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-todo-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-todo-application-core-implementation-add-toggle",
+                "title": "Add, toggle",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-todo-application-core-implementation-filter-tasks",
+                "title": "Filter tasks",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-todo-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-todo-application-testing-persist-tasks-across-a-reload",
+                "title": "Persist tasks across a reload",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-todo-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-todo-application-interview-questions-what-trade-offs-did-you-make-to-add-toggle",
+                "title": "What Trade-Offs Did You Make to add, toggle?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-quiz-application",
+        "title": "Quiz Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-requirements-define-question-and-scoring-rules",
+                "title": "Define question and scoring rules",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-core-implementation-render-answer-feedback-and-a-score-summary",
+                "title": "Render answer feedback and a score summary",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-testing-test-unanswered-and-duplicate-submissions",
+                "title": "Test unanswered and duplicate submissions",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-quiz-application-interview-questions-what-trade-offs-did-you-make-to-render-answer-feedback-and-a-score-summary",
+                "title": "What Trade-Offs Did You Make to render answer feedback and a score summary?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator",
+        "title": "Tip Calculator",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-requirements-define-rounding-rules-for-split-bills",
+                "title": "Define rounding rules for split bills",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-core-implementation-calculate-tip-and-per-person-totals",
+                "title": "Calculate tip and per-person totals",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-testing-test-zero-guests-and-invalid-amounts",
+                "title": "Test zero guests and invalid amounts",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-tip-calculator-interview-questions-what-trade-offs-did-you-make-to-calculate-tip-and-per-person-totals",
+                "title": "What Trade-Offs Did You Make to calculate tip and per-person totals?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-unit-converter",
+        "title": "Unit Converter",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-requirements-choose-supported-measurement-pairs",
+                "title": "Choose supported measurement pairs",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-core-implementation-implement-reversible-unit-conversions",
+                "title": "Implement reversible unit conversions",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-testing-check-rounding-and-invalid-input",
+                "title": "Check rounding and invalid input",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-unit-converter-interview-questions-what-trade-offs-did-you-make-to-implement-reversible-unit-conversions",
+                "title": "What Trade-Offs Did You Make to implement reversible unit conversions?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-password-generator",
+        "title": "Password Generator",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-password-generator-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-password-generator-requirements-choose-allowed-character-sets-and-length-limits",
+                "title": "Choose allowed character sets and length limits",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-password-generator-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-password-generator-core-implementation-generate-passwords-with-the-browser-randomness-api",
+                "title": "Generate passwords with the browser randomness API",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-password-generator-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-password-generator-testing-test-the-copy-control-and-invalid-options",
+                "title": "Test the copy control and invalid options",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-password-generator-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-password-generator-interview-questions-what-trade-offs-did-you-make-to-generate-passwords-with-the-browser-randomness-api",
+                "title": "What Trade-Offs Did You Make to generate passwords with the browser randomness API?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application",
+        "title": "Form Validation Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-requirements-define-field-rules-and-accessible-error-labels",
+                "title": "Define field rules and accessible error labels",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-core-implementation-validate-on-blur-and-submission",
+                "title": "Validate on blur and submission",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-testing-move-focus-to-the-first-invalid-field",
+                "title": "Move focus to the first invalid field",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-form-validation-application-interview-questions-what-trade-offs-did-you-make-to-validate-on-blur-and-submission",
+                "title": "What Trade-Offs Did You Make to validate on blur and submission?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-image-gallery",
+        "title": "Image Gallery",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-requirements-design-a-responsive-thumbnail-grid",
+                "title": "Design a responsive thumbnail grid",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-core-implementation-open-a-keyboard-operable-image-preview",
+                "title": "Open a keyboard-operable image preview",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-testing-verify-image-fallbacks-and-lazy-loading",
+                "title": "Verify image fallbacks and lazy loading",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-image-gallery-interview-questions-what-trade-offs-did-you-make-to-open-a-keyboard-operable-image-preview",
+                "title": "What Trade-Offs Did You Make to open a keyboard-operable image preview?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-accordion-component",
+        "title": "Accordion Component",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-requirements-define-single-open-behaviour",
+                "title": "Define single-open behaviour",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-core-implementation-implement-expandable-sections-with-semantic-controls",
+                "title": "Implement expandable sections with semantic controls",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-testing-test-keyboard-activation-and-focus",
+                "title": "Test keyboard activation and focus",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-accordion-component-interview-questions-what-trade-offs-did-you-make-to-implement-expandable-sections-with-semantic-controls",
+                "title": "What Trade-Offs Did You Make to implement expandable sections with semantic controls?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher",
+        "title": "Theme Switcher",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Beginner",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-requirements-define-system-light-and-dark-preferences",
+                "title": "Define system, light and dark preferences",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-core-implementation-persist-theme-selection",
+                "title": "Persist theme selection",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-testing-test-system-changes-and-restored-settings",
+                "title": "Test system changes and restored settings",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-beginner-projects-theme-switcher-interview-questions-what-trade-offs-did-you-make-to-persist-theme-selection",
+                "title": "What Trade-Offs Did You Make to persist theme selection?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-frontend-mini-projects-intermediate-projects",
+    "title": "Intermediate Projects",
+    "topics": [
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard",
+        "title": "Weather Dashboard",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-requirements-define-weather-information-to-display",
+                "title": "Define Weather Information to Display",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-requirements-define-supported-search-options",
+                "title": "Define Supported Search Options",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-ui-and-ux-design",
+            "title": "UI and UX Design",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-ui-and-ux-design-design-search-interface",
+                "title": "Design Search Interface",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-ui-and-ux-design-design-weather-cards",
+                "title": "Design Weather Cards",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation",
+            "title": "Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-integrate-weather-api",
+                "title": "Integrate Weather API",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-implement-city-search",
+                "title": "Implement City Search",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-display-current-weather",
+                "title": "Display Current Weather",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-display-forecast",
+                "title": "Display Forecast",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-implement-unit-conversion",
+                "title": "Implement Unit Conversion",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-save-recent-searches",
+                "title": "Save Recent Searches",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-implementation-handle-invalid-locations",
+                "title": "Handle Invalid Locations",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-testing-test-empty-search",
+                "title": "Test Empty Search",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-testing-test-invalid-city",
+                "title": "Test Invalid City",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-testing-test-api-failure",
+                "title": "Test API Failure",
+                "type": "practical-task",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-interview-questions-how-did-you-handle-api-errors",
+                "title": "How Did You Handle API Errors?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-weather-dashboard-interview-questions-how-would-you-reduce-unnecessary-api-requests",
+                "title": "How Would You Reduce Unnecessary API Requests?",
+                "type": "interview-question",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker",
+        "title": "Expense Tracker",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-requirements-define-expense-categories-and-a-date-range",
+                "title": "Define expense categories and a date range",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-ui-component-architecture-and-state-wireframe-expense-tracker-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Expense Tracker and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-core-implementation-build-transaction-entry-and-balance-summaries",
+                "title": "Build transaction entry and balance summaries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-responsive-design-and-accessibility-test-expense-tracker-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Expense Tracker with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-testing-test-date-filtering-and-currency-rounding",
+                "title": "Test date filtering and currency rounding",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-documentation-document-the-expense-tracker-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Expense Tracker Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-expense-tracker-interview-questions-what-trade-offs-did-you-make-to-build-transaction-entry-and-balance-summaries",
+                "title": "What Trade-Offs Did You Make to build transaction entry and balance summaries?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor",
+        "title": "Markdown Editor",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-requirements-define-supported-markdown-syntax",
+                "title": "Define supported Markdown syntax",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-ui-component-architecture-and-state-wireframe-markdown-editor-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Markdown Editor and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-core-implementation-render-a-live-preview-with-unsafe-html-disabled",
+                "title": "Render a live preview with unsafe HTML disabled",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-responsive-design-and-accessibility-test-markdown-editor-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Markdown Editor with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-testing-test-links-and-empty-input",
+                "title": "Test links and empty input",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-documentation-document-the-markdown-editor-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Markdown Editor Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-markdown-editor-interview-questions-what-trade-offs-did-you-make-to-render-a-live-preview-with-unsafe-html-disabled",
+                "title": "What Trade-Offs Did You Make to render a live preview with unsafe HTML disabled?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer",
+        "title": "GitHub Profile Analyzer",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-requirements-define-profile-and-repository-metrics",
+                "title": "Define profile and repository metrics",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-ui-component-architecture-and-state-wireframe-github-profile-analyzer-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe GitHub Profile Analyzer and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-core-implementation-fetch-a-user-profile-and-paginated-repositories",
+                "title": "Fetch a user profile and paginated repositories",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-responsive-design-and-accessibility-test-github-profile-analyzer-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test GitHub Profile Analyzer with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-testing-handle-rate-limits-and-missing-accounts",
+                "title": "Handle rate limits and missing accounts",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-documentation-document-the-github-profile-analyzer-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the GitHub Profile Analyzer Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-github-profile-analyzer-interview-questions-what-trade-offs-did-you-make-to-fetch-a-user-profile-and-paginated-repositories",
+                "title": "What Trade-Offs Did You Make to fetch a user profile and paginated repositories?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application",
+        "title": "Movie Search Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-requirements-define-search-filters-and-result-cards",
+                "title": "Define search filters and result cards",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-ui-component-architecture-and-state-wireframe-movie-search-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Movie Search Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-core-implementation-fetch-movie-results-with-pagination",
+                "title": "Fetch movie results with pagination",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-responsive-design-and-accessibility-test-movie-search-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Movie Search Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-testing-ignore-stale-responses-when-the-query-changes",
+                "title": "Ignore stale responses when the query changes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-documentation-document-the-movie-search-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Movie Search Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-movie-search-application-interview-questions-what-trade-offs-did-you-make-to-fetch-movie-results-with-pagination",
+                "title": "What Trade-Offs Did You Make to fetch movie results with pagination?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder",
+        "title": "Recipe Finder",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-requirements-define-ingredient-search-and-recipe-cards",
+                "title": "Define ingredient search and recipe cards",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-ui-component-architecture-and-state-wireframe-recipe-finder-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Recipe Finder and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-core-implementation-build-ingredient-filtering-and-saved-recipes",
+                "title": "Build ingredient filtering and saved recipes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-responsive-design-and-accessibility-test-recipe-finder-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Recipe Finder with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-testing-handle-no-matches-and-api-failures",
+                "title": "Handle no matches and API failures",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-documentation-document-the-recipe-finder-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Recipe Finder Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-recipe-finder-interview-questions-what-trade-offs-did-you-make-to-build-ingredient-filtering-and-saved-recipes",
+                "title": "What Trade-Offs Did You Make to build ingredient filtering and saved recipes?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application",
+        "title": "Product Listing Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-requirements-define-product-sort-and-filter-options",
+                "title": "Define product sort and filter options",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-ui-component-architecture-and-state-wireframe-product-listing-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Product Listing Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-core-implementation-build-product-cards",
+                "title": "Build product cards",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-core-implementation-filter-state",
+                "title": "Filter state",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-responsive-design-and-accessibility-test-product-listing-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Product Listing Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-testing-restore-filters-from-the-url",
+                "title": "Restore filters from the URL",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-documentation-document-the-product-listing-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Product Listing Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-product-listing-application-interview-questions-what-trade-offs-did-you-make-to-build-product-cards",
+                "title": "What Trade-Offs Did You Make to build product cards?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart",
+        "title": "Shopping Cart",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-requirements-define-quantity-and-pricing-rules",
+                "title": "Define quantity and pricing rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-ui-component-architecture-and-state-wireframe-shopping-cart-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Shopping Cart and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-core-implementation-update-cart-totals-and-empty-state",
+                "title": "Update cart totals and empty state",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-responsive-design-and-accessibility-test-shopping-cart-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Shopping Cart with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-testing-test-stock-limits-and-quantity-changes",
+                "title": "Test stock limits and quantity changes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-documentation-document-the-shopping-cart-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Shopping Cart Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-shopping-cart-interview-questions-what-trade-offs-did-you-make-to-update-cart-totals-and-empty-state",
+                "title": "What Trade-Offs Did You Make to update cart totals and empty state?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board",
+        "title": "Kanban Board",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-requirements-model-board-columns-and-cards",
+                "title": "Model board columns and cards",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-ui-component-architecture-and-state-wireframe-kanban-board-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Kanban Board and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-core-implementation-move-cards-between-columns-with-keyboard-alternatives",
+                "title": "Move cards between columns with keyboard alternatives",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-responsive-design-and-accessibility-test-kanban-board-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Kanban Board with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-testing-persist-card-order-after-reload",
+                "title": "Persist card order after reload",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-documentation-document-the-kanban-board-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Kanban Board Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-kanban-board-interview-questions-what-trade-offs-did-you-make-to-move-cards-between-columns-with-keyboard-alternatives",
+                "title": "What Trade-Offs Did You Make to move cards between columns with keyboard alternatives?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer",
+        "title": "Pomodoro Timer",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-requirements-model-focus-and-break-phases",
+                "title": "Model focus and break phases",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-ui-component-architecture-and-state-wireframe-pomodoro-timer-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Pomodoro Timer and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-core-implementation-implement-phase-transitions-and-pause-controls",
+                "title": "Implement phase transitions and pause controls",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-responsive-design-and-accessibility-test-pomodoro-timer-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Pomodoro Timer with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-testing-test-remaining-time-after-tab-suspension",
+                "title": "Test remaining time after tab suspension",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-documentation-document-the-pomodoro-timer-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Pomodoro Timer Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-pomodoro-timer-interview-questions-what-trade-offs-did-you-make-to-implement-phase-transitions-and-pause-controls",
+                "title": "What Trade-Offs Did You Make to implement phase transitions and pause controls?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application",
+        "title": "Calendar Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-requirements-define-time-zone-and-date-navigation-behaviour",
+                "title": "Define time zone and date navigation behaviour",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-ui-component-architecture-and-state-wireframe-calendar-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Calendar Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-core-implementation-render-a-month-grid-with-event-editing",
+                "title": "Render a month grid with event editing",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-responsive-design-and-accessibility-test-calendar-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Calendar Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-testing-test-month-boundaries-and-keyboard-navigation",
+                "title": "Test month boundaries and keyboard navigation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-documentation-document-the-calendar-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Calendar Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-calendar-application-interview-questions-what-trade-offs-did-you-make-to-render-a-month-grid-with-event-editing",
+                "title": "What Trade-Offs Did You Make to render a month grid with event editing?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-notes-application",
+        "title": "Notes Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-requirements-define-note-edits-and-search-behaviour",
+                "title": "Define note edits and search behaviour",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-ui-component-architecture-and-state-wireframe-notes-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Notes Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-core-implementation-implement-local-persistence-and-search",
+                "title": "Implement local persistence and search",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-responsive-design-and-accessibility-test-notes-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Notes Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-testing-test-reload-and-deletion-confirmation",
+                "title": "Test reload and deletion confirmation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-documentation-document-the-notes-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Notes Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-notes-application-interview-questions-what-trade-offs-did-you-make-to-implement-local-persistence-and-search",
+                "title": "What Trade-Offs Did You Make to implement local persistence and search?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer",
+        "title": "File Explorer",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-requirements-model-folder-and-file-nodes",
+                "title": "Model folder and file nodes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-ui-component-architecture-and-state-wireframe-file-explorer-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe File Explorer and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-core-implementation-implement-recursive-expand-collapse-and-rename",
+                "title": "Implement recursive expand, collapse and rename",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-responsive-design-and-accessibility-test-file-explorer-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test File Explorer with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-testing-test-focus-and-nested-folders",
+                "title": "Test focus and nested folders",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-documentation-document-the-file-explorer-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the File Explorer Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-file-explorer-interview-questions-what-trade-offs-did-you-make-to-implement-recursive-expand-collapse-and-rename",
+                "title": "What Trade-Offs Did You Make to implement recursive expand, collapse and rename?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form",
+        "title": "Multi-Step Registration Form",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-requirements-define-step-level-field-validation",
+                "title": "Define step-level field validation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-ui-component-architecture-and-state-wireframe-multi-step-registration-form-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Multi-Step Registration Form and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-core-implementation-implement-forward-back-and-review-steps",
+                "title": "Implement forward, back and review steps",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-responsive-design-and-accessibility-test-multi-step-registration-form-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Multi-Step Registration Form with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-testing-preserve-partially-entered-values",
+                "title": "Preserve partially entered values",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-documentation-document-the-multi-step-registration-form-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Multi-Step Registration Form Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-multi-step-registration-form-interview-questions-what-trade-offs-did-you-make-to-implement-forward-back-and-review-steps",
+                "title": "What Trade-Offs Did You Make to implement forward, back and review steps?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed",
+        "title": "Infinite Scroll Feed",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-requirements-define-feed-cursors-and-loading-states",
+                "title": "Define feed cursors and loading states",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-ui-component-architecture-and-state-wireframe-infinite-scroll-feed-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Infinite Scroll Feed and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-core-implementation-load-pages-at-a-sentinel",
+                "title": "Load pages at a sentinel",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-core-implementation-deduplicate-entries",
+                "title": "Deduplicate entries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-responsive-design-and-accessibility-test-infinite-scroll-feed-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Infinite Scroll Feed with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-testing-test-slow-responses-and-end-of-feed",
+                "title": "Test slow responses and end of feed",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-documentation-document-the-infinite-scroll-feed-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Infinite Scroll Feed Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-infinite-scroll-feed-interview-questions-what-trade-offs-did-you-make-to-load-pages-at-a-sentinel",
+                "title": "What Trade-Offs Did You Make to load pages at a sentinel?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component",
+        "title": "Search Autocomplete Component",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-requirements-define-suggestion-and-selection-rules",
+                "title": "Define suggestion and selection rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-ui-component-architecture-and-state-wireframe-search-autocomplete-component-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Search Autocomplete Component and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-core-implementation-debounce-requests",
+                "title": "Debounce requests",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-core-implementation-discard-stale-suggestions",
+                "title": "Discard stale suggestions",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-responsive-design-and-accessibility-test-search-autocomplete-component-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Search Autocomplete Component with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-testing-support-arrow-keys-enter-and-escape",
+                "title": "Support arrow keys, Enter and Escape",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-documentation-document-the-search-autocomplete-component-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Search Autocomplete Component Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-search-autocomplete-component-interview-questions-what-trade-offs-did-you-make-to-debounce-requests",
+                "title": "What Trade-Offs Did You Make to debounce requests?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table",
+        "title": "Interactive Data Table",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-requirements-define-typed-columns-and-sort-behaviour",
+                "title": "Define typed columns and sort behaviour",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-ui-component-architecture-and-state-wireframe-interactive-data-table-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Interactive Data Table and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-core-implementation-implement-column-filters-and-pagination",
+                "title": "Implement column filters and pagination",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-responsive-design-and-accessibility-test-interactive-data-table-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Interactive Data Table with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-testing-preserve-focus-after-sorting",
+                "title": "Preserve focus after sorting",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-documentation-document-the-interactive-data-table-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Interactive Data Table Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-interactive-data-table-interview-questions-what-trade-offs-did-you-make-to-implement-column-filters-and-pagination",
+                "title": "What Trade-Offs Did You Make to implement column filters and pagination?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager",
+        "title": "Drag-and-Drop Task Manager",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-requirements-define-allowed-task-drop-targets",
+                "title": "Define allowed task drop targets",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-ui-component-architecture-and-state-wireframe-drag-and-drop-task-manager-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Drag-and-Drop Task Manager and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-core-implementation-reorder-tasks-and-add-a-keyboard-move-control",
+                "title": "Reorder tasks and add a keyboard move control",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-responsive-design-and-accessibility-test-drag-and-drop-task-manager-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Drag-and-Drop Task Manager with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-testing-test-cancelled-drags-and-saved-order",
+                "title": "Test cancelled drags and saved order",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-documentation-document-the-drag-and-drop-task-manager-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Drag-and-Drop Task Manager Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-drag-and-drop-task-manager-interview-questions-what-trade-offs-did-you-make-to-reorder-tasks-and-add-a-keyboard-move-control",
+                "title": "What Trade-Offs Did You Make to reorder tasks and add a keyboard move control?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system",
+        "title": "Nested Comment System",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-requirements-define-threading-and-reply-limits",
+                "title": "Define threading and reply limits",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-ui-component-architecture-and-state-wireframe-nested-comment-system-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Nested Comment System and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-core-implementation-render-recursive-replies-and-a-reply-editor",
+                "title": "Render recursive replies and a reply editor",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-responsive-design-and-accessibility-test-nested-comment-system-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Nested Comment System with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-testing-test-collapsed-threads-and-long-comments",
+                "title": "Test collapsed threads and long comments",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-documentation-document-the-nested-comment-system-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Nested Comment System Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-nested-comment-system-interview-questions-what-trade-offs-did-you-make-to-render-recursive-replies-and-a-reply-editor",
+                "title": "What Trade-Offs Did You Make to render recursive replies and a reply editor?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player",
+        "title": "Custom Video Player",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Intermediate",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-requirements-design-play-seek-and-caption-controls",
+                "title": "Design play, seek and caption controls",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-ui-component-architecture-and-state-wireframe-custom-video-player-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Custom Video Player and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-core-implementation-synchronize-controls-with-media-events",
+                "title": "Synchronize controls with media events",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-responsive-design-and-accessibility-test-custom-video-player-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Custom Video Player with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-testing-test-keyboard-shortcuts-and-unavailable-media",
+                "title": "Test keyboard shortcuts and unavailable media",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-documentation-document-the-custom-video-player-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Custom Video Player Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-intermediate-projects-custom-video-player-interview-questions-what-trade-offs-did-you-make-to-synchronize-controls-with-media-events",
+                "title": "What Trade-Offs Did You Make to synchronize controls with media events?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-frontend-mini-projects-advanced-projects",
+    "title": "Advanced Projects",
+    "topics": [
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard",
+        "title": "Analytics Dashboard",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-requirements-define-business-metrics-and-date-filters",
+                "title": "Define business metrics and date filters",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-ui-component-architecture-and-state-wireframe-analytics-dashboard-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Analytics Dashboard and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-core-implementation-build-synchronized-chart-and-summary-views",
+                "title": "Build synchronized chart and summary views",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-responsive-design-and-accessibility-test-analytics-dashboard-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Analytics Dashboard with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-testing-test-empty-intervals-and-accessible-chart-summaries",
+                "title": "Test empty intervals and accessible chart summaries",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-performance-optimization-profile-analytics-dashboard-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Analytics Dashboard with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-documentation-document-the-analytics-dashboard-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Analytics Dashboard Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-analytics-dashboard-interview-questions-what-trade-offs-did-you-make-to-build-synchronized-chart-and-summary-views",
+                "title": "What Trade-Offs Did You Make to build synchronized chart and summary views?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library",
+        "title": "Reusable Component Library",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-requirements-define-component-contracts-and-variants",
+                "title": "Define component contracts and variants",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-ui-component-architecture-and-state-wireframe-reusable-component-library-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Reusable Component Library and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-core-implementation-build",
+                "title": "Build",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-core-implementation-document-reusable-controls",
+                "title": "Document reusable controls",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-responsive-design-and-accessibility-test-reusable-component-library-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Reusable Component Library with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-testing-test-focus-states",
+                "title": "Test focus states",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-testing-document-versioning",
+                "title": "Document versioning",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-performance-optimization-profile-reusable-component-library-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Reusable Component Library with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-documentation-document-the-reusable-component-library-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Reusable Component Library Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-reusable-component-library-interview-questions-what-trade-offs-did-you-make-to-build",
+                "title": "What Trade-Offs Did You Make to build?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-design-system",
+        "title": "Design System",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-requirements-define-colour-spacing-and-type-tokens",
+                "title": "Define colour, spacing and type tokens",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-ui-component-architecture-and-state-wireframe-design-system-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Design System and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-core-implementation-publish-component-usage-examples-across-themes",
+                "title": "Publish component usage examples across themes",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-responsive-design-and-accessibility-test-design-system-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Design System with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-testing-check-contrast-and-keyboard-behaviour",
+                "title": "Check contrast and keyboard behaviour",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-performance-optimization-profile-design-system-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Design System with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-documentation-document-the-design-system-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Design System Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-design-system-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-design-system-interview-questions-what-trade-offs-did-you-make-to-publish-component-usage-examples-across-themes",
+                "title": "What Trade-Offs Did You Make to publish component usage examples across themes?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor",
+        "title": "Browser-Based Code Editor",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-requirements-define-editor-file-and-buffer-state",
+                "title": "Define editor file and buffer state",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-ui-component-architecture-and-state-wireframe-browser-based-code-editor-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Browser-Based Code Editor and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-core-implementation-build-editing-undo-and-dirty-file-indicators",
+                "title": "Build editing, undo and dirty-file indicators",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-responsive-design-and-accessibility-test-browser-based-code-editor-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Browser-Based Code Editor with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-testing-test-large-documents-and-keyboard-commands",
+                "title": "Test large documents and keyboard commands",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-performance-optimization-profile-browser-based-code-editor-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Browser-Based Code Editor with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-documentation-document-the-browser-based-code-editor-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Browser-Based Code Editor Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-browser-based-code-editor-interview-questions-what-trade-offs-did-you-make-to-build-editing-undo-and-dirty-file-indicators",
+                "title": "What Trade-Offs Did You Make to build editing, undo and dirty-file indicators?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface",
+        "title": "Spreadsheet Interface",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-requirements-define-cell-coordinates-and-supported-formulas",
+                "title": "Define cell coordinates and supported formulas",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-ui-component-architecture-and-state-wireframe-spreadsheet-interface-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Spreadsheet Interface and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-core-implementation-implement-cell-editing-and-dependency-recalculation",
+                "title": "Implement cell editing and dependency recalculation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-responsive-design-and-accessibility-test-spreadsheet-interface-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Spreadsheet Interface with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-testing-detect-circular-references",
+                "title": "Detect circular references",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-testing-verify-copy-and-paste",
+                "title": "Verify copy and paste",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-performance-optimization-profile-spreadsheet-interface-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Spreadsheet Interface with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-documentation-document-the-spreadsheet-interface-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Spreadsheet Interface Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-spreadsheet-interface-interview-questions-what-trade-offs-did-you-make-to-implement-cell-editing-and-dependency-recalculation",
+                "title": "What Trade-Offs Did You Make to implement cell editing and dependency recalculation?",
+                "type": "interview-question",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application",
+        "title": "Whiteboard Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-requirements-define-drawing-operations-and-undo-rules",
+                "title": "Define drawing operations and undo rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-ui-component-architecture-and-state-wireframe-whiteboard-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Whiteboard Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-core-implementation-build-a-canvas-with-pan-zoom-and-selection",
+                "title": "Build a canvas with pan, zoom and selection",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-responsive-design-and-accessibility-test-whiteboard-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Whiteboard Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-testing-measure-large-canvas-rendering",
+                "title": "Measure large canvas rendering",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-testing-test-undo",
+                "title": "Test undo",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-performance-optimization-profile-whiteboard-application-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Whiteboard Application with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-documentation-document-the-whiteboard-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Whiteboard Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-whiteboard-application-interview-questions-what-trade-offs-did-you-make-to-build-a-canvas-with-pan-zoom-and-selection",
+                "title": "What Trade-Offs Did You Make to build a canvas with pan, zoom and selection?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer",
+        "title": "Virtualized Data Explorer",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-requirements-define-variable-row-heights-and-sort-behaviour",
+                "title": "Define variable row heights and sort behaviour",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-ui-component-architecture-and-state-wireframe-virtualized-data-explorer-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Virtualized Data Explorer and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-core-implementation-render-a-windowed-data-grid-with-scroll-anchoring",
+                "title": "Render a windowed data grid with scroll anchoring",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-responsive-design-and-accessibility-test-virtualized-data-explorer-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Virtualized Data Explorer with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-testing-measure-scrolling-with-a-large-local-dataset",
+                "title": "Measure scrolling with a large local dataset",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-performance-optimization-profile-virtualized-data-explorer-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Virtualized Data Explorer with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-documentation-document-the-virtualized-data-explorer-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Virtualized Data Explorer Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-virtualized-data-explorer-interview-questions-what-trade-offs-did-you-make-to-render-a-windowed-data-grid-with-scroll-anchoring",
+                "title": "What Trade-Offs Did You Make to render a windowed data grid with scroll anchoring?",
+                "type": "interview-question",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder",
+        "title": "Visual Form Builder",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-requirements-define-form-field-schema-and-validation-rules",
+                "title": "Define form field schema and validation rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-ui-component-architecture-and-state-wireframe-visual-form-builder-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Visual Form Builder and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-core-implementation-build-a-visual-field-editor-and-live-preview",
+                "title": "Build a visual field editor and live preview",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-responsive-design-and-accessibility-test-visual-form-builder-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Visual Form Builder with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-testing-round-trip-the-schema-through-import-and-export",
+                "title": "Round-trip the schema through import and export",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-performance-optimization-profile-visual-form-builder-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Visual Form Builder with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-documentation-document-the-visual-form-builder-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Visual Form Builder Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-visual-form-builder-interview-questions-what-trade-offs-did-you-make-to-build-a-visual-field-editor-and-live-preview",
+                "title": "What Trade-Offs Did You Make to build a visual field editor and live preview?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application",
+        "title": "Offline-First Productivity Application",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-requirements-define-offline-write-and-sync-rules",
+                "title": "Define offline write and sync rules",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-ui-component-architecture-and-state-wireframe-offline-first-productivity-application-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Offline-First Productivity Application and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-core-implementation-cache-the-application",
+                "title": "Cache the application",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              },
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-core-implementation-queue-local-edits",
+                "title": "Queue local edits",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-responsive-design-and-accessibility-test-offline-first-productivity-application-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Offline-First Productivity Application with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-testing-reconcile-conflicts-after-reconnecting",
+                "title": "Reconcile conflicts after reconnecting",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-performance-optimization-profile-offline-first-productivity-application-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Offline-First Productivity Application with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-documentation-document-the-offline-first-productivity-application-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Offline-First Productivity Application Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-offline-first-productivity-application-interview-questions-what-trade-offs-did-you-make-to-cache-the-application",
+                "title": "What Trade-Offs Did You Make to cache the application?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground",
+        "title": "Frontend Interview Playground",
+        "type": "project",
+        "category": "frontend",
+        "difficulty": "Advanced",
+        "optional": true,
+        "topics": [
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-requirements",
+            "title": "Requirements",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-requirements-define-exercise-and-attempt-schemas",
+                "title": "Define exercise and attempt schemas",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-ui-component-architecture-and-state",
+            "title": "UI, Component Architecture and State",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-ui-component-architecture-and-state-wireframe-frontend-interview-playground-and-identify-the-state-each-interactive-component-owns",
+                "title": "Wireframe Frontend Interview Playground and Identify the State Each Interactive Component Owns",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-core-implementation",
+            "title": "Core Implementation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-core-implementation-build-prompt-navigation-and-local-attempt-history",
+                "title": "Build prompt navigation and local attempt history",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-responsive-design-and-accessibility",
+            "title": "Responsive Design and Accessibility",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-responsive-design-and-accessibility-test-frontend-interview-playground-with-a-narrow-viewport-a-keyboard-and-visible-focus",
+                "title": "Test Frontend Interview Playground with a Narrow Viewport, a Keyboard and Visible Focus",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-testing",
+            "title": "Testing",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-testing-run-example-solutions-in-an-isolated-test-environment",
+                "title": "Run example solutions in an isolated test environment",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-performance-optimization",
+            "title": "Performance Optimization",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-performance-optimization-profile-frontend-interview-playground-with-a-large-fixture-and-record-the-slowest-interaction",
+                "title": "Profile Frontend Interview Playground with a Large Fixture and Record the Slowest Interaction",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-documentation",
+            "title": "Documentation",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-documentation-document-the-frontend-interview-playground-setup-a-working-demo-and-one-known-limitation",
+                "title": "Document the Frontend Interview Playground Setup, a Working Demo and One Known Limitation",
+                "type": "practical-task",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-interview-questions",
+            "title": "Interview Questions",
+            "topics": [
+              {
+                "id": "prep-frontend-mini-projects-advanced-projects-frontend-interview-playground-interview-questions-what-trade-offs-did-you-make-to-build-prompt-navigation-and-local-attempt-history",
+                "title": "What Trade-Offs Did You Make to build prompt navigation and local attempt history?",
+                "type": "interview-question",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

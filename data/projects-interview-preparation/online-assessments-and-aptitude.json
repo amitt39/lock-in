@@ -1,0 +1,507 @@
+[
+  {
+    "id": "prep-online-assessments-and-aptitude-quantitative-aptitude",
+    "title": "Quantitative Aptitude",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-number-systems",
+        "title": "Number Systems",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-divisibility",
+        "title": "Divisibility",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-hcf-and-lcm",
+        "title": "HCF and LCM",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-percentages",
+        "title": "Percentages",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-profit-and-loss",
+        "title": "Profit and Loss",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-simple-interest",
+        "title": "Simple Interest",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-compound-interest",
+        "title": "Compound Interest",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-ratio-and-proportion",
+        "title": "Ratio and Proportion",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-averages",
+        "title": "Averages",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-mixtures-and-alligation",
+        "title": "Mixtures and Alligation",
+        "type": "assessment",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-time-and-work",
+        "title": "Time and Work",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-pipes-and-cisterns",
+        "title": "Pipes and Cisterns",
+        "type": "assessment",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-time-speed-and-distance",
+        "title": "Time, Speed and Distance",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-trains",
+        "title": "Trains",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-boats-and-streams",
+        "title": "Boats and Streams",
+        "type": "assessment",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-permutations-and-combinations",
+        "title": "Permutations and Combinations",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-probability",
+        "title": "Probability",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-ages",
+        "title": "Ages",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-quantitative-aptitude-data-interpretation",
+        "title": "Data Interpretation",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-online-assessments-and-aptitude-logical-reasoning",
+    "title": "Logical Reasoning",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-number-series",
+        "title": "Number Series",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-alphabet-series",
+        "title": "Alphabet Series",
+        "type": "assessment",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-coding-and-decoding",
+        "title": "Coding and Decoding",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-blood-relations",
+        "title": "Blood Relations",
+        "type": "assessment",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-direction-sense",
+        "title": "Direction Sense",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-seating-arrangements",
+        "title": "Seating Arrangements",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-syllogisms",
+        "title": "Syllogisms",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-logical-puzzles",
+        "title": "Logical Puzzles",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-statement-and-conclusion",
+        "title": "Statement and Conclusion",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-data-sufficiency",
+        "title": "Data Sufficiency",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-pattern-recognition",
+        "title": "Pattern Recognition",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-logical-reasoning-venn-diagrams",
+        "title": "Venn Diagrams",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-online-assessments-and-aptitude-verbal-ability",
+    "title": "Verbal Ability",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-reading-comprehension",
+        "title": "Reading Comprehension",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-sentence-correction",
+        "title": "Sentence Correction",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-grammar",
+        "title": "Grammar",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-vocabulary",
+        "title": "Vocabulary",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-synonyms-and-antonyms",
+        "title": "Synonyms and Antonyms",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-fill-in-the-blanks",
+        "title": "Fill in the Blanks",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-sentence-ordering",
+        "title": "Sentence Ordering",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-error-detection",
+        "title": "Error Detection",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-verbal-ability-business-communication",
+        "title": "Business Communication",
+        "type": "assessment",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-online-assessments-and-aptitude-technical-assessments",
+    "title": "Technical Assessments",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-programming-fundamentals-mcqs",
+        "title": "Programming Fundamentals MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-output-based-questions",
+        "title": "Output-Based Questions",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-complexity-analysis",
+        "title": "Complexity Analysis",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-dsa-mcqs",
+        "title": "DSA MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-oop-mcqs",
+        "title": "OOP MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-dbms-mcqs",
+        "title": "DBMS MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-operating-systems-mcqs",
+        "title": "Operating Systems MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-computer-networks-mcqs",
+        "title": "Computer Networks MCQs",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-sql-queries",
+        "title": "SQL Queries",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-debugging-questions",
+        "title": "Debugging Questions",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-technical-assessments-coding-assessments",
+        "title": "Coding Assessments",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-online-assessments-and-aptitude-timed-practice",
+    "title": "Timed Practice",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-20-minute-quantitative-assessment",
+        "title": "20-Minute Quantitative Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 20,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-20-minute-logical-reasoning-assessment",
+        "title": "20-Minute Logical Reasoning Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 20,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-20-minute-verbal-assessment",
+        "title": "20-Minute Verbal Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 20,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-30-minute-technical-mcq-assessment",
+        "title": "30-Minute Technical MCQ Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-45-minute-sql-assessment",
+        "title": "45-Minute SQL Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-60-minute-coding-assessment",
+        "title": "60-Minute Coding Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-90-minute-coding-assessment",
+        "title": "90-Minute Coding Assessment",
+        "type": "assessment",
+        "priority": "P0",
+        "durationMinutes": 90,
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-timed-practice-complete-placement-assessment-simulation",
+        "title": "Complete Placement Assessment Simulation",
+        "type": "assessment",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-online-assessments-and-aptitude-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-understand-assessment-instructions",
+        "title": "Understand Assessment Instructions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-understand-input-and-output-formats",
+        "title": "Understand Input and Output Formats",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-handle-multiple-test-cases",
+        "title": "Handle Multiple Test Cases",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-check-constraints",
+        "title": "Check Constraints",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-test-edge-cases",
+        "title": "Test Edge Cases",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-manage-time-effectively",
+        "title": "Manage Time Effectively",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-online-assessments-and-aptitude-final-checklist-review-answers-before-submission",
+        "title": "Review Answers Before Submission",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

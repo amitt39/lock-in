@@ -1,0 +1,585 @@
+[
+  {
+    "id": "prep-full-stack-technical-interviews-revision-groups",
+    "title": "Revision Groups",
+    "relatedTopicIds": [
+      "fullstack-internet-and-web-fundamentals",
+      "fullstack-html",
+      "fullstack-css",
+      "fullstack-responsive-web-design",
+      "fullstack-javascript-fundamentals",
+      "fullstack-advanced-javascript",
+      "fullstack-dom-and-browser-apis",
+      "fullstack-asynchronous-javascript",
+      "fullstack-browser-internals",
+      "fullstack-git-and-github",
+      "fullstack-package-managers-and-build-tools",
+      "fullstack-typescript",
+      "fullstack-node-js",
+      "fullstack-http-and-web-servers",
+      "fullstack-express-js",
+      "fullstack-rest-api-design",
+      "fullstack-validation-and-error-handling",
+      "fullstack-sql-and-postgresql",
+      "fullstack-prisma-and-drizzle-orm",
+      "fullstack-mongodb",
+      "fullstack-authentication-and-authorization",
+      "fullstack-web-security",
+      "fullstack-react",
+      "fullstack-advanced-react",
+      "fullstack-state-management",
+      "fullstack-tailwind-css",
+      "fullstack-next-js",
+      "fullstack-file-storage-and-file-handling",
+      "fullstack-redis-and-caching",
+      "fullstack-websockets-and-real-time-communication",
+      "fullstack-background-jobs-and-message-queues",
+      "fullstack-software-testing",
+      "fullstack-performance-optimization",
+      "fullstack-devops-and-deployment",
+      "fullstack-monorepos-and-modern-javascript-tooling",
+      "fullstack-full-stack-interview-questions"
+    ],
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-html-and-css",
+        "title": "HTML and CSS",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-javascript-fundamentals",
+        "title": "JavaScript Fundamentals",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-advanced-javascript",
+        "title": "Advanced JavaScript",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-browser-internals",
+        "title": "Browser Internals",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-asynchronous-javascript",
+        "title": "Asynchronous JavaScript",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-typescript",
+        "title": "TypeScript",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-react",
+        "title": "React",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-next-js",
+        "title": "Next.js",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-state-management",
+        "title": "State Management",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-node-js",
+        "title": "Node.js",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-express-js",
+        "title": "Express.js",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-rest-apis",
+        "title": "REST APIs",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-postgresql",
+        "title": "PostgreSQL",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-mongodb",
+        "title": "MongoDB",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-authentication",
+        "title": "Authentication",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-web-security",
+        "title": "Web Security",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-redis",
+        "title": "Redis",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-websockets",
+        "title": "WebSockets",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-software-testing",
+        "title": "Software Testing",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-revision-groups-deployment",
+        "title": "Deployment",
+        "type": "revision",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-full-stack-technical-interviews-output-based-questions",
+    "title": "Output-Based Questions",
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-javascript-hoisting-outputs",
+        "title": "JavaScript Hoisting Outputs",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-closure-based-outputs",
+        "title": "Closure-Based Outputs",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-event-loop-execution-order",
+        "title": "Event Loop Execution Order",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-promise-execution-order",
+        "title": "Promise Execution Order",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-async-await-execution-order",
+        "title": "Async Await Execution Order",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-this-keyword-outputs",
+        "title": "this Keyword Outputs",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-object-reference-outputs",
+        "title": "Object Reference Outputs",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-type-coercion-outputs",
+        "title": "Type Coercion Outputs",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-react-rendering-order",
+        "title": "React Rendering Order",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-output-based-questions-useeffect-execution-order",
+        "title": "useEffect Execution Order",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-full-stack-technical-interviews-scenario-based-questions",
+    "title": "Scenario-Based Questions",
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-optimize-a-slow-react-application",
+        "title": "How Would You Optimize a Slow React Application?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-prevent-unnecessary-api-calls",
+        "title": "How Would You Prevent Unnecessary API Calls?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-handle-stale-api-responses",
+        "title": "How Would You Handle Stale API Responses?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-implement-authentication",
+        "title": "How Would You Implement Authentication?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-implement-role-based-permissions",
+        "title": "How Would You Implement Role-Based Permissions?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-design-a-paginated-api",
+        "title": "How Would You Design a Paginated API?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-optimize-a-slow-sql-query",
+        "title": "How Would You Optimize a Slow SQL Query?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-prevent-duplicate-orders",
+        "title": "How Would You Prevent Duplicate Orders?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-handle-a-failed-deployment",
+        "title": "How Would You Handle a Failed Deployment?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-scenario-based-questions-how-would-you-handle-a-database-outage",
+        "title": "How Would You Handle a Database Outage?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-full-stack-technical-interviews-debugging-challenges",
+    "title": "Debugging Challenges",
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-a-closure-bug",
+        "title": "Fix a Closure Bug",
+        "type": "debugging-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-an-infinite-react-render-loop",
+        "title": "Fix an Infinite React Render Loop",
+        "type": "debugging-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-stale-react-state",
+        "title": "Fix Stale React State",
+        "type": "debugging-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-incorrect-effect-dependencies",
+        "title": "Fix Incorrect Effect Dependencies",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-duplicate-api-requests",
+        "title": "Fix Duplicate API Requests",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-a-cors-configuration-error",
+        "title": "Fix a CORS Configuration Error",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-an-async-error-handling-issue",
+        "title": "Fix an Async Error Handling Issue",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-a-database-connection-leak",
+        "title": "Fix a Database Connection Leak",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-an-n-1-query",
+        "title": "Fix an N+1 Query",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-fix-a-broken-authentication-flow",
+        "title": "Fix a Broken Authentication Flow",
+        "type": "debugging-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-debugging-challenges-investigate-a-slow-api-response",
+        "title": "Investigate a Slow API Response",
+        "type": "debugging-challenge",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-full-stack-technical-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-javascript-technical-interview",
+        "title": "JavaScript Technical Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-typescript-technical-interview",
+        "title": "TypeScript Technical Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-react-technical-interview",
+        "title": "React Technical Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-node-js-technical-interview",
+        "title": "Node.js Technical Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-backend-api-interview",
+        "title": "Backend API Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-sql-and-database-interview",
+        "title": "SQL and Database Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-full-stack-debugging-interview",
+        "title": "Full-Stack Debugging Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview",
+        "title": "Complete Full-Stack Technical Interview",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-preparation-prepare-a-role-brief-and-timed-prompt-for-complete-full-stack-technical-interview",
+                "title": "Prepare a Role Brief and Timed Prompt for Complete Full-Stack Technical Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P0",
+                "durationMinutes": 45,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-follow-up-questions-rehearse-follow-ups-from-complete-full-stack-technical-interview",
+                "title": "Rehearse Follow-Ups from Complete Full-Stack Technical Interview",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-full-stack-technical-interviews-mock-interviews-complete-full-stack-technical-interview-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P0",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-full-stack-technical-interviews-applied-revision",
+    "title": "Applied Revision",
+    "topics": [
+      {
+        "id": "prep-full-stack-technical-interviews-applied-revision-diagnose-and-fix-an-infinite-useeffect-loop",
+        "title": "Diagnose and Fix an Infinite useEffect Loop",
+        "type": "debugging-challenge",
+        "priority": "P0",
+        "relatedTopicIds": [
+          "fullstack-react-concept-useeffect"
+        ],
+        "topics": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,833 @@
+[
+  {
+    "id": "prep-behavioural-and-hr-interviews-communication-fundamentals",
+    "title": "Communication Fundamentals",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-professional-communication",
+        "title": "Professional Communication",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-clear-and-concise-answers",
+        "title": "Clear and Concise Answers",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-active-listening",
+        "title": "Active Listening",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-structured-responses",
+        "title": "Structured Responses",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-star-method",
+        "title": "STAR Method",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-situation-task-action-and-result",
+        "title": "Situation, Task, Action and Result",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-handling-follow-up-questions",
+        "title": "Handling Follow-Up Questions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-communication-fundamentals-explaining-technical-concepts-to-non-technical-people",
+        "title": "Explaining Technical Concepts to Non-Technical People",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-self-introduction",
+    "title": "Self Introduction",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-prepare-a-30-second-introduction",
+        "title": "Prepare a 30-Second Introduction",
+        "type": "career-task",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-prepare-a-60-second-introduction",
+        "title": "Prepare a 60-Second Introduction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-prepare-a-two-minute-introduction",
+        "title": "Prepare a Two-Minute Introduction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-introduce-educational-background",
+        "title": "Introduce Educational Background",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-explain-technical-interests",
+        "title": "Explain Technical Interests",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-highlight-relevant-projects",
+        "title": "Highlight Relevant Projects",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-self-introduction-explain-career-goals",
+        "title": "Explain Career Goals",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-common-hr-questions",
+    "title": "Common HR Questions",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-tell-me-about-yourself",
+        "title": "Tell Me About Yourself",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-walk-me-through-your-resume",
+        "title": "Walk Me Through Your Resume",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-why-should-we-hire-you",
+        "title": "Why Should We Hire You?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-what-are-your-strengths",
+        "title": "What Are Your Strengths?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-what-are-your-weaknesses",
+        "title": "What Are Your Weaknesses?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-why-do-you-want-to-join-our-company",
+        "title": "Why Do You Want to Join Our Company?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-why-are-you-interested-in-this-role",
+        "title": "Why Are You Interested in This Role?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-where-do-you-see-yourself-in-five-years",
+        "title": "Where Do You See Yourself in Five Years?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-why-did-you-choose-software-engineering",
+        "title": "Why Did You Choose Software Engineering?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-what-motivates-you",
+        "title": "What Motivates You?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-what-makes-you-different-from-other-candidates",
+        "title": "What Makes You Different from Other Candidates?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-are-you-comfortable-with-relocation",
+        "title": "Are You Comfortable with Relocation?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-are-you-comfortable-learning-a-new-technology",
+        "title": "Are You Comfortable Learning a New Technology?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-what-are-your-salary-expectations",
+        "title": "What Are Your Salary Expectations?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-common-hr-questions-when-can-you-join",
+        "title": "When Can You Join?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-behavioural-questions",
+    "title": "Behavioural Questions",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-failed",
+        "title": "Tell Me About a Time You Failed",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-difficult-technical-problem",
+        "title": "Tell Me About a Difficult Technical Problem",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-worked-under-pressure",
+        "title": "Tell Me About a Time You Worked Under Pressure",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-missed-a-deadline",
+        "title": "Tell Me About a Time You Missed a Deadline",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-conflict-with-a-teammate",
+        "title": "Tell Me About a Conflict with a Teammate",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-took-ownership",
+        "title": "Tell Me About a Time You Took Ownership",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-demonstrated-leadership",
+        "title": "Tell Me About a Time You Demonstrated Leadership",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-received-negative-feedback",
+        "title": "Tell Me About a Time You Received Negative Feedback",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-learned-something-quickly",
+        "title": "Tell Me About a Time You Learned Something Quickly",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-made-a-difficult-decision",
+        "title": "Tell Me About a Time You Made a Difficult Decision",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-improved-a-process",
+        "title": "Tell Me About a Time You Improved a Process",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-helped-someone",
+        "title": "Tell Me About a Time You Helped Someone",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-disagreed-with-a-decision",
+        "title": "Tell Me About a Time You Disagreed with a Decision",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-managed-multiple-priorities",
+        "title": "Tell Me About a Time You Managed Multiple Priorities",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-behavioural-questions-tell-me-about-a-time-you-solved-an-ambiguous-problem",
+        "title": "Tell Me About a Time You Solved an Ambiguous Problem",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-situational-questions",
+    "title": "Situational Questions",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-what-would-you-do-if-you-did-not-know-the-answer",
+        "title": "What Would You Do If You Did Not Know the Answer?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-what-would-you-do-if-you-found-a-production-bug",
+        "title": "What Would You Do If You Found a Production Bug?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-what-would-you-do-if-requirements-changed-suddenly",
+        "title": "What Would You Do If Requirements Changed Suddenly?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-what-would-you-do-if-a-teammate-was-not-contributing",
+        "title": "What Would You Do If a Teammate Was Not Contributing?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-how-would-you-handle-conflicting-deadlines",
+        "title": "How Would You Handle Conflicting Deadlines?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-how-would-you-handle-an-unfamiliar-technology",
+        "title": "How Would You Handle an Unfamiliar Technology?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-how-would-you-handle-a-critical-code-review",
+        "title": "How Would You Handle a Critical Code Review?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-situational-questions-how-would-you-communicate-a-project-delay",
+        "title": "How Would You Communicate a Project Delay?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation",
+    "title": "Salary and Offer Preparation",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-ctc",
+        "title": "Understand CTC",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-base-salary",
+        "title": "Understand Base Salary",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-variable-pay",
+        "title": "Understand Variable Pay",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-bonuses",
+        "title": "Understand Bonuses",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-equity-and-esops",
+        "title": "Understand Equity and ESOPs",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-take-home-salary",
+        "title": "Understand Take-Home Salary",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-research-salary-ranges",
+        "title": "Research Salary Ranges",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-prepare-salary-expectations",
+        "title": "Prepare Salary Expectations",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-employment-bonds",
+        "title": "Understand Employment Bonds",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-probation-periods",
+        "title": "Understand Probation Periods",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-understand-notice-periods",
+        "title": "Understand Notice Periods",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-compare-multiple-offers",
+        "title": "Compare Multiple Offers",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-review-offer-letter-terms",
+        "title": "Review Offer Letter Terms",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-salary-and-offer-preparation-practise-professional-negotiation",
+        "title": "Practise Professional Negotiation",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers",
+    "title": "Questions to Ask Interviewers",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-what-does-success-look-like-in-this-role",
+        "title": "What Does Success Look Like in This Role?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-what-would-my-first-three-months-look-like",
+        "title": "What Would My First Three Months Look Like?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-what-technology-stack-does-the-team-use",
+        "title": "What Technology Stack Does the Team Use?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-how-does-the-team-conduct-code-reviews",
+        "title": "How Does the Team Conduct Code Reviews?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-how-are-junior-engineers-mentored",
+        "title": "How Are Junior Engineers Mentored?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-what-are-the-team-s-current-technical-challenges",
+        "title": "What Are the Team's Current Technical Challenges?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-how-does-the-team-handle-testing-and-deployment",
+        "title": "How Does the Team Handle Testing and Deployment?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-questions-to-ask-interviewers-what-are-the-next-steps-in-the-interview-process",
+        "title": "What Are the Next Steps in the Interview Process?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-create-eight-authentic-star-stories",
+        "title": "Create Eight Authentic STAR Stories",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-record-and-review-a-self-introduction",
+        "title": "Record and Review a Self Introduction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-practise-explaining-a-failure",
+        "title": "Practise Explaining a Failure",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-practise-explaining-a-technical-achievement",
+        "title": "Practise Explaining a Technical Achievement",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-practise-answering-unexpected-questions",
+        "title": "Practise Answering Unexpected Questions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-prepare-a-company-specific-hr-introduction",
+        "title": "Prepare a Company-Specific HR Introduction",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-practise-salary-negotiation",
+        "title": "Practise Salary Negotiation",
+        "type": "career-task",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-practical-tasks-prepare-questions-for-interviewers",
+        "title": "Prepare Questions for Interviewers",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-fresher-hr-interview",
+        "title": "Fresher HR Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-internship-hr-interview",
+        "title": "Internship HR Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-behavioural-interview",
+        "title": "Behavioural Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-hiring-manager-interview",
+        "title": "Hiring Manager Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-leadership-and-ownership-interview",
+        "title": "Leadership and Ownership Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation",
+        "title": "Salary Negotiation Simulation",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-preparation-prepare-a-role-brief-and-timed-prompt-for-salary-negotiation-simulation",
+                "title": "Prepare a Role Brief and Timed Prompt for Salary Negotiation Simulation",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P2",
+                "durationMinutes": 45,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-follow-up-questions-rehearse-follow-ups-from-salary-negotiation-simulation",
+                "title": "Rehearse Follow-Ups from Salary Negotiation Simulation",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-behavioural-and-hr-interviews-mock-interviews-salary-negotiation-simulation-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P2",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-mock-interviews-final-hr-discussion",
+        "title": "Final HR Discussion",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 30,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-behavioural-and-hr-interviews-best-practices",
+    "title": "Best Practices",
+    "topics": [
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-use-authentic-experiences",
+        "title": "Use Authentic Experiences",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-avoid-fabricated-stories",
+        "title": "Avoid Fabricated Stories",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-avoid-memorized-robotic-answers",
+        "title": "Avoid Memorized Robotic Answers",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-avoid-blaming-teammates",
+        "title": "Avoid Blaming Teammates",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-explain-personal-contributions-clearly",
+        "title": "Explain Personal Contributions Clearly",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-acknowledge-mistakes",
+        "title": "Acknowledge Mistakes",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-demonstrate-learning-and-improvement",
+        "title": "Demonstrate Learning and Improvement",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-behavioural-and-hr-interviews-best-practices-communicate-professionally",
+        "title": "Communicate Professionally",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

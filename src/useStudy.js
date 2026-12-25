@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { localDay, roadmap } from "../data/topics";
-import { forecast, setMinutes } from "../data/scheduler";
 
 const PROGRESS_KEY = "lock-in:completed";
 const REVIEWS_KEY = "lock-in:assigned-reviews";
@@ -15,7 +14,6 @@ function read(key) {
 }
 
 function loadStudy() {
-  // Previously checked items have no study date. Do not charge them to today.
   const ids = read(PROGRESS_KEY);
   const reviews = read(REVIEWS_KEY);
   const saved = read(STUDY_KEY);
@@ -23,15 +21,7 @@ function loadStudy() {
     completed: new Set(Array.isArray(ids) ? ids : []),
     assignedReviews: new Set(Array.isArray(reviews) ? reviews : []),
     completedOn: saved?.completedOn ?? {},
-    logs: saved?.logs ?? {},
-    timer: null,
-    baseline: saved?.baseline,
   };
-  if (!study.baseline) {
-    const day = localDay();
-    const { finish, jobFinish } = forecast(study.completed, study, day);
-    study.baseline = { day, finish, jobFinish };
-  }
   return study;
 }
 
@@ -68,13 +58,13 @@ export default function useStudy() {
   const { reviewId } = plan;
 
   useEffect(() => {
-    const { completed, assignedReviews, ...activity } = study;
+    const { completed, assignedReviews, completedOn } = study;
     const issued = new Set(assignedReviews);
     if (reviewId) issued.add(reviewId);
     try {
       localStorage.setItem(REVIEWS_KEY, JSON.stringify([...issued]));
       localStorage.setItem(PROGRESS_KEY, JSON.stringify([...completed]));
-      localStorage.setItem(STUDY_KEY, JSON.stringify(activity));
+      localStorage.setItem(STUDY_KEY, JSON.stringify({ completedOn }));
     } catch {
       // Only a failed write to external storage needs an extra render.
       // oxlint-disable-next-line react/set-state-in-effect
@@ -103,11 +93,5 @@ export default function useStudy() {
     [reviewId],
   );
 
-  const onMinutes = useCallback((track, minutes) => {
-    setSaveFailed(false);
-    const now = Date.now();
-    setStudy((prev) => setMinutes(prev, track, minutes, now));
-  }, []);
-
-  return { study, plan, day, saveFailed, toggleCompleted, onMinutes };
+  return { study, plan, day, saveFailed, toggleCompleted };
 }

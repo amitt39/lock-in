@@ -1,0 +1,531 @@
+[
+  {
+    "id": "prep-ai-engineering-technical-interviews-revision-groups",
+    "title": "Revision Groups",
+    "relatedTopicIds": [
+      "ai-engineering-introduction-to-ai-engineering",
+      "ai-engineering-python-for-ai-engineering",
+      "ai-engineering-mathematics-and-statistics-for-ai",
+      "ai-engineering-data-processing-and-preparation",
+      "ai-engineering-machine-learning-fundamentals",
+      "ai-engineering-deep-learning-fundamentals",
+      "ai-engineering-natural-language-processing",
+      "ai-engineering-transformers-and-attention-mechanism",
+      "ai-engineering-large-language-models",
+      "ai-engineering-tokenization-and-context-windows",
+      "ai-engineering-llm-apis-and-sdks",
+      "ai-engineering-prompt-engineering",
+      "ai-engineering-structured-outputs-and-function-calling",
+      "ai-engineering-embeddings-and-semantic-search",
+      "ai-engineering-vector-databases",
+      "ai-engineering-retrieval-augmented-generation",
+      "ai-engineering-advanced-rag",
+      "ai-engineering-document-processing-and-knowledge-ingestion",
+      "ai-engineering-application-development",
+      "ai-engineering-frameworks-and-orchestration",
+      "ai-engineering-agents",
+      "ai-engineering-tool-calling-and-external-integrations",
+      "ai-engineering-model-context-protocol",
+      "ai-engineering-agent-memory-and-context-engineering",
+      "ai-engineering-multi-agent-systems",
+      "ai-engineering-workflows-and-automation",
+      "ai-engineering-multimodal-ai",
+      "ai-engineering-open-source-models-and-local-inference",
+      "ai-engineering-fine-tuning-and-model-adaptation",
+      "ai-engineering-evaluations-and-benchmarking",
+      "ai-engineering-safety-security-and-guardrails",
+      "ai-engineering-llmops-and-production-deployment",
+      "ai-engineering-system-design",
+      "ai-engineering-performance-and-cost-optimization",
+      "ai-engineering-case-studies",
+      "ai-engineering-interview-questions"
+    ],
+    "topics": [
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-python",
+        "title": "Python",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-machine-learning-fundamentals",
+        "title": "Machine Learning Fundamentals",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-deep-learning",
+        "title": "Deep Learning",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-transformers",
+        "title": "Transformers",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-llms",
+        "title": "LLMs",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-tokenization",
+        "title": "Tokenization",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-prompt-engineering",
+        "title": "Prompt Engineering",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-llm-apis",
+        "title": "LLM APIs",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-structured-outputs",
+        "title": "Structured Outputs",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-embeddings",
+        "title": "Embeddings",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-vector-databases",
+        "title": "Vector Databases",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-rag",
+        "title": "RAG",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-ai-agents",
+        "title": "AI Agents",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-mcp",
+        "title": "MCP",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-agent-memory",
+        "title": "Agent Memory",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-multi-agent-systems",
+        "title": "Multi-Agent Systems",
+        "type": "revision",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-fine-tuning",
+        "title": "Fine-Tuning",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-ai-evaluations",
+        "title": "AI Evaluations",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-ai-safety",
+        "title": "AI Safety",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-llmops",
+        "title": "LLMOps",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-revision-groups-ai-system-design",
+        "title": "AI System Design",
+        "type": "revision",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-ai-engineering-technical-interviews-practical-challenges",
+    "title": "Practical Challenges",
+    "topics": [
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-an-llm-api-endpoint",
+        "title": "Implement an LLM API Endpoint",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-streaming-responses",
+        "title": "Implement Streaming Responses",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-structured-data-extraction",
+        "title": "Implement Structured Data Extraction",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-token-counting",
+        "title": "Implement Token Counting",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-semantic-search",
+        "title": "Implement Semantic Search",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-document-chunking",
+        "title": "Implement Document Chunking",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-build-a-basic-rag-pipeline",
+        "title": "Build a Basic RAG Pipeline",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-citation-support",
+        "title": "Implement Citation Support",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-tool-calling",
+        "title": "Implement Tool Calling",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-agent-memory",
+        "title": "Implement Agent Memory",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-an-ai-evaluation-script",
+        "title": "Implement an AI Evaluation Script",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-implement-provider-fallback",
+        "title": "Implement Provider Fallback",
+        "type": "coding-challenge",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-practical-challenges-calculate-ai-application-costs",
+        "title": "Calculate AI Application Costs",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-ai-engineering-technical-interviews-scenario-based-questions",
+    "title": "Scenario-Based Questions",
+    "topics": [
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-improve-rag-quality",
+        "title": "How Would You Improve RAG Quality?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-reduce-hallucinations",
+        "title": "How Would You Reduce Hallucinations?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-reduce-token-costs",
+        "title": "How Would You Reduce Token Costs?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-handle-long-conversations",
+        "title": "How Would You Handle Long Conversations?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-choose-an-embedding-model",
+        "title": "How Would You Choose an Embedding Model?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-handle-inaccurate-tool-calls",
+        "title": "How Would You Handle Inaccurate Tool Calls?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-protect-private-documents",
+        "title": "How Would You Protect Private Documents?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-evaluate-ai-responses",
+        "title": "How Would You Evaluate AI Responses?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-scale-an-ai-application",
+        "title": "How Would You Scale an AI Application?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-scenario-based-questions-how-would-you-handle-a-model-provider-outage",
+        "title": "How Would You Handle a Model Provider Outage?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-ai-engineering-technical-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-ai-fundamentals-interview",
+        "title": "AI Fundamentals Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-llm-interview",
+        "title": "LLM Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-rag-design-interview",
+        "title": "RAG Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-ai-agent-interview",
+        "title": "AI Agent Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-ai-application-coding-interview",
+        "title": "AI Application Coding Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-ai-evaluation-interview",
+        "title": "AI Evaluation Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-ai-system-design-interview",
+        "title": "AI System Design Interview",
+        "type": "mock-interview",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview",
+        "title": "Complete AI Engineering Interview",
+        "type": "mock-interview",
+        "topics": [
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-preparation",
+            "title": "Preparation",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-preparation-prepare-a-role-brief-and-timed-prompt-for-complete-ai-engineering-interview",
+                "title": "Prepare a Role Brief and Timed Prompt for Complete AI Engineering Interview",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-interview-session",
+            "title": "Interview Session",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-interview-session-complete-the-timed-interview",
+                "title": "Complete the Timed Interview",
+                "type": "mock-interview",
+                "priority": "P1",
+                "durationMinutes": 45,
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-follow-up-questions",
+            "title": "Follow-Up Questions",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-follow-up-questions-rehearse-follow-ups-from-complete-ai-engineering-interview",
+                "title": "Rehearse Follow-Ups from Complete AI Engineering Interview",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-self-evaluation",
+            "title": "Self-Evaluation",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-self-evaluation-score-accuracy-communication-and-time-management",
+                "title": "Score Accuracy, Communication and Time Management",
+                "type": "checklist-item",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-mistake-analysis",
+            "title": "Mistake Analysis",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-mistake-analysis-identify-the-highest-impact-mistakes",
+                "title": "Identify the Highest-Impact Mistakes",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          },
+          {
+            "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-targeted-revision",
+            "title": "Targeted Revision",
+            "topics": [
+              {
+                "id": "prep-ai-engineering-technical-interviews-mock-interviews-complete-ai-engineering-interview-targeted-revision-repeat-the-weakest-round-or-questions",
+                "title": "Repeat the Weakest Round or Questions",
+                "type": "revision",
+                "priority": "P1",
+                "topics": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-ai-engineering-technical-interviews-applied-revision",
+    "title": "Applied Revision",
+    "topics": [
+      {
+        "id": "prep-ai-engineering-technical-interviews-applied-revision-implement-a-basic-rag-pipeline-during-a-timed-coding-interview",
+        "title": "Implement a Basic RAG Pipeline During a Timed Coding Interview",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "relatedTopicIds": [
+          "ai-engineering-retrieval-augmented-generation"
+        ],
+        "topics": []
+      }
+    ]
+  }
+]

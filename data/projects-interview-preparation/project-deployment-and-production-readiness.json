@@ -1,0 +1,368 @@
+[
+  {
+    "id": "prep-project-deployment-and-production-readiness-environment-preparation",
+    "title": "Environment Preparation",
+    "topics": [
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-configure-development-environment",
+        "title": "Configure Development Environment",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-configure-staging-environment",
+        "title": "Configure Staging Environment",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-configure-production-environment",
+        "title": "Configure Production Environment",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-manage-environment-variables",
+        "title": "Manage Environment Variables",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-manage-secrets",
+        "title": "Manage Secrets",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-configure-database-connections",
+        "title": "Configure Database Connections",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-environment-preparation-configure-external-services",
+        "title": "Configure External Services",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-deployment-and-production-readiness-deployment-tasks",
+    "title": "Deployment Tasks",
+    "topics": [
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-create-production-builds",
+        "title": "Create Production Builds",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-create-dockerfiles",
+        "title": "Create Dockerfiles",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-docker-compose",
+        "title": "Configure Docker Compose",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-frontend-deployment",
+        "title": "Configure Frontend Deployment",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-backend-deployment",
+        "title": "Configure Backend Deployment",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-provision-a-managed-database",
+        "title": "Provision a Managed Database",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-domain-and-dns",
+        "title": "Configure Domain and DNS",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-https",
+        "title": "Configure HTTPS",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-reverse-proxy",
+        "title": "Configure Reverse Proxy",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-database-migrations",
+        "title": "Configure Database Migrations",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-configure-github-actions",
+        "title": "Configure GitHub Actions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-automate-tests",
+        "title": "Automate Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-automate-build-checks",
+        "title": "Automate Build Checks",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-define-deployment-procedures",
+        "title": "Define Deployment Procedures",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-deployment-tasks-define-rollback-procedures",
+        "title": "Define Rollback Procedures",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-deployment-and-production-readiness-production-readiness",
+    "title": "Production Readiness",
+    "topics": [
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-application-health-checks",
+        "title": "Application Health Checks",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-structured-logging",
+        "title": "Structured Logging",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-error-monitoring",
+        "title": "Error Monitoring",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-performance-monitoring",
+        "title": "Performance Monitoring",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-database-monitoring",
+        "title": "Database Monitoring",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-uptime-monitoring",
+        "title": "Uptime Monitoring",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-backup-configuration",
+        "title": "Backup Configuration",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-backup-restoration-testing",
+        "title": "Backup Restoration Testing",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-rate-limiting",
+        "title": "Rate Limiting",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-security-headers",
+        "title": "Security Headers",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-access-control-verification",
+        "title": "Access Control Verification",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-dependency-maintenance",
+        "title": "Dependency Maintenance",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-production-readiness-cost-monitoring",
+        "title": "Cost Monitoring",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-deployment-and-production-readiness-practical-scenarios",
+    "title": "Practical Scenarios",
+    "topics": [
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-diagnose-a-failed-deployment",
+        "title": "Diagnose a Failed Deployment",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-diagnose-a-missing-environment-variable",
+        "title": "Diagnose a Missing Environment Variable",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-handle-a-failed-database-migration",
+        "title": "Handle a Failed Database Migration",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-recover-from-a-deployment-regression",
+        "title": "Recover from a Deployment Regression",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-handle-a-temporarily-unavailable-database",
+        "title": "Handle a Temporarily Unavailable Database",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-diagnose-high-api-latency",
+        "title": "Diagnose High API Latency",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-practical-scenarios-investigate-production-errors",
+        "title": "Investigate Production Errors",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-deployment-and-production-readiness-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-did-you-deploy-your-application",
+        "title": "How Did You Deploy Your Application?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-does-your-ci-cd-pipeline-work",
+        "title": "How Does Your CI/CD Pipeline Work?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-would-you-roll-back-a-deployment",
+        "title": "How Would You Roll Back a Deployment?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-did-you-manage-production-secrets",
+        "title": "How Did You Manage Production Secrets?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-would-you-monitor-production-errors",
+        "title": "How Would You Monitor Production Errors?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-deployment-and-production-readiness-interview-questions-how-would-you-achieve-zero-downtime-deployment",
+        "title": "How Would You Achieve Zero-Downtime Deployment?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  }
+]

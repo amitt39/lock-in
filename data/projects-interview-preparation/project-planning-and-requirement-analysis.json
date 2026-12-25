@@ -1,0 +1,416 @@
+[
+  {
+    "id": "prep-project-planning-and-requirement-analysis-project-ideation",
+    "title": "Project Ideation",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-identify-real-world-problems",
+        "title": "Identify Real-World Problems",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-identify-target-users",
+        "title": "Identify Target Users",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-identify-existing-solutions",
+        "title": "Identify Existing Solutions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-analyze-competitor-applications",
+        "title": "Analyze Competitor Applications",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-identify-missing-features",
+        "title": "Identify Missing Features",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-define-a-unique-value-proposition",
+        "title": "Define a Unique Value Proposition",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-evaluate-project-feasibility",
+        "title": "Evaluate Project Feasibility",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-evaluate-technical-learning-value",
+        "title": "Evaluate Technical Learning Value",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-ideation-evaluate-portfolio-value",
+        "title": "Evaluate Portfolio Value",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-planning-and-requirement-analysis-requirement-gathering",
+    "title": "Requirement Gathering",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-functional-requirements",
+        "title": "Define Functional Requirements",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-non-functional-requirements",
+        "title": "Define Non-Functional Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-user-roles",
+        "title": "Define User Roles",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-user-permissions",
+        "title": "Define User Permissions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-user-stories",
+        "title": "Define User Stories",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-acceptance-criteria",
+        "title": "Define Acceptance Criteria",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-identify-edge-cases",
+        "title": "Identify Edge Cases",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-identify-business-rules",
+        "title": "Identify Business Rules",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-identify-external-dependencies",
+        "title": "Identify External Dependencies",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-requirement-gathering-define-data-requirements",
+        "title": "Define Data Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-planning-and-requirement-analysis-project-scope",
+    "title": "Project Scope",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-define-a-minimum-viable-product",
+        "title": "Define a Minimum Viable Product",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-separate-essential-and-optional-features",
+        "title": "Separate Essential and Optional Features",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-define-project-limitations",
+        "title": "Define Project Limitations",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-define-future-enhancements",
+        "title": "Define Future Enhancements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-prioritize-features",
+        "title": "Prioritize Features",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-estimate-implementation-time",
+        "title": "Estimate Implementation Time",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-define-development-milestones",
+        "title": "Define Development Milestones",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-identify-technical-risks",
+        "title": "Identify Technical Risks",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-project-scope-estimate-infrastructure-costs",
+        "title": "Estimate Infrastructure Costs",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-planning-and-requirement-analysis-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-write-a-product-requirements-document",
+        "title": "Write a Product Requirements Document",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-user-personas",
+        "title": "Create User Personas",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-user-journey-diagrams",
+        "title": "Create User Journey Diagrams",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-write-user-stories",
+        "title": "Write User Stories",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-a-feature-backlog",
+        "title": "Create a Feature Backlog",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-a-development-roadmap",
+        "title": "Create a Development Roadmap",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-a-github-project-board",
+        "title": "Create a GitHub Project Board",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-break-features-into-small-tasks",
+        "title": "Break Features into Small Tasks",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-create-an-mvp-release-checklist",
+        "title": "Create an MVP Release Checklist",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-practical-tasks-plan-a-complete-application-before-coding",
+        "title": "Plan a Complete Application Before Coding",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-planning-and-requirement-analysis-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-why-did-you-choose-this-project",
+        "title": "Why Did You Choose This Project?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-what-problem-does-your-project-solve",
+        "title": "What Problem Does Your Project Solve?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-who-are-your-target-users",
+        "title": "Who Are Your Target Users?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-how-did-you-gather-requirements",
+        "title": "How Did You Gather Requirements?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-how-did-you-prioritize-features",
+        "title": "How Did You Prioritize Features?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-what-did-you-exclude-from-the-mvp",
+        "title": "What Did You Exclude from the MVP?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-what-were-your-biggest-constraints",
+        "title": "What Were Your Biggest Constraints?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-interview-questions-how-would-you-handle-changing-requirements",
+        "title": "How Would You Handle Changing Requirements?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-planning-and-requirement-analysis-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-problem-statement-defined",
+        "title": "Problem Statement Defined",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-target-users-identified",
+        "title": "Target Users Identified",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-requirements-documented",
+        "title": "Requirements Documented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-mvp-scope-finalized",
+        "title": "MVP Scope Finalized",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-features-prioritized",
+        "title": "Features Prioritized",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-milestones-defined",
+        "title": "Milestones Defined",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-risks-identified",
+        "title": "Risks Identified",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-planning-and-requirement-analysis-final-checklist-development-tasks-created",
+        "title": "Development Tasks Created",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

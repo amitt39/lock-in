@@ -1,0 +1,484 @@
+[
+  {
+    "id": "prep-project-based-interviews-project-introduction",
+    "title": "Project Introduction",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-project-introduction-prepare-a-30-second-project-introduction",
+        "title": "Prepare a 30-Second Project Introduction",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-prepare-a-60-second-project-introduction",
+        "title": "Prepare a 60-Second Project Introduction",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-prepare-a-three-minute-project-walkthrough",
+        "title": "Prepare a Three-Minute Project Walkthrough",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-prepare-a-five-minute-technical-demonstration",
+        "title": "Prepare a Five-Minute Technical Demonstration",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-explain-the-problem-statement",
+        "title": "Explain the Problem Statement",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-explain-target-users",
+        "title": "Explain Target Users",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-explain-personal-contributions",
+        "title": "Explain Personal Contributions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-project-introduction-explain-project-outcomes",
+        "title": "Explain Project Outcomes",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-technical-questions",
+    "title": "Technical Questions",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-technical-questions-why-did-you-choose-this-project",
+        "title": "Why Did You Choose This Project?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-why-did-you-choose-this-technology-stack",
+        "title": "Why Did You Choose This Technology Stack?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-application-architecture",
+        "title": "Explain Your Application Architecture",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-database-schema",
+        "title": "Explain Your Database Schema",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-api-design",
+        "title": "Explain Your API Design",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-authentication-flow",
+        "title": "Explain Your Authentication Flow",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-authorization-logic",
+        "title": "Explain Your Authorization Logic",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-state-management",
+        "title": "Explain Your State Management",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-error-handling",
+        "title": "Explain Your Error Handling",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-testing-strategy",
+        "title": "Explain Your Testing Strategy",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-deployment-process",
+        "title": "Explain Your Deployment Process",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-security-measures",
+        "title": "Explain Your Security Measures",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-performance-optimizations",
+        "title": "Explain Your Performance Optimizations",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-ci-cd-pipeline",
+        "title": "Explain Your CI/CD Pipeline",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-technical-questions-explain-your-monitoring-strategy",
+        "title": "Explain Your Monitoring Strategy",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-engineering-challenges",
+    "title": "Engineering Challenges",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-was-the-hardest-feature-you-implemented",
+        "title": "What Was the Hardest Feature You Implemented?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-was-the-most-difficult-bug-you-fixed",
+        "title": "What Was the Most Difficult Bug You Fixed?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-technical-decisions-did-you-make",
+        "title": "What Technical Decisions Did You Make?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-alternatives-did-you-consider",
+        "title": "What Alternatives Did You Consider?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-was-your-biggest-engineering-mistake",
+        "title": "What Was Your Biggest Engineering Mistake?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-what-technical-debt-exists",
+        "title": "What Technical Debt Exists?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-how-did-you-handle-changing-requirements",
+        "title": "How Did You Handle Changing Requirements?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-engineering-challenges-how-did-you-validate-your-implementation",
+        "title": "How Did You Validate Your Implementation?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-scaling-scenarios",
+    "title": "Scaling Scenarios",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-what-happens-if-one-million-users-join",
+        "title": "What Happens If One Million Users Join?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-what-happens-if-your-database-fails",
+        "title": "What Happens If Your Database Fails?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-what-happens-if-redis-fails",
+        "title": "What Happens If Redis Fails?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-how-would-you-handle-concurrent-users",
+        "title": "How Would You Handle Concurrent Users?",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-how-would-you-handle-slow-apis",
+        "title": "How Would You Handle Slow APIs?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-how-would-you-reduce-costs",
+        "title": "How Would You Reduce Costs?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-how-would-you-improve-reliability",
+        "title": "How Would You Improve Reliability?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-scaling-scenarios-how-would-you-support-multiple-regions",
+        "title": "How Would You Support Multiple Regions?",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-ai-project-questions",
+    "title": "AI Project Questions",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-why-did-you-choose-this-model",
+        "title": "Why Did You Choose This Model?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-design-your-prompts",
+        "title": "How Did You Design Your Prompts?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-handle-hallucinations",
+        "title": "How Did You Handle Hallucinations?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-evaluate-ai-quality",
+        "title": "How Did You Evaluate AI Quality?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-control-token-costs",
+        "title": "How Did You Control Token Costs?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-protect-user-data",
+        "title": "How Did You Protect User Data?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-why-did-you-choose-rag-or-fine-tuning",
+        "title": "Why Did You Choose RAG or Fine-Tuning?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-ai-project-questions-how-did-you-handle-unreliable-model-outputs",
+        "title": "How Did You Handle Unreliable Model Outputs?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-mock-interviews",
+    "title": "Mock Interviews",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-mock-interviews-frontend-project-walkthrough",
+        "title": "Frontend Project Walkthrough",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-mock-interviews-backend-project-walkthrough",
+        "title": "Backend Project Walkthrough",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-mock-interviews-full-stack-project-walkthrough",
+        "title": "Full-Stack Project Walkthrough",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-mock-interviews-ai-project-walkthrough",
+        "title": "AI Project Walkthrough",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-mock-interviews-capstone-architecture-interview",
+        "title": "Capstone Architecture Interview",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-mock-interviews-technical-deep-dive-with-follow-up-questions",
+        "title": "Technical Deep Dive with Follow-Up Questions",
+        "type": "mock-interview",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-based-interviews-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-explain-every-resume-project",
+        "title": "Can Explain Every Resume Project",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-draw-each-project-architecture",
+        "title": "Can Draw Each Project Architecture",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-explain-every-technology-choice",
+        "title": "Can Explain Every Technology Choice",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-demonstrate-core-features",
+        "title": "Can Demonstrate Core Features",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-explain-personal-contributions",
+        "title": "Can Explain Personal Contributions",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-explain-major-bugs-and-fixes",
+        "title": "Can Explain Major Bugs and Fixes",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-explain-limitations",
+        "title": "Can Explain Limitations",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-discuss-future-improvements",
+        "title": "Can Discuss Future Improvements",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-based-interviews-final-checklist-can-defend-all-resume-metrics",
+        "title": "Can Defend All Resume Metrics",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

@@ -8,22 +8,12 @@ import {
   formatLocalDate,
   learningPrompt,
   promptTemplateId,
-  isMilestone,
   localDay,
   readyToStudy,
   roadmap,
   roadmapDate,
   trackTitles,
 } from "./topics.js";
-
-import {
-  dailyTime,
-  estimates,
-  forecast,
-  loggedTime,
-  setMinutes,
-  toggleTimer,
-} from "./scheduler.js";
 
 const byId = (rows) => new Map(rows.map((row) => [row.id, row]));
 const topics = byId(curriculum.topics);
@@ -222,8 +212,6 @@ test("recommendations advance independently and carry unfinished work across day
   assert.equal(later.objectives.dsa, initial.objectives.dsa);
   assert.equal(later.objectives.ai, undefined);
   assert.equal(later.objectives.problem, undefined);
-  assert.equal(later.aiDone.id, "AI-01-001");
-  assert.equal(later.problemDone.id, "DSA-P001");
   const next = plan(4);
   assert.equal(next.objectives.dsa, initial.objectives.dsa);
   assert.equal(next.objectives.fullstack, later.objectives.fullstack);
@@ -285,111 +273,6 @@ test("roadmap dates follow local calendar days across year, queue and leap day b
   assert.equal(roadmapDate(432), "29.FEB.2028");
   assert.equal(roadmapDate(433), "01.MAR.2028");
   assert.equal(formatLocalDate(new Date(2026, 11, 25, 23, 59)), roadmapDate(1));
-});
-
-test("day counts include completed items and update independently of other days", () => {
-  const done = new Set(initial.slice(0, 3));
-  const plan = roadmap(done);
-  assert.deepEqual(plan.days.get(0), { number: 1, start: 0, done: 3, total: 9 });
-  done.add(initial[9]);
-  done.delete(initial[0]);
-  const updated = roadmap(done);
-  assert.equal(updated.days.get(0).done, 2);
-  assert.equal(updated.days.get(9).done, 1);
-
-  const finished = roadmap(new Set(items.map((item) => item.id)));
-  assert.equal(finished.nextIndex, -1);
-  let count = 0;
-  for (const [index, day] of finished.days) {
-    assert.equal(index, count);
-    assert.equal(day.done, day.total);
-    count += day.total;
-  }
-  assert.equal(count, finished.items.length);
-});
-
-const blank = { logs: {}, completedOn: {}, timer: null };
-test("timers switch tracks, split at midnight, and never complete topics", () => {
-  const time = new Date(2026, 11, 25, 23, 55).getTime();
-  assert.equal(localDay(new Date(time)), 1);
-  const running = toggleTimer(blank, "fullstack", time);
-  const restored = JSON.parse(JSON.stringify(running));
-  const switched = toggleTimer(restored, "dsa", time + 600000);
-  const logs = loggedTime(switched, time + 660000);
-  assert.deepEqual(logs[1], { fullstack: 300 });
-  assert.deepEqual(logs[2], { fullstack: 300, dsa: 60 });
-  const paused = toggleTimer(switched, "dsa", time + 660000);
-  assert.equal(paused.timer, null);
-  assert.deepEqual(loggedTime(paused, time + 3600000), logs);
-  const edited = setMinutes(paused, "ai", 30, time + 660000);
-  assert.deepEqual(edited.logs[2], { fullstack: 300, dsa: 60, ai: 1800 });
-  assert.equal(forecast(new Set(), edited, 2).done, 0);
-  assert.deepEqual(dailyTime({ fullstack: 7200, complementary: 1200 }), {
-    actual: 8400,
-    credited: 75,
-  });
-  assert.deepEqual(dailyTime({ fullstack: 5400, dsa: 1500, ai: 1200 }), {
-    actual: 8100,
-    credited: 120,
-  });
-});
-
-test("forecasts respond to depth, completion, track pace and missed days", () => {
-  const base = forecast(new Set(), blank, 1);
-  const baseline = { day: 1, finish: base.finish };
-  assert.equal(base.remaining, curriculum.topicCount);
-  assert.equal(base.gained, 0);
-  assert.ok(base.jobFinish < base.finish);
-  assert.ok(base.byTrack.ai.days >= 2926);
-  assert.ok(base.byTrack.dsa.days >= 216);
-  for (let n = 1; n < 5; n++) {
-    assert.ok(estimates["L" + n] < estimates["L" + (n + 1)]);
-  }
-  const logs = {};
-  for (let day = 1; day <= 12; day++) {
-    logs[day] = { fullstack: 150 * 60, dsa: 50 * 60, ai: 40 * 60, complementary: 30 * 60 };
-  }
-  const faster = forecast(new Set(), { ...blank, logs, baseline }, 12);
-  assert.ok(faster.gained > 0);
-  assert.ok(faster.days < base.days);
-  assert.ok(faster.jobFinish < base.jobFinish);
-  assert.equal(faster.byTrack.ai.days, 2926);
-  assert.equal(faster.byTrack.fullstack.total, 1800);
-  assert.ok(forecast(new Set(), { ...blank, baseline }, 12).gained < 0);
-
-  const ids = new Set(["AI-01-001"]);
-  const withWork = forecast(ids, { logs, baseline, completedOn: { "AI-01-001": 12 } }, 12);
-  assert.equal(withWork.done, 1);
-  assert.equal(withWork.byTrack.ai.days, 2926);
-  assert.ok(withWork.byTrack.ai.costs.L1 > estimates.L1);
-  assert.equal(withWork.byTrack.ai.costs.L5, estimates.L5);
-  assert.equal(withWork.byTrack.fullstack.days, faster.byTrack.fullstack.days);
-});
-
-test("job readiness finishes with required job-first work, separate from curriculum completion", () => {
-  const milestones = items.filter(isMilestone);
-  assert.ok(milestones.some((i) => i.id === "LAB-068"));
-  assert.ok(
-    milestones.every((i) => i.track !== "complementary" && i.stage !== "continuation"),
-  );
-  const done = new Set(milestones.map((i) => i.id));
-  const result = forecast(done, blank, 1);
-  assert.equal(result.jobDays, 0);
-  assert.ok(result.days > 0);
-  const completed = forecast(new Set(items.map((i) => i.id)), blank, 10);
-  assert.equal(completed.days, 0);
-  assert.equal(completed.remaining, 0);
-  assert.equal(completed.minutes, 0);
-});
-
-test("even a fast DSA pace cannot forecast more than one attempted problem per day", () => {
-  const done = new Set(items.filter((item) => !item.problemId).map((item) => item.id));
-  const logs = { 1: { dsa: 600 * 60 } };
-  const stats = forecast(done, { ...blank, logs }, 1);
-  assert.equal(stats.byTrack.dsa.days, dsa.initialAttemptCount);
-  assert.equal(stats.byTrack.dsa.remaining, 0);
-  done.add("DSA-P001");
-  const study = { logs, completedOn: { "DSA-P001": 1 } };
-  assert.equal(forecast(done, study, 1).byTrack.dsa.days, dsa.initialAttemptCount);
-  assert.equal(forecast(done, study, 2).byTrack.dsa.days, dsa.initialAttemptCount - 1);
+  assert.equal(localDay(new Date(2026, 11, 25, 23, 59)), 1);
+  assert.equal(localDay(new Date(2027, 6, 28, 12)), 216);
 });

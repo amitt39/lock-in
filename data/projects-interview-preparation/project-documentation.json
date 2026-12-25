@@ -1,0 +1,313 @@
+[
+  {
+    "id": "prep-project-documentation-documentation-fundamentals",
+    "title": "Documentation Fundamentals",
+    "topics": [
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-readme-structure",
+        "title": "README Structure",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-technical-documentation",
+        "title": "Technical Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-user-documentation",
+        "title": "User Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-api-documentation",
+        "title": "API Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-architecture-documentation",
+        "title": "Architecture Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-deployment-documentation",
+        "title": "Deployment Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-architecture-decision-records",
+        "title": "Architecture Decision Records",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-documentation-fundamentals-changelogs",
+        "title": "Changelogs",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-documentation-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-project-documentation-practical-tasks-write-a-project-overview",
+        "title": "Write a Project Overview",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-explain-the-problem-statement",
+        "title": "Explain the Problem Statement",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-target-users",
+        "title": "Document Target Users",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-list-features",
+        "title": "List Features",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-technology-choices",
+        "title": "Document Technology Choices",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-installation-instructions",
+        "title": "Create Installation Instructions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-environment-variables",
+        "title": "Document Environment Variables",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-an-example-environment-file",
+        "title": "Create an Example Environment File",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-database-setup",
+        "title": "Document Database Setup",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-development-commands",
+        "title": "Document Development Commands",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-testing-commands",
+        "title": "Document Testing Commands",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-deployment-steps",
+        "title": "Document Deployment Steps",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-api-documentation",
+        "title": "Create API Documentation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-an-architecture-diagram",
+        "title": "Create an Architecture Diagram",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-an-er-diagram",
+        "title": "Create an ER Diagram",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-add-screenshots",
+        "title": "Add Screenshots",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-record-a-demo-video",
+        "title": "Record a Demo Video",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-known-limitations",
+        "title": "Document Known Limitations",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-document-future-improvements",
+        "title": "Document Future Improvements",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-create-a-contribution-guide",
+        "title": "Create a Contribution Guide",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-practical-tasks-add-license-information",
+        "title": "Add License Information",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-documentation-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-project-documentation-final-checklist-fresh-setup-instructions-verified",
+        "title": "Fresh Setup Instructions Verified",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-all-links-working",
+        "title": "All Links Working",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-screenshots-updated",
+        "title": "Screenshots Updated",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-api-documentation-accurate",
+        "title": "API Documentation Accurate",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-no-secrets-included",
+        "title": "No Secrets Included",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-architecture-diagram-accurate",
+        "title": "Architecture Diagram Accurate",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-project-demo-available",
+        "title": "Project Demo Available",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-final-checklist-limitations-documented",
+        "title": "Limitations Documented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-documentation-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-project-documentation-interview-questions-how-would-another-developer-run-your-project",
+        "title": "How Would Another Developer Run Your Project?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-interview-questions-how-did-you-document-your-architecture",
+        "title": "How Did You Document Your Architecture?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-interview-questions-what-are-your-project-s-limitations",
+        "title": "What Are Your Project's Limitations?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-documentation-interview-questions-what-technical-decisions-did-you-document",
+        "title": "What Technical Decisions Did You Document?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "prep-personal-branding-and-networking-concepts",
+    "title": "Concepts",
+    "topics": [
+      {
+        "id": "prep-personal-branding-and-networking-concepts-professional-personal-branding",
+        "title": "Professional Personal Branding",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-building-technical-credibility",
+        "title": "Building Technical Credibility",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-networking-fundamentals",
+        "title": "Networking Fundamentals",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-technical-communities",
+        "title": "Technical Communities",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-professional-relationships",
+        "title": "Professional Relationships",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-referral-fundamentals",
+        "title": "Referral Fundamentals",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-recruiter-communication",
+        "title": "Recruiter Communication",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-engineering-communities",
+        "title": "Engineering Communities",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-technical-writing",
+        "title": "Technical Writing",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-concepts-learning-in-public",
+        "title": "Learning in Public",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-personal-branding-and-networking-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-30-second-introduction",
+        "title": "Prepare a 30-Second Introduction",
+        "type": "career-task",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-60-second-introduction",
+        "title": "Prepare a 60-Second Introduction",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-identify-relevant-developer-communities",
+        "title": "Identify Relevant Developer Communities",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-identify-alumni-working-in-target-roles",
+        "title": "Identify Alumni Working in Target Roles",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-connection-request",
+        "title": "Prepare a Connection Request",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-referral-request",
+        "title": "Prepare a Referral Request",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-recruiter-introduction",
+        "title": "Prepare a Recruiter Introduction",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-follow-up-message",
+        "title": "Prepare a Follow-Up Message",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-write-a-technical-blog-post",
+        "title": "Write a Technical Blog Post",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-document-a-project-development-journey",
+        "title": "Document a Project Development Journey",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-write-an-engineering-case-study",
+        "title": "Write an Engineering Case Study",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-prepare-a-project-demonstration",
+        "title": "Prepare a Project Demonstration",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-practical-tasks-create-a-networking-contact-tracker",
+        "title": "Create a Networking Contact Tracker",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-personal-branding-and-networking-best-practices",
+    "title": "Best Practices",
+    "topics": [
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-personalize-professional-messages",
+        "title": "Personalize Professional Messages",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-respect-other-people-s-time",
+        "title": "Respect Other People's Time",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-ask-specific-questions",
+        "title": "Ask Specific Questions",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-demonstrate-relevant-work",
+        "title": "Demonstrate Relevant Work",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-avoid-repetitive-outreach",
+        "title": "Avoid Repetitive Outreach",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-maintain-genuine-professional-relationships",
+        "title": "Maintain Genuine Professional Relationships",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-best-practices-communicate-progress-honestly",
+        "title": "Communicate Progress Honestly",
+        "type": "checklist-item",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-personal-branding-and-networking-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-personal-branding-and-networking-interview-questions-explain-your-professional-interests",
+        "title": "Explain Your Professional Interests",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-interview-questions-what-are-you-currently-learning",
+        "title": "What Are You Currently Learning?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-interview-questions-how-do-you-stay-updated-with-technology",
+        "title": "How Do You Stay Updated with Technology?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-personal-branding-and-networking-interview-questions-how-do-you-contribute-to-the-developer-community",
+        "title": "How Do You Contribute to the Developer Community?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "prep-project-testing-and-quality-assurance-testing-strategy",
+    "title": "Testing Strategy",
+    "topics": [
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-define-critical-user-journeys",
+        "title": "Define Critical User Journeys",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-identify-high-risk-features",
+        "title": "Identify High-Risk Features",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-create-a-test-plan",
+        "title": "Create a Test Plan",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-define-test-coverage-goals",
+        "title": "Define Test Coverage Goals",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-identify-boundary-conditions",
+        "title": "Identify Boundary Conditions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-testing-strategy-define-acceptance-criteria",
+        "title": "Define Acceptance Criteria",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-testing-and-quality-assurance-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-write-unit-tests",
+        "title": "Write Unit Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-write-integration-tests",
+        "title": "Write Integration Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-write-api-tests",
+        "title": "Write API Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-write-component-tests",
+        "title": "Write Component Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-write-end-to-end-tests",
+        "title": "Write End-to-End Tests",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-authentication",
+        "title": "Test Authentication",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-authorization",
+        "title": "Test Authorization",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-form-validation",
+        "title": "Test Form Validation",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-database-transactions",
+        "title": "Test Database Transactions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-concurrent-operations",
+        "title": "Test Concurrent Operations",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-error-handling",
+        "title": "Test Error Handling",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-loading-states",
+        "title": "Test Loading States",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-empty-states",
+        "title": "Test Empty States",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-responsive-layouts",
+        "title": "Test Responsive Layouts",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-accessibility",
+        "title": "Test Accessibility",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-browser-compatibility",
+        "title": "Test Browser Compatibility",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-api-failure-recovery",
+        "title": "Test API Failure Recovery",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-file-uploads",
+        "title": "Test File Uploads",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-third-party-integration-failures",
+        "title": "Test Third-Party Integration Failures",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-practical-tasks-test-ai-features-where-applicable",
+        "title": "Test AI Features Where Applicable",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist",
+    "title": "Quality Assurance Checklist",
+    "topics": [
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-remove-debug-statements",
+        "title": "Remove Debug Statements",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-fix-console-errors",
+        "title": "Fix Console Errors",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-fix-typescript-errors",
+        "title": "Fix TypeScript Errors",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-resolve-linting-issues",
+        "title": "Resolve Linting Issues",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-input-validation",
+        "title": "Verify Input Validation",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-error-messages",
+        "title": "Verify Error Messages",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-data-persistence",
+        "title": "Verify Data Persistence",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-navigation",
+        "title": "Verify Navigation",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-edge-cases",
+        "title": "Verify Edge Cases",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-production-build",
+        "title": "Verify Production Build",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-quality-assurance-checklist-verify-automated-tests",
+        "title": "Verify Automated Tests",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-testing-and-quality-assurance-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-how-did-you-test-your-application",
+        "title": "How Did You Test Your Application?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-which-tests-did-you-prioritize",
+        "title": "Which Tests Did You Prioritize?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-what-bugs-did-your-tests-catch",
+        "title": "What Bugs Did Your Tests Catch?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-how-would-you-test-external-apis",
+        "title": "How Would You Test External APIs?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-how-did-you-ensure-application-reliability",
+        "title": "How Did You Ensure Application Reliability?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-testing-and-quality-assurance-interview-questions-how-would-you-prevent-regressions",
+        "title": "How Would You Prevent Regressions?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  }
+]

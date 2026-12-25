@@ -1,0 +1,752 @@
+[
+  {
+    "id": "prep-machine-coding-rounds-frontend-challenges",
+    "title": "Frontend Challenges",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-counter",
+        "title": "Build a Counter",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-todo-application",
+        "title": "Build a Todo Application",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-tabs",
+        "title": "Build Tabs",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-an-accordion",
+        "title": "Build an Accordion",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-modal",
+        "title": "Build a Modal",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-star-rating-component",
+        "title": "Build a Star Rating Component",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-toast-notification-system",
+        "title": "Build a Toast Notification System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-multi-select-dropdown",
+        "title": "Build a Multi-Select Dropdown",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-search-autocomplete",
+        "title": "Build Search Autocomplete",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-debounced-search-interface",
+        "title": "Build a Debounced Search Interface",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-paginated-table",
+        "title": "Build a Paginated Table",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-infinite-scrolling",
+        "title": "Build Infinite Scrolling",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-file-explorer",
+        "title": "Build a File Explorer",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-nested-comments",
+        "title": "Build Nested Comments",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-shopping-cart",
+        "title": "Build a Shopping Cart",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-multi-step-form",
+        "title": "Build a Multi-Step Form",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-an-image-carousel",
+        "title": "Build an Image Carousel",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-calendar",
+        "title": "Build a Calendar",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-drag-and-drop-kanban-board",
+        "title": "Build a Drag-and-Drop Kanban Board",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-virtualized-list",
+        "title": "Build a Virtualized List",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-tic-tac-toe-game",
+        "title": "Build a Tic-Tac-Toe Game",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-stopwatch",
+        "title": "Build a Stopwatch",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-progress-bar-system",
+        "title": "Build a Progress Bar System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-an-accessible-command-palette",
+        "title": "Build an Accessible Command Palette",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-frontend-challenges-build-a-recursive-curriculum-tree",
+        "title": "Build a Recursive Curriculum Tree",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-javascript-challenges",
+    "title": "JavaScript Challenges",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-debounce",
+        "title": "Implement Debounce",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-throttle",
+        "title": "Implement Throttle",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-memoization",
+        "title": "Implement Memoization",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-currying",
+        "title": "Implement Currying",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-deep-clone-for-supported-types",
+        "title": "Implement Deep Clone for Supported Types",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-promise-all",
+        "title": "Implement Promise.all",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-promise-allsettled",
+        "title": "Implement Promise.allSettled",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-promise-race",
+        "title": "Implement Promise.race",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-an-event-emitter",
+        "title": "Implement an Event Emitter",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-a-task-queue",
+        "title": "Implement a Task Queue",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-a-concurrency-limiter",
+        "title": "Implement a Concurrency Limiter",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-array-method-polyfills",
+        "title": "Implement Array Method Polyfills",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-function-bind",
+        "title": "Implement Function.bind",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-nested-object-access",
+        "title": "Implement Nested Object Access",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-javascript-challenges-implement-a-retry-utility",
+        "title": "Implement a Retry Utility",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-backend-challenges",
+    "title": "Backend Challenges",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-crud-api",
+        "title": "Build a CRUD API",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-registration-and-login-api",
+        "title": "Build a Registration and Login API",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-role-based-authorization",
+        "title": "Implement Role-Based Authorization",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-pagination-and-filtering",
+        "title": "Implement Pagination and Filtering",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-file-uploads",
+        "title": "Implement File Uploads",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-url-shortener",
+        "title": "Build a URL Shortener",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-rate-limiter",
+        "title": "Build a Rate Limiter",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-a-caching-layer",
+        "title": "Implement a Caching Layer",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-a-background-job-queue",
+        "title": "Implement a Background Job Queue",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-notification-service",
+        "title": "Build a Notification Service",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-booking-api",
+        "title": "Build a Booking API",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-an-inventory-management-api",
+        "title": "Build an Inventory Management API",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-an-order-processing-api",
+        "title": "Build an Order Processing API",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-build-a-websocket-chat-server",
+        "title": "Build a WebSocket Chat Server",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-backend-challenges-implement-idempotent-request-processing",
+        "title": "Implement Idempotent Request Processing",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-full-stack-challenges",
+    "title": "Full-Stack Challenges",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-notes-application-with-authentication",
+        "title": "Build a Notes Application with Authentication",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-an-expense-tracker",
+        "title": "Build an Expense Tracker",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-bookmark-manager",
+        "title": "Build a Bookmark Manager",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-product-catalog",
+        "title": "Build a Product Catalog",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-polling-application",
+        "title": "Build a Polling Application",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-job-application-tracker",
+        "title": "Build a Job Application Tracker",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-task-management-dashboard",
+        "title": "Build a Task Management Dashboard",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-full-stack-challenges-build-a-learning-progress-tracker",
+        "title": "Build a Learning Progress Tracker",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-object-oriented-machine-coding",
+    "title": "Object-Oriented Machine Coding",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-parking-lot",
+        "title": "Parking Lot",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-splitwise",
+        "title": "Splitwise",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-snake-and-ladder",
+        "title": "Snake and Ladder",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-vending-machine",
+        "title": "Vending Machine",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-tic-tac-toe",
+        "title": "Tic-Tac-Toe",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-elevator-system",
+        "title": "Elevator System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-lru-cache",
+        "title": "LRU Cache",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-meeting-room-scheduler",
+        "title": "Meeting Room Scheduler",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-in-memory-database",
+        "title": "In-Memory Database",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-object-oriented-machine-coding-inventory-management-system",
+        "title": "Inventory Management System",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-timed-practice",
+    "title": "Timed Practice",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-30-minute-coding-exercise",
+        "title": "30-Minute Coding Exercise",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 30,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-45-minute-frontend-challenge",
+        "title": "45-Minute Frontend Challenge",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 45,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-60-minute-backend-challenge",
+        "title": "60-Minute Backend Challenge",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 60,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-90-minute-machine-coding-round",
+        "title": "90-Minute Machine Coding Round",
+        "type": "coding-challenge",
+        "priority": "P0",
+        "durationMinutes": 90,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-120-minute-full-stack-challenge",
+        "title": "120-Minute Full-Stack Challenge",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "durationMinutes": 120,
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-machine-coding-without-ai-assistance",
+        "title": "Machine Coding Without AI Assistance",
+        "type": "coding-challenge",
+        "priority": "P2",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-timed-practice-machine-coding-with-follow-up-requirements",
+        "title": "Machine Coding with Follow-Up Requirements",
+        "type": "coding-challenge",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-machine-coding-rounds-evaluation-checklist",
+    "title": "Evaluation Checklist",
+    "topics": [
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-requirements-understood",
+        "title": "Requirements Understood",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-core-features-working",
+        "title": "Core Features Working",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-code-readable",
+        "title": "Code Readable",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-components-modular",
+        "title": "Components Modular",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-edge-cases-handled",
+        "title": "Edge Cases Handled",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-error-handling-implemented",
+        "title": "Error Handling Implemented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-time-complexity-explained",
+        "title": "Time Complexity Explained",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-tests-added-where-appropriate",
+        "title": "Tests Added Where Appropriate",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-solution-demonstrated",
+        "title": "Solution Demonstrated",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-machine-coding-rounds-evaluation-checklist-follow-up-questions-answered",
+        "title": "Follow-Up Questions Answered",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

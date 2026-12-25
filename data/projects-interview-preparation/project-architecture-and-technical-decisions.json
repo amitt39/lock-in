@@ -1,0 +1,375 @@
+[
+  {
+    "id": "prep-project-architecture-and-technical-decisions-architecture-planning",
+    "title": "Architecture Planning",
+    "topics": [
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-select-an-application-architecture",
+        "title": "Select an Application Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-frontend-responsibilities",
+        "title": "Define Frontend Responsibilities",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-backend-responsibilities",
+        "title": "Define Backend Responsibilities",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-application-modules",
+        "title": "Define Application Modules",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-service-boundaries",
+        "title": "Define Service Boundaries",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-design-data-flow",
+        "title": "Design Data Flow",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-identify-external-integrations",
+        "title": "Identify External Integrations",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-authentication-architecture",
+        "title": "Define Authentication Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-authorization-architecture",
+        "title": "Define Authorization Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-storage-requirements",
+        "title": "Define Storage Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-deployment-architecture",
+        "title": "Define Deployment Architecture",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-architecture-planning-define-monitoring-requirements",
+        "title": "Define Monitoring Requirements",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-architecture-and-technical-decisions-technology-selection",
+    "title": "Technology Selection",
+    "topics": [
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-frontend-framework",
+        "title": "Choose a Frontend Framework",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-backend-framework",
+        "title": "Choose a Backend Framework",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-programming-language",
+        "title": "Choose a Programming Language",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-database",
+        "title": "Choose a Database",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-an-orm",
+        "title": "Choose an ORM",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-an-authentication-strategy",
+        "title": "Choose an Authentication Strategy",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-state-management-solution",
+        "title": "Choose a State Management Solution",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-testing-framework",
+        "title": "Choose a Testing Framework",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-a-deployment-platform",
+        "title": "Choose a Deployment Platform",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-choose-an-ai-provider-where-required",
+        "title": "Choose an AI Provider Where Required",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-technology-selection-evaluate-third-party-dependencies",
+        "title": "Evaluate Third-Party Dependencies",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-architecture-and-technical-decisions-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-create-a-high-level-architecture-diagram",
+        "title": "Create a High-Level Architecture Diagram",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-create-a-low-level-design-diagram",
+        "title": "Create a Low-Level Design Diagram",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-create-an-entity-relationship-diagram",
+        "title": "Create an Entity-Relationship Diagram",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-create-a-database-schema",
+        "title": "Create a Database Schema",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-define-api-contracts",
+        "title": "Define API Contracts",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-define-folder-structure",
+        "title": "Define Folder Structure",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-define-error-handling-conventions",
+        "title": "Define Error Handling Conventions",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-define-naming-conventions",
+        "title": "Define Naming Conventions",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-define-environment-configuration",
+        "title": "Define Environment Configuration",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-write-architecture-decision-records",
+        "title": "Write Architecture Decision Records",
+        "type": "practical-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-practical-tasks-create-a-technical-design-document",
+        "title": "Create a Technical Design Document",
+        "type": "practical-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-architecture-and-technical-decisions-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-why-did-you-choose-your-technology-stack",
+        "title": "Why Did You Choose Your Technology Stack?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-why-did-you-choose-this-architecture",
+        "title": "Why Did You Choose This Architecture?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-why-did-you-choose-postgresql-or-mongodb",
+        "title": "Why Did You Choose PostgreSQL or MongoDB?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-why-did-you-choose-react-or-next-js",
+        "title": "Why Did You Choose React or Next.js?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-how-did-you-separate-business-logic",
+        "title": "How Did You Separate Business Logic?",
+        "type": "interview-question",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-what-alternatives-did-you-consider",
+        "title": "What Alternatives Did You Consider?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-how-would-you-scale-your-application",
+        "title": "How Would You Scale Your Application?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-interview-questions-what-would-you-change-if-you-started-again",
+        "title": "What Would You Change If You Started Again?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-project-architecture-and-technical-decisions-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-technology-stack-finalized",
+        "title": "Technology Stack Finalized",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-architecture-diagram-completed",
+        "title": "Architecture Diagram Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-database-schema-completed",
+        "title": "Database Schema Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-api-contracts-defined",
+        "title": "API Contracts Defined",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-application-structure-defined",
+        "title": "Application Structure Defined",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-security-requirements-defined",
+        "title": "Security Requirements Defined",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-project-architecture-and-technical-decisions-final-checklist-important-decisions-documented",
+        "title": "Important Decisions Documented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]

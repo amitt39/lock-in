@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "prep-production-grade-capstone-projects-lock-in",
+    "title": "LOCK IN",
+    "type": "capstone",
+    "category": "capstone",
+    "difficulty": "Advanced",
+    "optional": true,
+    "recommended": true,
+    "topics": [
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning",
+        "title": "Requirements and Planning",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-target-users",
+            "title": "Define Target Users",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-learning-workflows",
+            "title": "Define Learning Workflows",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-subject-hierarchy",
+            "title": "Define Subject Hierarchy",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-topic-completion-rules",
+            "title": "Define Topic Completion Rules",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-daily-learning-goals",
+            "title": "Define Daily Learning Goals",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-revision-requirements",
+            "title": "Define Revision Requirements",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-ai-integration-requirements",
+            "title": "Define AI Integration Requirements",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-requirements-and-planning-define-analytics-requirements",
+            "title": "Define Analytics Requirements",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-frontend",
+        "title": "Frontend",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-build-a-responsive-application-layout",
+            "title": "Build a Responsive Application Layout",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-build-today-dashboard",
+            "title": "Build Today Dashboard",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-build-recursive-curriculum-tree",
+            "title": "Build Recursive Curriculum Tree",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-topic-search",
+            "title": "Implement Topic Search",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-priority-filters",
+            "title": "Implement Priority Filters",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-progress-tracking",
+            "title": "Implement Progress Tracking",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-study-timer",
+            "title": "Implement Study Timer",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-revision-interface",
+            "title": "Implement Revision Interface",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-dsa-problem-tracker",
+            "title": "Implement DSA Problem Tracker",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-interview-practice-interface",
+            "title": "Implement Interview Practice Interface",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-build-analytics-dashboard",
+            "title": "Build Analytics Dashboard",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-theme-persistence",
+            "title": "Implement Theme Persistence",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-keyboard-navigation",
+            "title": "Implement Keyboard Navigation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-frontend-implement-accessible-components",
+            "title": "Implement Accessible Components",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-backend",
+        "title": "Backend",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-user-registration-and-login",
+            "title": "User Registration and Login",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-user-profile-management",
+            "title": "User Profile Management",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-curriculum-api",
+            "title": "Curriculum API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-progress-tracking-api",
+            "title": "Progress Tracking API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-study-session-api",
+            "title": "Study Session API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-daily-recommendation-api",
+            "title": "Daily Recommendation API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-revision-scheduling-api",
+            "title": "Revision Scheduling API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-dsa-progress-api",
+            "title": "DSA Progress API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-analytics-api",
+            "title": "Analytics API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-settings-api",
+            "title": "Settings API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-backend-data-export-api",
+            "title": "Data Export API",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-database",
+        "title": "Database",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-user-schema",
+            "title": "Design User Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-subject-and-module-schema",
+            "title": "Design Subject and Module Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-topic-schema",
+            "title": "Design Topic Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-topic-progress-schema",
+            "title": "Design Topic Progress Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-study-session-schema",
+            "title": "Design Study Session Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-dsa-attempt-schema",
+            "title": "Design DSA Attempt Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-revision-history-schema",
+            "title": "Design Revision History Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-design-user-preferences-schema",
+            "title": "Design User Preferences Schema",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-implement-database-migrations",
+            "title": "Implement Database Migrations",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-implement-existing-local-progress-migration",
+            "title": "Implement Existing Local Progress Migration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-database-add-appropriate-indexes",
+            "title": "Add Appropriate Indexes",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-learning-engine",
+        "title": "Learning Engine",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-daily-topic-selection",
+            "title": "Implement Daily Topic Selection",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-prerequisite-based-learning",
+            "title": "Implement Prerequisite-Based Learning",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-priority-based-recommendations",
+            "title": "Implement Priority-Based Recommendations",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-unfinished-topic-carryover",
+            "title": "Implement Unfinished Topic Carryover",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-daily-dsa-recommendations",
+            "title": "Implement Daily DSA Recommendations",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-spaced-repetition",
+            "title": "Implement Spaced Repetition",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-weak-topic-identification",
+            "title": "Implement Weak Topic Identification",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-learning-time-estimation",
+            "title": "Implement Learning Time Estimation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-completion-forecasting",
+            "title": "Implement Completion Forecasting",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-learning-engine-implement-adaptive-daily-goals",
+            "title": "Implement Adaptive Daily Goals",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-ai-features",
+        "title": "AI Features",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-generate-personalized-learning-prompts",
+            "title": "Generate Personalized Learning Prompts",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-build-an-ai-tutor",
+            "title": "Build an AI Tutor",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-implement-topic-explanation-generation",
+            "title": "Implement Topic Explanation Generation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-generate-interview-questions",
+            "title": "Generate Interview Questions",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-generate-knowledge-check-quizzes",
+            "title": "Generate Knowledge Check Quizzes",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-implement-answer-evaluation",
+            "title": "Implement Answer Evaluation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-suggest-revision-topics",
+            "title": "Suggest Revision Topics",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-implement-learning-context-memory",
+            "title": "Implement Learning Context Memory",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-implement-ai-usage-tracking",
+            "title": "Implement AI Usage Tracking",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-ai-features-evaluate-ai-recommendation-quality",
+            "title": "Evaluate AI Recommendation Quality",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-production-readiness",
+        "title": "Production Readiness",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-authentication-and-authorization",
+            "title": "Authentication and Authorization",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-input-validation",
+            "title": "Input Validation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-data-backup",
+            "title": "Data Backup",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-error-handling",
+            "title": "Error Handling",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-unit-testing",
+            "title": "Unit Testing",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-integration-testing",
+            "title": "Integration Testing",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-end-to-end-testing",
+            "title": "End-to-End Testing",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-performance-optimization",
+            "title": "Performance Optimization",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-docker-configuration",
+            "title": "Docker Configuration",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-ci-cd-pipeline",
+            "title": "CI/CD Pipeline",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-deployment",
+            "title": "Deployment",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-monitoring",
+            "title": "Monitoring",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-documentation",
+            "title": "Documentation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-architecture-diagrams",
+            "title": "Architecture Diagrams",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-demo-video",
+            "title": "Demo Video",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-production-readiness-interview-preparation",
+            "title": "Interview Preparation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-architecture-interview-questions",
+        "title": "Architecture Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-architecture-interview-questions-why-separate-the-learning-engine-from-the-progress-api",
+            "title": "Why Separate the Learning Engine from the Progress API?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-architecture-interview-questions-how-do-local-and-server-side-progress-merge",
+            "title": "How Do Local and Server-Side Progress Merge?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-implementation-interview-questions",
+        "title": "Implementation Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-implementation-interview-questions-how-do-you-carry-over-an-unfinished-daily-plan",
+            "title": "How Do You Carry Over an Unfinished Daily Plan?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-implementation-interview-questions-how-do-you-prevent-duplicate-study-sessions",
+            "title": "How Do You Prevent Duplicate Study Sessions?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-scaling-scenarios",
+        "title": "Scaling Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-scaling-scenarios-estimate-read-load-for-daily-recommendations-at-peak-study-time",
+            "title": "Estimate Read Load for Daily Recommendations at Peak Study Time",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-failure-scenarios",
+        "title": "Failure Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-failure-scenarios-recover-from-an-interrupted-local-progress-migration",
+            "title": "Recover from an Interrupted Local Progress Migration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-technical-trade-offs",
+        "title": "Technical Trade-Offs",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-technical-trade-offs-compare-precomputed-daily-plans-with-on-demand-recommendations",
+            "title": "Compare Precomputed Daily Plans with On-Demand Recommendations",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-lock-in-final-production-checklist",
+        "title": "Final Production Checklist",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-final-production-checklist-verify-progress-survives-migration-and-restore",
+            "title": "Verify Progress Survives Migration and Restore",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-final-production-checklist-verify-learning-workflows-and-keyboard-navigation",
+            "title": "Verify Learning Workflows and Keyboard Navigation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-lock-in-final-production-checklist-review-recommendation-quality-and-privacy",
+            "title": "Review Recommendation Quality and Privacy",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform",
+    "title": "Multi-Tenant SaaS Platform",
+    "type": "capstone",
+    "category": "capstone",
+    "difficulty": "Advanced",
+    "optional": true,
+    "recommended": true,
+    "topics": [
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning",
+        "title": "Requirements and Planning",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-select-a-saas-business-problem",
+            "title": "Select a SaaS Business Problem",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-define-organizations-and-workspaces",
+            "title": "Define Organizations and Workspaces",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-define-user-roles",
+            "title": "Define User Roles",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-define-subscription-plans",
+            "title": "Define Subscription Plans",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-define-usage-limits",
+            "title": "Define Usage Limits",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-requirements-and-planning-define-administrative-features",
+            "title": "Define Administrative Features",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features",
+        "title": "Core Features",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-user-registration",
+            "title": "User Registration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-secure-authentication",
+            "title": "Secure Authentication",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-workspace-creation",
+            "title": "Workspace Creation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-organization-management",
+            "title": "Organization Management",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-team-invitations",
+            "title": "Team Invitations",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-role-based-access-control",
+            "title": "Role-Based Access Control",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-resource-ownership",
+            "title": "Resource Ownership",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-tenant-isolation",
+            "title": "Tenant Isolation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-subscription-management",
+            "title": "Subscription Management",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-payment-sandbox-integration",
+            "title": "Payment Sandbox Integration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-usage-tracking",
+            "title": "Usage Tracking",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-admin-dashboard",
+            "title": "Admin Dashboard",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-notifications",
+            "title": "Notifications",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-audit-logs",
+            "title": "Audit Logs",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-search-and-filtering",
+            "title": "Search and Filtering",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-file-uploads",
+            "title": "File Uploads",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-core-features-data-export",
+            "title": "Data Export",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture",
+        "title": "Architecture",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-modular-backend-architecture",
+            "title": "Modular Backend Architecture",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-postgresql-database-design",
+            "title": "PostgreSQL Database Design",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-tenant-aware-data-access",
+            "title": "Tenant-Aware Data Access",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-redis-caching",
+            "title": "Redis Caching",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-background-jobs",
+            "title": "Background Jobs",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-email-processing",
+            "title": "Email Processing",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-webhook-processing",
+            "title": "Webhook Processing",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-idempotent-payment-events",
+            "title": "Idempotent Payment Events",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-rate-limiting",
+            "title": "Rate Limiting",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-error-handling",
+            "title": "Error Handling",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-api-documentation",
+            "title": "API Documentation",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness",
+        "title": "Production Readiness",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-automated-testing",
+            "title": "Automated Testing",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-tenant-isolation-testing",
+            "title": "Tenant Isolation Testing",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-docker-configuration",
+            "title": "Docker Configuration",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-ci-cd",
+            "title": "CI/CD",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-cloud-deployment",
+            "title": "Cloud Deployment",
+            "type": "checklist-item",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-monitoring",
+            "title": "Monitoring",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-backups",
+            "title": "Backups",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-performance-measurement",
+            "title": "Performance Measurement",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-technical-documentation",
+            "title": "Technical Documentation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-architecture-walkthrough",
+            "title": "Architecture Walkthrough",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-production-readiness-interview-preparation",
+            "title": "Interview Preparation",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-interview-questions",
+        "title": "Architecture Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-interview-questions-how-are-tenant-boundaries-enforced-across-api-database-and-cache",
+            "title": "How Are Tenant Boundaries Enforced Across API, Database and Cache?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-architecture-interview-questions-why-choose-a-shared-schema-for-this-capstone",
+            "title": "Why Choose a Shared Schema for This Capstone?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-implementation-interview-questions",
+        "title": "Implementation Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-implementation-interview-questions-how-do-you-process-duplicate-sandbox-billing-events",
+            "title": "How Do You Process Duplicate Sandbox Billing Events?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-implementation-interview-questions-how-are-entitlements-recalculated-after-a-plan-change",
+            "title": "How Are Entitlements Recalculated After a Plan Change?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-scaling-scenarios",
+        "title": "Scaling Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-scaling-scenarios-measure-the-effect-of-a-high-traffic-tenant-on-other-workspaces",
+            "title": "Measure the Effect of a High-Traffic Tenant on Other Workspaces",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-failure-scenarios",
+        "title": "Failure Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-failure-scenarios-replay-payment-events-after-a-worker-outage",
+            "title": "Replay Payment Events After a Worker Outage",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-technical-trade-offs",
+        "title": "Technical Trade-Offs",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-technical-trade-offs-compare-tenant-aware-shared-tables-with-separate-databases",
+            "title": "Compare Tenant-Aware Shared Tables with Separate Databases",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-final-production-checklist",
+        "title": "Final Production Checklist",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-final-production-checklist-verify-tenant-isolation-for-reads-writes-and-background-jobs",
+            "title": "Verify Tenant Isolation for Reads, Writes and Background Jobs",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-final-production-checklist-verify-the-sandbox-billing-lifecycle",
+            "title": "Verify the Sandbox Billing Lifecycle",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-multi-tenant-saas-platform-final-production-checklist-rehearse-restore-and-release-rollback",
+            "title": "Rehearse Restore and Release Rollback",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform",
+    "title": "AI-Powered Developer Platform",
+    "type": "capstone",
+    "category": "capstone",
+    "difficulty": "Advanced",
+    "optional": true,
+    "recommended": true,
+    "topics": [
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning",
+        "title": "Requirements and Planning",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-define-developer-workflows",
+            "title": "Define Developer Workflows",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-define-supported-document-types",
+            "title": "Define Supported Document Types",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-define-ai-capabilities",
+            "title": "Define AI Capabilities",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-define-model-requirements",
+            "title": "Define Model Requirements",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-define-evaluation-criteria",
+            "title": "Define Evaluation Criteria",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-requirements-and-planning-estimate-ai-costs",
+            "title": "Estimate AI Costs",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features",
+        "title": "Core Features",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-user-authentication",
+            "title": "User Authentication",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-project-workspaces",
+            "title": "Project Workspaces",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-repository-documentation-ingestion",
+            "title": "Repository Documentation Ingestion",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-source-code-explanation",
+            "title": "Source Code Explanation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-semantic-code-search",
+            "title": "Semantic Code Search",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-documentation-chat",
+            "title": "Documentation Chat",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-ai-assisted-documentation-generation",
+            "title": "AI-Assisted Documentation Generation",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-conversation-history",
+            "title": "Conversation History",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-model-selection",
+            "title": "Model Selection",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-streaming-responses",
+            "title": "Streaming Responses",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-citation-support",
+            "title": "Citation Support",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-user-feedback",
+            "title": "User Feedback",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-core-features-usage-analytics",
+            "title": "Usage Analytics",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture",
+        "title": "AI Architecture",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-multi-provider-llm-integration",
+            "title": "Multi-Provider LLM Integration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-embedding-generation",
+            "title": "Embedding Generation",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-vector-database-integration",
+            "title": "Vector Database Integration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-document-chunking",
+            "title": "Document Chunking",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-rag-pipeline",
+            "title": "RAG Pipeline",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-hybrid-retrieval",
+            "title": "Hybrid Retrieval",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-reranking",
+            "title": "Reranking",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-tool-calling",
+            "title": "Tool Calling",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-mcp-integration",
+            "title": "MCP Integration",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-context-management",
+            "title": "Context Management",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-agent-memory",
+            "title": "Agent Memory",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-ai-architecture-user-approval-for-state-changing-actions",
+            "title": "User Approval for State-Changing Actions",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production",
+        "title": "Evaluation and Production",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-build-a-golden-evaluation-dataset",
+            "title": "Build a Golden Evaluation Dataset",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-evaluate-retrieval-accuracy",
+            "title": "Evaluate Retrieval Accuracy",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-evaluate-answer-faithfulness",
+            "title": "Evaluate Answer Faithfulness",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-evaluate-citation-accuracy",
+            "title": "Evaluate Citation Accuracy",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-measure-ai-costs",
+            "title": "Measure AI Costs",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-implement-model-fallback",
+            "title": "Implement Model Fallback",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-add-token-budgets",
+            "title": "Add Token Budgets",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-add-ai-observability",
+            "title": "Add AI Observability",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-implement-access-controls",
+            "title": "Implement Access Controls",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-test-document-isolation",
+            "title": "Test Document Isolation",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-deploy-application",
+            "title": "Deploy Application",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-create-technical-documentation",
+            "title": "Create Technical Documentation",
+            "type": "practical-task",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-evaluation-and-production-prepare-interview-walkthrough",
+            "title": "Prepare Interview Walkthrough",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-architecture-interview-questions",
+        "title": "Architecture Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-architecture-interview-questions-how-do-repository-permissions-propagate-into-retrieval",
+            "title": "How Do Repository Permissions Propagate into Retrieval?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-architecture-interview-questions-where-would-you-place-model-fallback-logic",
+            "title": "Where Would You Place Model Fallback Logic?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-implementation-interview-questions",
+        "title": "Implementation Interview Questions",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-implementation-interview-questions-how-do-you-verify-a-generated-citation",
+            "title": "How Do You Verify a Generated Citation?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-implementation-interview-questions-how-is-user-approval-bound-to-a-particular-tool-action",
+            "title": "How Is User Approval Bound to a Particular Tool Action?",
+            "type": "interview-question",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-scaling-scenarios",
+        "title": "Scaling Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-scaling-scenarios-estimate-indexing-throughput-and-inference-cost-for-a-large-fixture-repository",
+            "title": "Estimate Indexing Throughput and Inference Cost for a Large Fixture Repository",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-failure-scenarios",
+        "title": "Failure Scenarios",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-failure-scenarios-recover-from-an-embedding-job-failure-and-test-provider-fallback",
+            "title": "Recover from an Embedding Job Failure and Test Provider Fallback",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-technical-trade-offs",
+        "title": "Technical Trade-Offs",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-technical-trade-offs-compare-hybrid-retrieval-and-vector-only-retrieval-on-the-golden-dataset",
+            "title": "Compare Hybrid Retrieval and Vector-Only Retrieval on the Golden Dataset",
+            "type": "practical-task",
+            "priority": "P1",
+            "topics": []
+          }
+        ]
+      },
+      {
+        "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-final-production-checklist",
+        "title": "Final Production Checklist",
+        "topics": [
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-final-production-checklist-verify-retrieval-cannot-return-another-workspace-s-documents",
+            "title": "Verify Retrieval Cannot Return Another Workspace’s Documents",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-final-production-checklist-verify-citation-faithfulness-and-token-budgets",
+            "title": "Verify Citation Faithfulness and Token Budgets",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          },
+          {
+            "id": "prep-production-grade-capstone-projects-ai-powered-developer-platform-final-production-checklist-rehearse-the-approved-tool-run-and-provider-fallback",
+            "title": "Rehearse the Approved Tool Run and Provider Fallback",
+            "type": "checklist-item",
+            "priority": "P0",
+            "topics": []
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,340 @@
+[
+  {
+    "id": "prep-company-specific-preparation-company-research",
+    "title": "Company Research",
+    "topics": [
+      {
+        "id": "prep-company-specific-preparation-company-research-company-products",
+        "title": "Company Products",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-business-model",
+        "title": "Business Model",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-engineering-culture",
+        "title": "Engineering Culture",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-technology-stack",
+        "title": "Technology Stack",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-engineering-blogs",
+        "title": "Engineering Blogs",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-job-description-analysis",
+        "title": "Job Description Analysis",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-required-technical-skills",
+        "title": "Required Technical Skills",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-interview-process",
+        "title": "Interview Process",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-role-expectations",
+        "title": "Role Expectations",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-company-values",
+        "title": "Company Values",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-research-recent-public-engineering-developments",
+        "title": "Recent Public Engineering Developments",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-company-specific-preparation-company-categories",
+    "title": "Company Categories",
+    "topics": [
+      {
+        "id": "prep-company-specific-preparation-company-categories-product-based-companies",
+        "title": "Product-Based Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-service-based-companies",
+        "title": "Service-Based Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-early-stage-startups",
+        "title": "Early-Stage Startups",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-growth-stage-startups",
+        "title": "Growth-Stage Startups",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-large-technology-companies",
+        "title": "Large Technology Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-fintech-companies",
+        "title": "Fintech Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-saas-companies",
+        "title": "SaaS Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-company-categories-ai-companies",
+        "title": "AI Companies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-company-specific-preparation-target-company-technology-stack",
+    "title": "Target Company Technology Stack",
+    "topics": [
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-the-company-s-primary-programming-language",
+        "title": "Identify the Company's Primary Programming Language",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-frontend-technologies",
+        "title": "Identify Frontend Technologies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-backend-technologies",
+        "title": "Identify Backend Technologies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-database-technologies",
+        "title": "Identify Database Technologies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-cloud-infrastructure",
+        "title": "Identify Cloud Infrastructure",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-engineering-practices",
+        "title": "Identify Engineering Practices",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-study-relevant-frameworks-in-depth",
+        "title": "Study Relevant Frameworks in Depth",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-build-a-small-feature-using-the-target-stack",
+        "title": "Build a Small Feature Using the Target Stack",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-target-company-technology-stack-identify-differences-from-your-existing-stack",
+        "title": "Identify Differences from Your Existing Stack",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-company-specific-preparation-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-create-a-company-research-document",
+        "title": "Create a Company Research Document",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-extract-requirements-from-a-job-description",
+        "title": "Extract Requirements from a Job Description",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-identify-relevant-dsa-patterns",
+        "title": "Identify Relevant DSA Patterns",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-research-public-interview-experiences",
+        "title": "Research Public Interview Experiences",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-identify-common-interview-round-types",
+        "title": "Identify Common Interview Round Types",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-prepare-role-specific-technical-questions",
+        "title": "Prepare Role-Specific Technical Questions",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-tailor-project-explanations",
+        "title": "Tailor Project Explanations",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-prepare-company-specific-hr-answers",
+        "title": "Prepare Company-Specific HR Answers",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-prepare-questions-for-the-interviewer",
+        "title": "Prepare Questions for the Interviewer",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-practical-tasks-conduct-a-company-specific-mock-interview",
+        "title": "Conduct a Company-Specific Mock Interview",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-company-specific-preparation-interview-questions",
+    "title": "Interview Questions",
+    "topics": [
+      {
+        "id": "prep-company-specific-preparation-interview-questions-why-do-you-want-to-join-our-company",
+        "title": "Why Do You Want to Join Our Company?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-interview-questions-what-do-you-know-about-our-product",
+        "title": "What Do You Know About Our Product?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-interview-questions-why-are-you-interested-in-this-role",
+        "title": "Why Are You Interested in This Role?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-interview-questions-how-can-your-skills-help-our-team",
+        "title": "How Can Your Skills Help Our Team?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-interview-questions-which-product-feature-would-you-improve",
+        "title": "Which Product Feature Would You Improve?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-company-specific-preparation-interview-questions-how-would-you-approach-learning-our-technology-stack",
+        "title": "How Would You Approach Learning Our Technology Stack?",
+        "type": "interview-question",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  }
+]

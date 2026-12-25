@@ -1,0 +1,207 @@
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
+import { filterTopics, priorityLabels } from "../topicPriorities";
+import styles from "./TopicTree.module.css";
+
+const nestedIcons = { Boxes, Database, MonitorCog, Network };
+
+function PriorityBadge({ priority }) {
+  return (
+    <span className={styles.priorityBadge} data-priority={priority}>
+      {priorityLabels[priority]}
+    </span>
+  );
+}
+
+function SubjectViewport({ scrollRef, priority, children }) {
+  const viewportRef = useRef(null);
+
+  useLayoutEffect(() => {
+    scrollRef.current.scrollTop = 0;
+  }, [priority, scrollRef]);
+
+  useEffect(() => {
+    const viewport = viewportRef.current;
+    const scroller = scrollRef.current;
+    const panel = viewport.parentElement;
+
+    function updateEdges() {
+      const { clientHeight, scrollHeight, scrollTop } = scroller;
+      const remaining = scrollHeight - clientHeight;
+      const opening = panel.getAnimations().some(
+        (animation) => animation.transitionProperty === "grid-template-rows",
+      );
+      const overflows = panel.dataset.expanded === "true" && !opening && clientHeight > 0 && remaining > 1;
+      viewport.toggleAttribute("data-more-above", overflows && scrollTop > 0.5);
+      viewport.toggleAttribute("data-more-below", overflows && remaining - scrollTop > 1);
+    }
+
+    function onPanelTransition(event) {
+      if (event.target === panel && event.propertyName === "grid-template-rows") updateEdges();
+    }
+
+    // Content height can change independently of the scrollport as modules open.
+    const observer = new ResizeObserver(() => {
+      // Overlay scrollbars can have no layout width.
+      const scrollbarWidth = scroller.offsetWidth - scroller.clientWidth || 8;
+      viewport.style.setProperty("--scrollbar-width", `${scrollbarWidth}px`);
+      updateEdges();
+    });
+    observer.observe(scroller);
+    observer.observe(scroller.firstElementChild);
+    scroller.addEventListener("scroll", updateEdges, { passive: true });
+    panel.addEventListener("transitionend", onPanelTransition);
+
+    return () => {
+      observer.disconnect();
+      scroller.removeEventListener("scroll", updateEdges);
+      panel.removeEventListener("transitionend", onPanelTransition);
+    };
+  }, [scrollRef]);
+
+  return (
+    <div className={styles.subjectViewport} ref={viewportRef}>
+      <div className={styles.subjectBranch} ref={scrollRef}>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTopics, priority }) {
+  const panelId = useId();
+  const panelRef = useRef(null);
+  const subjectScrollRef = useRef(null);
+  const [retainBranch, setRetainBranch] = useState(false);
+  const isSubject = completed !== undefined;
+  const nestedIcon = Object.hasOwn(nestedIcons, node.icon) ? nestedIcons[node.icon] : null;
+  const Icon = isSubject ? subjectIcon : nestedIcon;
+  const topics = node.topics ?? [];
+  // Subjects remain collapsible even before their curriculum is added.
+  const expandable = isSubject || topics.length > 0;
+  const expanded = expandable && openPath[0] === node.id;
+  const showBranch = topics.length > 0 && (expanded || retainBranch);
+  if (expanded && showBranch && !retainBranch) setRetainBranch(true);
+
+  useLayoutEffect(() => {
+    if (expanded || !retainBranch) return;
+
+    // Keep the closing panel's content available until its height transition ends.
+    const transitions = panelRef.current?.getAnimations() ?? [];
+    let cancelled = false;
+    Promise.allSettled(transitions.map((transition) => transition.finished)).then(() => {
+      if (!cancelled) setRetainBranch(false);
+    });
+    return () => { cancelled = true; };
+  }, [expanded, retainBranch]);
+
+  const Row = expandable ? "button" : "div";
+  const buttonProps = expandable
+    ? {
+        type: "button",
+        "aria-expanded": expanded,
+        "aria-controls": panelId,
+        onClick: () => {
+          if (!expanded && subjectScrollRef.current) {
+            subjectScrollRef.current.scrollTop = 0;
+          }
+          setOpenPath(expanded ? [] : [node.id]);
+        },
+      }
+    : {};
+
+  const branch = showBranch && (
+    <TopicList
+      nodes={topics}
+      openPath={expanded ? openPath.slice(1) : []}
+      setOpenPath={(path) => setOpenPath([node.id, ...path])}
+    />
+  );
+
+  return (
+    <li className={isSubject ? `${styles.subject} border-b border-line` : styles.node}>
+      <div className={styles.rowSlot}>
+        <Row
+          {...buttonProps}
+          className={`${styles.row} flex w-full items-center gap-2 py-2 ${isSubject ? "font-bold" : ""}`}
+        >
+          {Icon && (
+            <Icon
+              aria-hidden="true"
+              size={isSubject ? 18 : 16}
+              strokeWidth={1.5}
+              className="shrink-0 text-muted"
+            />
+          )}
+          <span className="min-w-0 flex-1 wrap-anywhere">{node.title}</span>
+          {isSubject && (
+            <span className="shrink-0 text-xs text-muted tabular-nums">
+              {fullTopics.filter((topic) => completed.has(topic.id)).length} / {fullTopics.length}
+            </span>
+          )}
+          {expandable && (
+            <ChevronRight aria-hidden="true" size={16} strokeWidth={1.5} className={styles.chevron} />
+          )}
+          {!expandable && Object.hasOwn(priorityLabels, node.priority) && (
+            <PriorityBadge priority={node.priority} />
+          )}
+        </Row>
+      </div>
+      {expandable && (
+        <div
+          id={panelId}
+          ref={panelRef}
+          className={styles.panel}
+          data-expanded={expanded}
+          aria-hidden={!expanded}
+          inert={!expanded}
+        >
+          {isSubject && branch
+            ? <SubjectViewport scrollRef={subjectScrollRef} priority={priority}>{branch}</SubjectViewport>
+            : branch}
+        </div>
+      )}
+    </li>
+  );
+}
+
+function TopicList({ nodes, openPath, setOpenPath, icons, completed, fullTopicsBySubject, priority }) {
+  return (
+    <ul className={completed === undefined ? styles.branch : styles.tree} role="list">
+      {nodes.map((node) => (
+        <TopicNode
+          key={node.id}
+          node={node}
+          subjectIcon={icons?.[node.id]}
+          completed={completed}
+          fullTopics={fullTopicsBySubject?.get(node.id)}
+          priority={priority}
+          openPath={openPath}
+          setOpenPath={setOpenPath}
+        />
+      ))}
+    </ul>
+  );
+}
+
+// Each subject, module, or topic can contain more nodes via its topics array.
+export default function TopicTree({ subjects, icons, completed, priority = "All" }) {
+  const [openPath, setOpenPath] = useState([]);
+  const visibleSubjects = useMemo(() => filterTopics(subjects, priority), [subjects, priority]);
+  const fullTopicsBySubject = useMemo(
+    () => new Map(subjects.map((subject) => [subject.id, subject.topics ?? []])),
+    [subjects],
+  );
+
+  return (
+    <TopicList
+      nodes={visibleSubjects}
+      icons={icons}
+      completed={completed}
+      fullTopicsBySubject={fullTopicsBySubject}
+      priority={priority}
+      openPath={openPath}
+      setOpenPath={setOpenPath}
+    />
+  );
+}

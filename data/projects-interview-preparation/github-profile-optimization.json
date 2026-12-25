@@ -1,0 +1,319 @@
+[
+  {
+    "id": "prep-github-profile-optimization-profile-setup",
+    "title": "Profile Setup",
+    "topics": [
+      {
+        "id": "prep-github-profile-optimization-profile-setup-professional-username",
+        "title": "Professional Username",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-profile-photo",
+        "title": "Profile Photo",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-professional-bio",
+        "title": "Professional Bio",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-location-and-contact-details",
+        "title": "Location and Contact Details",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-portfolio-link",
+        "title": "Portfolio Link",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-linkedin-link",
+        "title": "LinkedIn Link",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-profile-readme",
+        "title": "Profile README",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-profile-setup-featured-technologies",
+        "title": "Featured Technologies",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-github-profile-optimization-repository-improvement",
+    "title": "Repository Improvement",
+    "topics": [
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-select-pinned-repositories",
+        "title": "Select Pinned Repositories",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-improve-repository-names",
+        "title": "Improve Repository Names",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-write-meaningful-repository-descriptions",
+        "title": "Write Meaningful Repository Descriptions",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-add-repository-topics",
+        "title": "Add Repository Topics",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-improve-readme-files",
+        "title": "Improve README Files",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-add-setup-instructions",
+        "title": "Add Setup Instructions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-include-project-screenshots",
+        "title": "Include Project Screenshots",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-add-live-demo-links",
+        "title": "Add Live Demo Links",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-include-technical-architecture",
+        "title": "Include Technical Architecture",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-document-features",
+        "title": "Document Features",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-document-testing",
+        "title": "Document Testing",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-add-appropriate-licenses",
+        "title": "Add Appropriate Licenses",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-clean-up-unused-files",
+        "title": "Clean Up Unused Files",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-repository-improvement-review-public-repositories-for-accidentally-exposed-secrets",
+        "title": "Review Public Repositories for Accidentally Exposed Secrets",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-github-profile-optimization-practical-tasks",
+    "title": "Practical Tasks",
+    "topics": [
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-review-all-public-repositories",
+        "title": "Review All Public Repositories",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-improve-three-flagship-repositories",
+        "title": "Improve Three Flagship Repositories",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-add-meaningful-commit-messages",
+        "title": "Add Meaningful Commit Messages",
+        "type": "career-task",
+        "priority": "P1",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-organize-project-documentation",
+        "title": "Organize Project Documentation",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-demonstrate-pull-request-workflow",
+        "title": "Demonstrate Pull Request Workflow",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-add-automated-testing-indicators",
+        "title": "Add Automated Testing Indicators",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-practical-tasks-document-open-source-contributions",
+        "title": "Document Open Source Contributions",
+        "type": "career-task",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-github-profile-optimization-common-mistakes",
+    "title": "Common Mistakes",
+    "topics": [
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-artificial-contribution-activity",
+        "title": "Artificial Contribution Activity",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-empty-repositories",
+        "title": "Empty Repositories",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-broken-project-demos",
+        "title": "Broken Project Demos",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-unmodified-tutorial-projects",
+        "title": "Unmodified Tutorial Projects",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-missing-documentation",
+        "title": "Missing Documentation",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-misleading-contribution-claims",
+        "title": "Misleading Contribution Claims",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-common-mistakes-committing-credentials",
+        "title": "Committing Credentials",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  },
+  {
+    "id": "prep-github-profile-optimization-final-checklist",
+    "title": "Final Checklist",
+    "topics": [
+      {
+        "id": "prep-github-profile-optimization-final-checklist-professional-profile-completed",
+        "title": "Professional Profile Completed",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-final-checklist-best-repositories-pinned",
+        "title": "Best Repositories Pinned",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-final-checklist-flagship-projects-documented",
+        "title": "Flagship Projects Documented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-final-checklist-project-links-verified",
+        "title": "Project Links Verified",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      },
+      {
+        "id": "prep-github-profile-optimization-final-checklist-contributions-accurately-represented",
+        "title": "Contributions Accurately Represented",
+        "type": "checklist-item",
+        "priority": "P0",
+        "topics": []
+      }
+    ]
+  }
+]
