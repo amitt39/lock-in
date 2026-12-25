@@ -276,20 +276,26 @@
     transform-origin: right center;
   }
 
-  /* Fill the same visual width at every lens scale. */
+  /* Keep layout dimensions stable while the lens scales this label visually. */
   .topic-name {
-    width: calc(100% / var(--scale));
+    width: 100%;
   }
 
   .topic-category {
-    font-size: calc(0.625rem / var(--scale));
+    font-size: 0.625rem;
+    scale: calc(1 / var(--scale));
+    transform-origin: left center;
     line-height: 1;
+  }
+
+  [dir="rtl"] .topic-category {
+    transform-origin: right center;
   }
 
   @media (width < 30rem) {
     .topic-category {
       max-width: 10em;
-      font-size: calc(0.5625rem / var(--scale));
+      font-size: 0.5625rem;
     }
   }
 

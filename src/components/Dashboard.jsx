@@ -170,33 +170,28 @@ const Dashboard = memo(function Dashboard({
         credited={credited}
         onJump={inFocus ? null : () => onJumpToday(finished)}
       />
-      <div className="flex min-h-8 items-center justify-center">
-        {study.timer ? (
-          <button
-            type="button"
-            onClick={() => onTimer(study.timer.track)}
-            aria-label={`Pause active timer for ${trackTitles[study.timer.track]}`}
-            className="flex min-h-8 items-center gap-1 hover:text-fg"
-          >
-            <Pause size={12} /> {clock(actual)} studied
-          </button>
-        ) : track ? (
-          <TrackTime
-            key={`${day}-${track}`}
-            track={track}
-            seconds={time[track] ?? 0}
-            onTimer={onTimer}
-            onMinutes={onMinutes}
-          />
-        ) : (
-          <span>
-            {actual > 0 && actual < 60
-              ? `${Math.floor(actual)} sec`
-              : `${Math.floor(actual / 60)} min`}{" "}
-            studied
-          </span>
-        )}
-      </div>
+      {(study.timer || track) && (
+        <div className="flex min-h-8 items-center justify-center">
+          {study.timer ? (
+            <button
+              type="button"
+              onClick={() => onTimer(study.timer.track)}
+              aria-label={`Pause active timer for ${trackTitles[study.timer.track]}`}
+              className="flex min-h-8 items-center gap-1 hover:text-fg"
+            >
+              <Pause size={12} /> {clock(actual)}
+            </button>
+          ) : (
+            <TrackTime
+              key={`${day}-${track}`}
+              track={track}
+              seconds={time[track] ?? 0}
+              onTimer={onTimer}
+              onMinutes={onMinutes}
+            />
+          )}
+        </div>
+      )}
     </section>
   );
 });

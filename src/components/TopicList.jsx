@@ -78,7 +78,7 @@ function revealPrompt(list, item) {
 }
 
 // Virtual offsets and ResizeObserver sizes keep scroll frames free of layout reads.
-function useListLens(listRef, rows, plan, separatorIndex) {
+function useListLens(listRef, rows, plan, separatorIndex, measureWrappedRows) {
   const [sessionFocused, setSessionFocused] = useState(true);
   const [separatorFocused, setSeparatorFocused] = useState(true);
   const sessionRef = useRef(true);
@@ -122,12 +122,16 @@ function useListLens(listRef, rows, plan, separatorIndex) {
       const topic = item?.querySelector(".topic-row");
       if (!item || !topic) return [];
 
-      nextObserved.add(topic);
-      if (!observedRef.current.has(topic)) observer.observe(topic);
+      if (measureWrappedRows) {
+        nextObserved.add(topic);
+        if (!observedRef.current.has(topic)) observer.observe(topic);
+      }
       const divider = item.firstElementChild?.classList.contains("topic-row")
         ? 0
         : DAY_HEIGHT;
-      const height = topicHeights.current.get(topic) ?? ROW_HEIGHT;
+      const height = measureWrappedRows
+        ? topicHeights.current.get(topic) ?? ROW_HEIGHT
+        : ROW_HEIGHT;
       const prompt = item.querySelector(".prompt-reveal");
       if (prompt) {
         nextObserved.add(prompt);
@@ -160,7 +164,7 @@ function useListLens(listRef, rows, plan, separatorIndex) {
     });
     observedRef.current = nextObserved;
     scheduleRef.current();
-  }, [listRef, rows, plan, separatorIndex]);
+  }, [listRef, rows, plan, separatorIndex, measureWrappedRows]);
 
   useLayoutEffect(() => {
     const list = listRef.current;
@@ -492,6 +496,12 @@ function useRoadmapWindow(listRef, items, days, activeIndex, initial) {
     paddingStart: space.start,
     paddingEnd: space.end,
   });
+  const measureActiveRow = useCallback(
+    (element) => {
+      virtualizer.measureElement(element);
+    },
+    [virtualizer],
+  );
   const rows = virtualizer.getVirtualItems();
   const hasStart = rows[0]?.index === 0;
   const hasEnd = rows.at(-1)?.index === items.length - 1;
@@ -554,7 +564,7 @@ function useRoadmapWindow(listRef, items, days, activeIndex, initial) {
     return cancel;
   }, [listRef, initial, ready]);
 
-  return { virtualizer, rows, space };
+  return { virtualizer, rows, space, measureActiveRow };
 }
 
 export default function TopicList() {
@@ -571,6 +581,10 @@ export default function TopicList() {
   const { completed } = study;
   const { items, days, today, nextIndex, first, last } = plan;
   const [activePrompt, setActivePrompt] = useState(null);
+  const measureWrappedRows = useMemo(
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    [],
+  );
   const [initial] = useState(() => ({
     first,
     last,
@@ -584,7 +598,7 @@ export default function TopicList() {
     () => (activeIndex < 0 ? null : learningPrompt(items[activeIndex], completed)),
     [items, activeIndex, completed],
   );
-  const { virtualizer, rows, space } = useRoadmapWindow(
+  const { virtualizer, rows, space, measureActiveRow } = useRoadmapWindow(
     listRef,
     items,
     days,
@@ -595,7 +609,13 @@ export default function TopicList() {
     const day = Math.min(days.size, Math.max(1, localDay));
     return Array.from(days.keys())[day - 1];
   }, [days, localDay]);
-  const focus = useListLens(listRef, rows, plan, separatorIndex);
+  const focus = useListLens(
+    listRef,
+    rows,
+    plan,
+    separatorIndex,
+    measureWrappedRows,
+  );
   const canJump = nextIndex !== -1 && nextIndex !== activeIndex;
 
   const togglePrompt = useCallback(
@@ -604,6 +624,14 @@ export default function TopicList() {
       const item = event.currentTarget.closest("li");
       const top = item.offsetTop - list.scrollTop;
       const closing = activePrompt?.id === id && !activePrompt.closing;
+      if (activePrompt && activePrompt.id !== id && activeIndex >= 0) {
+        if (!measureWrappedRows) {
+          virtualizer.resizeItem(
+            activeIndex,
+            ROW_HEIGHT + (days.has(activeIndex) ? DAY_HEIGHT : 0),
+          );
+        }
+      }
       const next = { id, closing, full: closing && activePrompt.full };
       flushSync(() => setActivePrompt(next));
 
@@ -619,7 +647,7 @@ export default function TopicList() {
       await Promise.allSettled(transitions.map((transition) => transition.finished));
       setActivePrompt((current) => (current === next ? null : current));
     },
-    [activePrompt],
+    [activeIndex, activePrompt, days, measureWrappedRows, virtualizer],
   );
 
   const togglePromptText = useCallback((event) => {
@@ -648,13 +676,21 @@ export default function TopicList() {
   }, [activePrompt]);
 
   const openTopic = useCallback((id) => {
+    if (activePrompt && activePrompt.id !== id && activeIndex >= 0) {
+      if (!measureWrappedRows) {
+        virtualizer.resizeItem(
+          activeIndex,
+          ROW_HEIGHT + (days.has(activeIndex) ? DAY_HEIGHT : 0),
+        );
+      }
+    }
     flushSync(() => setActivePrompt({ id, closing: false, full: false }));
     const button = document.getElementById(`topic-${id}`);
     button.focus({ preventScroll: true });
     const item = button.closest("li");
     const list = listRef.current;
     list.scrollTop = topicTop(item) + button.offsetHeight / 2 - list.clientHeight / 2;
-  }, []);
+  }, [activeIndex, activePrompt, days, measureWrappedRows, virtualizer]);
 
   const jumpToToday = useCallback((separator) => {
     const list = listRef.current;
@@ -738,7 +774,7 @@ export default function TopicList() {
             <li
               key={row.key}
               className="relative"
-              ref={virtualizer.measureElement}
+              ref={measureWrappedRows || active ? measureActiveRow : undefined}
               data-index={index}
               data-today={today.has(topic.id) || undefined}
               aria-posinset={index + 1}

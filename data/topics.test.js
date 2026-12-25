@@ -261,13 +261,13 @@ test("DSA has one separate daily attempt, then missed or repeated practice", () 
 });
 
 test("roadmap dates follow local calendar days across year, queue and leap day boundaries", () => {
-  assert.equal(roadmapDate(1), "25.12.2026");
-  assert.equal(roadmapDate(2), "26.12.2026");
-  assert.equal(roadmapDate(8), "01.01.2027");
-  assert.equal(roadmapDate(216), "28.07.2027");
-  assert.equal(roadmapDate(217), "29.07.2027");
-  assert.equal(roadmapDate(432), "29.02.2028");
-  assert.equal(roadmapDate(433), "01.03.2028");
+  assert.equal(roadmapDate(1), "25.DEC.2026");
+  assert.equal(roadmapDate(2), "26.DEC.2026");
+  assert.equal(roadmapDate(8), "01.JAN.2027");
+  assert.equal(roadmapDate(216), "28.JUL.2027");
+  assert.equal(roadmapDate(217), "29.JUL.2027");
+  assert.equal(roadmapDate(432), "29.FEB.2028");
+  assert.equal(roadmapDate(433), "01.MAR.2028");
   assert.equal(formatLocalDate(new Date(2026, 11, 25, 23, 59)), roadmapDate(1));
 });
 

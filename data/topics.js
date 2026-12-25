@@ -4,14 +4,29 @@ import prompts from "./prompts.json" with { type: "json" };
 import tracks from "./tracks.json" with { type: "json" };
 
 const ROADMAP_START_DATE = { year: 2026, month: 12, day: 25 };
+const MONTH_ABBREVIATIONS = [
+  "JAN",
+  "FEB",
+  "MAR",
+  "APR",
+  "MAY",
+  "JUN",
+  "JUL",
+  "AUG",
+  "SEP",
+  "OCT",
+  "NOV",
+  "DEC",
+];
 export const trackTitles = Object.fromEntries(
   tracks.dailyTracks.map(({ id, title }) => [id, title]),
 );
 
 export function formatLocalDate(date) {
   const day = String(date.getDate()).padStart(2, "0");
-  const month = String(date.getMonth() + 1).padStart(2, "0");
-  return `${day}.${month}.${date.getFullYear()}`;
+  const month = MONTH_ABBREVIATIONS[date.getMonth()];
+  const year = date.getFullYear();
+  return `${day}.${month}.${year}`;
 }
 
 export function roadmapDate(number) {
