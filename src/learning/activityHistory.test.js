@@ -1,0 +1,113 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { createClient } from "@supabase/supabase-js";
+import { historyDateOffset, historyWithSamples, loadActivityHistory } from "./activityHistory.js";
+
+const userId = "history-account";
+const aiId = "ai-concepts-origins-what-is-ai";
+const dsaId = "dsa-programming-fundamentals-concept-variables-and-constants";
+const exerciseId = "fullstack-html-exercise-build-a-registration-form";
+const ai = { slot: "ai-lesson", task: { id: aiId, topicId: aiId, title: "Old AI title" }, required: true };
+const dsa = { slot: "dsa", task: { id: dsaId, topicId: dsaId }, required: true };
+const extra = { slot: "full-stack", task: { id: exerciseId }, required: false };
+
+function createTestClient(tables) {
+  return createClient("https://example.test", "test-key", {
+    auth: { persistSession: false, autoRefreshToken: false },
+    global: {
+      async fetch(input, init) {
+        const url = new URL(input);
+        const table = url.pathname.split("/").at(-1);
+        const params = url.searchParams;
+        assert.equal(init.method, "GET");
+        assert.equal(params.get("user_id"), `eq.${userId}`);
+        let rows = [...(tables[table] ?? [])];
+        for (const [field, filter] of params) {
+          if (filter.startsWith("lt.")) rows = rows.filter((row) => row[field] < filter.slice(3));
+          if (filter.startsWith("in.(")) {
+            const ids = filter.slice(4, -1).split(",");
+            rows = rows.filter((row) => ids.includes(row[field]));
+          }
+        }
+        const sort = params.get("order");
+        if (sort) {
+          const [field, direction] = sort.split(".");
+          assert.equal(direction, "desc");
+          rows.sort((a, b) => b[field].localeCompare(a[field]));
+        }
+        if (params.has("limit")) rows = rows.slice(0, Number(params.get("limit")));
+        return Response.json(rows);
+      },
+    },
+  });
+}
+
+test("History merges real past checklists and news, excludes today, and keeps completion tied to the day", async () => {
+  const client = createTestClient({
+    daily_plans: [
+      { plan_date: "2026-12-25", tasks: [ai] },
+      { plan_date: "2026-12-24", tasks: [ai, dsa, extra] },
+      { plan_date: "2026-12-22", tasks: [dsa] },
+    ],
+    daily_tech_news: [
+      { news_date: "2026-12-25", story: { title: "Today’s story" }, is_read: true },
+      { news_date: "2026-12-24", story: { title: "A database article" }, is_read: false },
+      { news_date: "2026-12-23", story: { title: "An AI article" }, is_read: true },
+    ],
+    topic_completions: [
+      { topic_id: aiId, completed_at: new Date(2026, 11, 25, 12).toISOString() },
+      { topic_id: dsaId, completed_at: new Date(2026, 11, 24, 12).toISOString() },
+    ],
+    daily_task_completions: [
+      { plan_date: "2026-12-24", slot: "full-stack", task_id: exerciseId, completed_at: new Date(2026, 11, 24, 12).toISOString() },
+    ],
+  });
+  const { days, nextBefore } = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+
+  assert.deepEqual(days.map(({ date }) => date), ["2026-12-24", "2026-12-23", "2026-12-22"]);
+  assert.deepEqual(days[0].items.map(({ title, extra, status }) => [title, extra, status]), [
+    ["What Is Artificial Intelligence?", false, "Unfinished"],
+    ["Variables and Constants", false, "Completed"],
+    ["Build a Registration Form", true, "Completed"],
+    ["A database article", false, "Unread"],
+  ]);
+  assert.equal(days[1].items[0].status, "Read");
+  assert.equal(days[2].items[0].status, "Unfinished");
+  assert.equal(nextBefore, null);
+});
+
+test("History paginates merged dates without skipping news-only or checklist-only days", async () => {
+  const dates = Array.from({ length: 13 }, (_, i) => `2026-12-${String(24 - i).padStart(2, "0")}`);
+  const client = createTestClient({
+    daily_plans: dates.filter((_, i) => i % 2 === 0).map((plan_date) => ({ plan_date, tasks: [ai] })),
+    daily_tech_news: dates.filter((_, i) => i % 2 === 1).map((news_date) => ({ news_date, story: { title: "Story" }, is_read: false })),
+  });
+
+  const first = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+  assert.equal(first.days.length, 10);
+  const second = await loadActivityHistory(client, { userId, before: first.nextBefore });
+  assert.deepEqual([...first.days, ...second.days].map(({ date }) => date), dates);
+  assert.equal(second.nextBefore, null);
+});
+
+test("History is empty when the account has only today's tasks", async () => {
+  const client = createTestClient({ daily_plans: [{ plan_date: "2026-12-25", tasks: [ai] }] });
+  assert.deepEqual(await loadActivityHistory(client, { userId, before: "2026-12-25" }), {
+    days: [], nextBefore: null,
+  });
+});
+
+test("yesterday resolves correctly across a month or year boundary", () => {
+  assert.equal(historyDateOffset("2027-01-01", -1), "2026-12-31");
+});
+
+test("the development preview fills ten earlier dates without replacing a saved day", () => {
+  const saved = { date: "2027-01-01", items: [{ title: "Saved task" }] };
+  const days = historyWithSamples([saved], "2027-01-03");
+
+  assert.equal(days.length, 10);
+  assert.equal(days[0].date, "2027-01-02");
+  assert.equal(days[1], saved);
+  assert.equal(days.at(-1).date, "2026-12-24");
+  assert.equal(days.filter(({ sample }) => sample).length, 9);
+});

@@ -1,0 +1,4 @@
+.timeline {
+  padding-block-start: var(--today-header-height, 0px);
+  scroll-padding-block-start: var(--today-header-height, 0px);
+}

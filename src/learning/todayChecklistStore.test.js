@@ -1,0 +1,100 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { createClient } from "@supabase/supabase-js";
+import { completionKey, loadTodayChecklist, setTodayCompletion } from "./todayChecklistStore.js";
+
+const userId = "first-account";
+const date = "2026-12-25";
+const formId = "fullstack-html-concept-forms";
+const formExercise = "fullstack-html-exercise-build-a-registration-form";
+const curriculum = {
+  slot: "full-stack", task: { id: formId, title: "Forms", topicId: formId }, required: true,
+};
+const practice = {
+  slot: "full-stack", task: { id: formExercise, title: "Build a Registration Form" }, required: false,
+};
+const plan = { plan_date: date, tasks: [curriculum, practice] };
+
+function createTestClient(savedPlan = plan) {
+  const requests = [];
+  const topics = new Set();
+  const checklist = new Set();
+  const client = createClient("https://example.test", "test-key", {
+    auth: { persistSession: false, autoRefreshToken: false },
+    global: {
+      fetch: async (input, init) => {
+        const url = new URL(input);
+        const table = url.pathname.split("/").at(-1);
+        const body = init.body ? JSON.parse(init.body) : null;
+        requests.push({ table, method: init.method, url, body });
+
+        if (init.method === "GET") {
+          assert.equal(url.searchParams.get("user_id"), `eq.${userId}`);
+          if (table === "topic_completions") {
+            assert.equal(url.searchParams.get("topic_id"), `in.(${formId})`);
+            return Response.json([...topics].map((topic_id) => ({ topic_id })));
+          }
+
+          assert.equal(url.searchParams.get("plan_date"), `eq.${date}`);
+          if (table === "daily_plans") return Response.json(savedPlan ? [savedPlan] : []);
+          assert.equal(table, "daily_task_completions");
+          return Response.json([...checklist].map((task_id) => ({ slot: "full-stack", task_id })));
+        }
+
+        if (table === "topic_completions") {
+          if (init.method === "POST") topics.add(body.topic_id);
+          else topics.delete(url.searchParams.get("topic_id").slice(3));
+        } else {
+          assert.equal(table, "daily_task_completions");
+          if (init.method === "POST") checklist.add(body.task_id);
+          else checklist.delete(url.searchParams.get("task_id").slice(3));
+        }
+        return new Response(null, { status: init.method === "POST" ? 201 : 204 });
+      },
+    },
+  });
+  return { client, requests };
+}
+
+test("Today reads an existing checklist and leaves a missing day empty", async () => {
+  const { client, requests } = createTestClient(null);
+  assert.equal(await loadTodayChecklist(client, { userId, date }), null);
+  assert.deepEqual(requests.map(({ table, method }) => [table, method]), [["daily_plans", "GET"]]);
+});
+
+test("curriculum completion is shared and practical completion survives reopening separately", async () => {
+  const { client, requests } = createTestClient();
+
+  await setTodayCompletion(client, { userId, date, entry: curriculum, done: true });
+  await setTodayCompletion(client, { userId, date, entry: practice, done: true });
+  assert.deepEqual(requests[0].body, { user_id: userId, topic_id: formId });
+  assert.deepEqual(requests[1].body, {
+    user_id: userId, plan_date: date, slot: practice.slot, task_id: practice.task.id,
+  });
+
+  const reopened = await loadTodayChecklist(client, { userId, date });
+  assert.deepEqual(reopened.plan, plan);
+  assert.deepEqual(reopened.completed, new Set([completionKey(curriculum), completionKey(practice)]));
+
+  await setTodayCompletion(client, { userId, date, entry: practice, done: false });
+  const undo = requests.at(-1);
+  assert.equal(undo.method, "DELETE");
+  assert.deepEqual(Object.fromEntries(undo.url.searchParams), {
+    user_id: `eq.${userId}`, plan_date: `eq.${date}`, slot: `eq.${practice.slot}`, task_id: `eq.${practice.task.id}`,
+  });
+  const afterUndo = await loadTodayChecklist(client, { userId, date });
+  assert.deepEqual(afterUndo.completed, new Set([completionKey(curriculum)]));
+});
+
+test("Today shows only roadmap tasks and uses their current titles", async () => {
+  const staleTitle = { ...curriculum, task: { ...curriculum.task, title: "Old saved title" } };
+  const unknown = { slot: "full-stack", task: { id: "outside-roadmap", title: "Unplanned task" }, required: true };
+  const { client, requests } = createTestClient({ ...plan, tasks: [staleTitle, unknown] });
+
+  const result = await loadTodayChecklist(client, { userId, date });
+  assert.deepEqual(result.plan.tasks, [curriculum]);
+  await assert.rejects(setTodayCompletion(client, {
+    userId, date, entry: unknown, done: true,
+  }), /trackable roadmap topic/);
+  assert.ok(requests.every(({ method }) => method === "GET"));
+});

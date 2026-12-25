@@ -6,11 +6,12 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test data/topics.test.js",
+    "test": "node --test data/subjects.test.js src/learning/dailyChecklist.test.js src/learning/dailyPlanStore.test.js src/learning/todayChecklistStore.test.js src/learning/aiConceptsToday.test.js src/learning/dailyTechNews.test.js src/learning/dsaConceptsToday.test.js src/learning/activityHistory.test.js",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
     "@tailwindcss/vite": "^4.3.5",
     "lucide-react": "^1.96.0",
     "react": "^19.3.1",

@@ -1,0 +1,438 @@
+{
+  "id": "ai-concepts",
+  "title": "AI Concepts",
+  "topics": [
+    {
+      "id": "ai-concepts-origins",
+      "title": "Origins of AI",
+      "topics": [
+        {
+          "id": "ai-concepts-origins-what-is-ai",
+          "title": "What Is Artificial Intelligence?",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-origins-turing-test",
+          "title": "The Turing Test",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-origins-dartmouth-workshop",
+          "title": "The Dartmouth Workshop and the Birth of AI",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-origins-early-ambitions-and-limits",
+          "title": "Early AI Ambitions and the Limits of Computing",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-origins-ai-winters",
+          "title": "AI Winters and the Cycles of Hype",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-origins-ai-ml-deep-learning",
+          "title": "AI, Machine Learning, and Deep Learning",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-symbolic-ai",
+      "title": "Symbolic AI and Search",
+      "topics": [
+        {
+          "id": "ai-concepts-symbolic-ai-rules-and-symbols",
+          "title": "Representing Knowledge With Rules and Symbols",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-symbolic-ai-logical-inference",
+          "title": "Drawing Conclusions With Logical Inference",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-symbolic-ai-expert-systems",
+          "title": "How Expert Systems Worked",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-symbolic-ai-eliza",
+          "title": "ELIZA and Early Chatbots",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-symbolic-ai-search-and-heuristics",
+          "title": "Search, Heuristics, and Game-Playing AI",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-symbolic-ai-brittle-rules",
+          "title": "Why Hand-Written Rules Can Be Brittle",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-machine-learning",
+      "title": "Learning From Data",
+      "topics": [
+        {
+          "id": "ai-concepts-machine-learning-examples-rather-than-rules",
+          "title": "Learning From Examples",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-machine-learning-supervised-learning",
+          "title": "Supervised Learning and Labels",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-machine-learning-unsupervised-learning",
+          "title": "Unsupervised Learning and Finding Structure",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-machine-learning-reinforcement-learning",
+          "title": "Reinforcement Learning and Rewards",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-machine-learning-training-and-inference",
+          "title": "Training and Inference",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-machine-learning-generalization-and-overfitting",
+          "title": "Generalization and Overfitting",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-neural-networks",
+      "title": "Neural Networks and Deep Learning",
+      "topics": [
+        {
+          "id": "ai-concepts-neural-networks-artificial-neurons",
+          "title": "Artificial Neurons and the Perceptron",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-neural-networks-hidden-layers",
+          "title": "Hidden Layers and Learned Representations",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-neural-networks-backpropagation-intuition",
+          "title": "How Backpropagation Helps Networks Learn",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-neural-networks-data-and-compute",
+          "title": "How Data and Compute Helped Deep Learning Scale",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-neural-networks-convolutional-networks",
+          "title": "How Convolutional Networks Recognize Images",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-neural-networks-recurrent-networks",
+          "title": "How Recurrent Networks Process Sequences",
+          "type": "concept",
+          "priority": "P2",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-language-models-and-transformers",
+      "title": "From Language Models to Transformers",
+      "topics": [
+        {
+          "id": "ai-concepts-language-models-and-transformers-language-modeling",
+          "title": "What a Language Model Predicts",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-language-models-and-transformers-tokens",
+          "title": "Tokens and Why Models Split Text",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-language-models-and-transformers-embeddings",
+          "title": "Embeddings and Similarity",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-language-models-and-transformers-attention",
+          "title": "How Attention Connects Parts of the Input",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-language-models-and-transformers-transformers",
+          "title": "What the Transformer Changed",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-language-models-and-transformers-next-token-generation",
+          "title": "How Next-Token Prediction Produces Text",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-generative-ai",
+      "title": "Generative AI and Foundation Models",
+      "topics": [
+        {
+          "id": "ai-concepts-generative-ai-generative-and-discriminative-models",
+          "title": "Generative and Discriminative Models",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-generative-ai-foundation-models",
+          "title": "What Makes a Model a Foundation Model?",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-generative-ai-pretraining-and-fine-tuning",
+          "title": "Pretraining and Fine-Tuning",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-generative-ai-instruction-tuning-and-feedback",
+          "title": "Instruction Tuning and Human Feedback",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-generative-ai-diffusion",
+          "title": "How Diffusion Models Generate Images",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-generative-ai-multimodal-models",
+          "title": "How Multimodal Models Connect Text, Images, and Audio",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-llm-behavior",
+      "title": "How LLMs Behave",
+      "topics": [
+        {
+          "id": "ai-concepts-llm-behavior-prompts-and-context-windows",
+          "title": "Prompts and Context Windows",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-llm-behavior-in-context-learning",
+          "title": "How Examples in a Prompt Influence the Answer",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-llm-behavior-sampling-and-temperature",
+          "title": "Why the Same Prompt Can Produce Different Answers",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-llm-behavior-hallucinations",
+          "title": "Why Language Models Hallucinate",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-llm-behavior-context-vs-memory",
+          "title": "Context, Model Knowledge, and Memory",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-llm-behavior-data-cutoffs",
+          "title": "What a Model Can Know About Recent Events",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-modern-ai-systems",
+      "title": "Modern AI Systems",
+      "topics": [
+        {
+          "id": "ai-concepts-modern-ai-systems-retrieval-and-grounding",
+          "title": "Retrieval and Grounding Answers in Sources",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-modern-ai-systems-tool-use",
+          "title": "How Models Use Tools",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-modern-ai-systems-agents-and-workflows",
+          "title": "AI Agents and Workflows",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-modern-ai-systems-small-and-large-models",
+          "title": "What Changes With Model Size?",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-modern-ai-systems-open-weight-models",
+          "title": "Open-Weight and Hosted Models",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-modern-ai-systems-human-oversight",
+          "title": "Where Humans Fit in AI Workflows",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    },
+    {
+      "id": "ai-concepts-evaluation-and-impact",
+      "title": "Evaluation, Risks, and Impact",
+      "topics": [
+        {
+          "id": "ai-concepts-evaluation-and-impact-benchmarks",
+          "title": "What AI Benchmarks Measure",
+          "type": "concept",
+          "priority": "P1",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-evaluation-and-impact-task-based-evaluation",
+          "title": "Testing AI on the Task You Actually Care About",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-evaluation-and-impact-bias-and-representation",
+          "title": "How Bias Enters Training Data and Outputs",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-evaluation-and-impact-data-privacy",
+          "title": "Data Privacy When Using AI",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-evaluation-and-impact-confidence-and-trust",
+          "title": "Confident Language, Uncertainty, and Trust",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        },
+        {
+          "id": "ai-concepts-evaluation-and-impact-limits-of-ai",
+          "title": "What Current AI Can and Cannot Reliably Do",
+          "type": "concept",
+          "priority": "P0",
+          "topics": []
+        }
+      ]
+    }
+  ]
+}

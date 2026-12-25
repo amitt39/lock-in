@@ -68,12 +68,12 @@ function SubjectViewport({ scrollRef, priority, children }) {
   );
 }
 
-function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTopics, priority }) {
+function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds, priority }) {
   const panelId = useId();
   const panelRef = useRef(null);
   const subjectScrollRef = useRef(null);
   const [retainBranch, setRetainBranch] = useState(false);
-  const isSubject = completed !== undefined;
+  const isSubject = topicIds !== undefined;
   const nestedIcon = Object.hasOwn(nestedIcons, node.icon) ? nestedIcons[node.icon] : null;
   const Icon = isSubject ? subjectIcon : nestedIcon;
   const topics = node.topics ?? [];
@@ -113,6 +113,9 @@ function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTo
   const branch = showBranch && (
     <TopicList
       nodes={topics}
+      completed={completed}
+      saving={saving}
+      onSetDone={onSetDone}
       openPath={expanded ? openPath.slice(1) : []}
       setOpenPath={(path) => setOpenPath([node.id, ...path])}
     />
@@ -136,7 +139,7 @@ function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTo
           <span className="min-w-0 flex-1 wrap-anywhere">{node.title}</span>
           {isSubject && (
             <span className="shrink-0 text-xs text-muted tabular-nums">
-              {fullTopics.filter((topic) => completed.has(topic.id)).length} / {fullTopics.length}
+              {topicIds.filter((id) => completed.has(id)).length} / {topicIds.length}
             </span>
           )}
           {expandable && (
@@ -144,6 +147,19 @@ function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTo
           )}
           {!expandable && Object.hasOwn(priorityLabels, node.priority) && (
             <PriorityBadge priority={node.priority} />
+          )}
+          {!expandable && node.recurrence === "daily" && (
+            <span className="shrink-0 text-xs text-muted">On Today</span>
+          )}
+          {!expandable && node.recurrence !== "daily" && (
+            <input
+              type="checkbox"
+              aria-label={`Completed: ${node.title}`}
+              checked={completed.has(node.id)}
+              disabled={saving.has(node.id)}
+              onChange={(event) => onSetDone(node, event.target.checked)}
+              className="size-4 shrink-0 cursor-pointer disabled:cursor-wait"
+            />
           )}
         </Row>
       </div>
@@ -165,16 +181,18 @@ function TopicNode({ node, subjectIcon, completed, openPath, setOpenPath, fullTo
   );
 }
 
-function TopicList({ nodes, openPath, setOpenPath, icons, completed, fullTopicsBySubject, priority }) {
+function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject, priority }) {
   return (
-    <ul className={completed === undefined ? styles.branch : styles.tree} role="list">
+    <ul className={topicIdsBySubject ? styles.tree : styles.branch} role="list">
       {nodes.map((node) => (
         <TopicNode
           key={node.id}
           node={node}
           subjectIcon={icons?.[node.id]}
           completed={completed}
-          fullTopics={fullTopicsBySubject?.get(node.id)}
+          saving={saving}
+          onSetDone={onSetDone}
+          topicIds={topicIdsBySubject?.get(node.id)}
           priority={priority}
           openPath={openPath}
           setOpenPath={setOpenPath}
@@ -184,12 +202,19 @@ function TopicList({ nodes, openPath, setOpenPath, icons, completed, fullTopicsB
   );
 }
 
-// Each subject, module, or topic can contain more nodes via its topics array.
-export default function TopicTree({ subjects, icons, completed, priority = "All" }) {
+function collectLeafIds(nodes, ids = []) {
+  for (const node of nodes) {
+    if (node.topics?.length) collectLeafIds(node.topics, ids);
+    else if (node.recurrence !== "daily") ids.push(node.id);
+  }
+  return ids;
+}
+
+export default function TopicTree({ subjects, icons, completed, saving, onSetDone, priority = "All" }) {
   const [openPath, setOpenPath] = useState([]);
   const visibleSubjects = useMemo(() => filterTopics(subjects, priority), [subjects, priority]);
-  const fullTopicsBySubject = useMemo(
-    () => new Map(subjects.map((subject) => [subject.id, subject.topics ?? []])),
+  const topicIdsBySubject = useMemo(
+    () => new Map(subjects.map((subject) => [subject.id, collectLeafIds(subject.topics ?? [])])),
     [subjects],
   );
 
@@ -198,7 +223,9 @@ export default function TopicTree({ subjects, icons, completed, priority = "All"
       nodes={visibleSubjects}
       icons={icons}
       completed={completed}
-      fullTopicsBySubject={fullTopicsBySubject}
+      saving={saving}
+      onSetDone={onSetDone}
+      topicIdsBySubject={topicIdsBySubject}
       priority={priority}
       openPath={openPath}
       setOpenPath={setOpenPath}
