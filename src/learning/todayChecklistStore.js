@@ -1,5 +1,5 @@
 import { findRoadmapTopic, resolveRoadmapTasks } from "../../data/roadmapTopics.js";
-import { getOrCreateDailyPlan, readDailyPlan } from "./dailyPlanStore.js";
+import { readDailyPlan } from "./dailyPlanStore.js";
 import { setTopicCompletion } from "./topicCompletionStore.js";
 
 function checklistKey(slot, taskId) {
@@ -14,17 +14,8 @@ export function completionKey({ slot, task }) {
   return task.topicId ? topicKey(task.topicId) : checklistKey(slot, task.id);
 }
 
-export async function loadTodayChecklist(client, { userId, date, savedPlan, buildChecklist }) {
-  const saved = savedPlan ?? (buildChecklist
-    ? await getOrCreateDailyPlan(client, {
-        userId,
-        date,
-        async buildChecklist() {
-          const tasks = resolveRoadmapTasks((await buildChecklist()) ?? []);
-          return tasks.length ? tasks : null;
-        },
-      })
-    : await readDailyPlan(client, userId, date));
+export async function loadTodayChecklist(client, { userId, date, savedPlan }) {
+  const saved = savedPlan ?? await readDailyPlan(client, userId, date);
   if (!saved) return null;
   const plan = { ...saved, tasks: resolveRoadmapTasks(saved.tasks) };
   if (plan.tasks.length === 0 && saved.tasks.length > 0) return null;

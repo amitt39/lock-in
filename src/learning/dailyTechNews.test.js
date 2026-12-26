@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createClient } from "@supabase/supabase-js";
-import { loadDailyTechNews, setTechNewsRead } from "./dailyTechNews.js";
+import { readDailyTechNews, readDailyTechNewsChoices, setTechNewsRead } from "./dailyTechNews.js";
 import { fetchTechStories, techStoryUrl } from "./techNewsFeed.js";
 
 const userId = "test-account";
@@ -9,97 +9,65 @@ const first = { id: "article-first", title: "Why PostgreSQL queries get slower",
 const second = { id: "article-second", title: "How to evaluate coding agents", url: "https://example.com/agents" };
 const release = { id: "vitejs/vite@v8", title: "Vite v8 released", url: "https://github.com/vitejs/vite/releases/tag/v8" };
 
-function createTestClient() {
-  const saved = new Map();
-  const client = createClient("https://example.test", "test-key", {
+function createTestClient(saved) {
+  return createClient("https://example.test", "test-key", {
     auth: { persistSession: false, autoRefreshToken: false },
     global: {
       async fetch(input, init) {
         const url = new URL(input);
-        const body = init.body ? JSON.parse(init.body) : null;
-        if (url.pathname === "/rest/v1/rpc/replace_daily_release_news") {
-          const previous = saved.get(body.p_date);
-          assert.equal(previous.story_id, release.id);
-          saved.set(body.p_date, { ...previous, story_id: body.p_story_id, story: body.p_story, is_read: false });
-          return Response.json(true);
-        }
-
         assert.equal(url.pathname, "/rest/v1/daily_tech_news");
-        if (init.method === "POST") {
-          assert.equal(body.user_id, userId);
-          assert.equal(url.searchParams.get("on_conflict"), "user_id,news_date");
-          if (!saved.has(body.news_date)) saved.set(body.news_date, { ...body, is_read: false });
-          return new Response(null, { status: 201 });
-        }
-
         assert.equal(url.searchParams.get("user_id"), `eq.${userId}`);
-        if (url.searchParams.has("story_id")) {
-          const ids = url.searchParams.get("story_id").slice(4, -1).split(",");
-          return Response.json([...saved.values()].filter(({ story_id }) => ids.includes(story_id)));
-        }
-
-        const date = url.searchParams.get("news_date").slice(3);
+        const date = url.searchParams.get("news_date")?.slice(3);
         const row = saved.get(date);
         if (init.method === "PATCH") {
+          const body = JSON.parse(init.body);
           assert.deepEqual(Object.keys(body), ["is_read"]);
           row.is_read = body.is_read;
           return Response.json({ is_read: row.is_read });
+        }
+
+        assert.equal(init.method, "GET");
+        if (url.searchParams.has("story_id")) {
+          const ids = url.searchParams.get("story_id").slice(4, -1).split(",");
+          return Response.json([...saved.values()].filter(({ story_id }) => ids.includes(story_id)));
         }
         return Response.json(row ? [row] : []);
       },
     },
   });
-  return { client, saved };
 }
 
-test("Today's story stays pinned after marking it read and reopening", async () => {
-  const { client, saved } = createTestClient();
+test("the saved story remains pinned when the reader checks it off or undoes it", async () => {
   const date = "2026-12-25";
-  const initial = await loadDailyTechNews(client, { userId, date, loadStories: async () => [first, second] });
-  assert.equal(initial.story_id, first.id);
-  assert.equal(initial.is_read, false);
+  const client = createTestClient(new Map([[date, { story_id: first.id, story: first, is_read: false }]]));
+  assert.deepEqual(await readDailyTechNews(client, { userId, date }), { story_id: first.id, story: first, is_read: false });
   assert.equal(await setTechNewsRead(client, { userId, date, read: true }), true);
 
-  const reopened = await loadDailyTechNews(client, {
-    userId, date, loadStories: () => assert.fail("The existing day should use its saved story."),
-  });
-  assert.equal(reopened.story_id, first.id);
+  const reopened = await readDailyTechNews(client, { userId, date });
+  assert.equal(reopened.story.id, first.id);
   assert.equal(reopened.is_read, true);
+  assert.deepEqual(await readDailyTechNewsChoices(client, {
+    userId, date, loadStories: () => assert.fail("The existing day should use its saved story."),
+  }), [first]);
   assert.equal(await setTechNewsRead(client, { userId, date, read: false }), false);
-  assert.equal(saved.size, 1);
 });
 
-test("the next open day gets a new story and keeps yesterday's unread status", async () => {
-  const { client, saved } = createTestClient();
-  const loadStories = async () => [first, second];
-  await loadDailyTechNews(client, { userId, date: "2026-12-25", loadStories });
-  const next = await loadDailyTechNews(client, { userId, date: "2026-12-27", loadStories });
-  assert.equal(next.story_id, second.id);
+test("the next open day's candidates exclude all previously assigned stories", async () => {
+  const saved = new Map([["2026-12-25", { story_id: first.id, story: first, is_read: false }]]);
+  const client = createTestClient(saved);
+  const date = "2026-12-26";
+  assert.deepEqual(await readDailyTechNewsChoices(client, { userId, date, loadStories: () => [first, second] }), [second]);
   assert.equal(saved.get("2026-12-25").is_read, false);
-  assert.equal(saved.has("2026-12-26"), false);
-  assert.equal(await loadDailyTechNews(client, { userId, date: "2026-12-28", loadStories }), null);
+  assert.equal(await readDailyTechNews(client, { userId, date }), null);
 });
 
-test("a saved release is replaced once with a fresh unread article", async () => {
-  const { client, saved } = createTestClient();
+test("a saved release is excluded from agent candidates whether or not a replacement is available", async () => {
   const date = "2026-12-25";
-  saved.set(date, { story_id: release.id, story: release, is_read: true });
-
-  const replacement = await loadDailyTechNews(client, { userId, date, loadStories: async () => [first] });
-  assert.equal(replacement.story_id, first.id);
-  assert.equal(replacement.is_read, false);
-
-  const reopened = await loadDailyTechNews(client, {
-    userId, date, loadStories: () => assert.fail("A saved article should remain pinned."),
-  });
-  assert.equal(reopened.story_id, first.id);
-});
-
-test("a saved release is not displayed when there is no useful replacement", async () => {
-  const { client, saved } = createTestClient();
-  const date = "2026-12-25";
-  saved.set(date, { story_id: release.id, story: release, is_read: false });
-  assert.equal(await loadDailyTechNews(client, { userId, date, loadStories: async () => [] }), null);
+  const saved = new Map([[date, { story_id: release.id, story: release, is_read: true }]]);
+  const client = createTestClient(saved);
+  assert.deepEqual(await readDailyTechNewsChoices(client, { userId, date, loadStories: () => [first] }), [first]);
+  assert.deepEqual(await readDailyTechNewsChoices(client, { userId, date, loadStories: () => [] }), []);
+  assert.equal(saved.get(date).story, release);
 });
 
 test("the feed prefers relevant engineering articles and rejects release notes, promotions, and old links", async () => {

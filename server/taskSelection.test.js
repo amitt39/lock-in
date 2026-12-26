@@ -107,7 +107,8 @@ function harness({
       } else if (filter?.startsWith("gt.")) {
         ids = completed.filter(id => id > filter.slice(3));
       }
-      return Response.json([...ids].sort().map((topic_id) => ({ topic_id })));
+      const limit = Number(url.searchParams.get("limit") ?? ids.length);
+      return Response.json([...ids].sort().slice(0, limit).map((topic_id) => ({ topic_id })));
     }
 
     assert.equal(url.pathname, "/rest/v1/daily_tech_news");
@@ -194,6 +195,21 @@ test("first open generates a checklist and news together, and same-day refresh k
   assert.equal(saves.length, 1);
 });
 
+test("the agent reads completion pages before assigning the last unchecked DSA topic", async () => {
+  const completed = [...trackTopics.dsa];
+  const last = completed.pop();
+  const { send, requests } = harness({ completed });
+  const response = await send();
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).tasks.find(({ slot }) => slot === "dsa").task.topicId, last);
+  assert.ok(requests.filter(([pathname]) => pathname === "/rest/v1/topic_completions").length > 2);
+
+  completed.push(last);
+  const finished = await send();
+  assert.equal(finished.status, 200);
+  assert.ok(!(await finished.json()).tasks.some(({ slot }) => slot === "dsa"));
+});
+
 test("a successful feed with no eligible news saves three tasks and stays fixed when the feed changes", async () => {
   let stories = [old];
   let feedLoads = 0;
@@ -225,14 +241,20 @@ test("an existing saved day preserves legacy tasks and already-read news", async
     tasks: [
       { slot: "full-stack", task: { id: contactForm, topicId: contactForm, title: "Build a Contact Form with Native Validation" }, required: true },
       { slot: "ai-lesson", task: { id: ai, topicId: ai, title: "What Is Artificial Intelligence?" }, required: true },
+      {
+        slot: "dsa",
+        task: { id: dsa, topicId: dsa, title: "Variables and Constants", theory: "Legacy theory text." },
+        required: true,
+      },
     ],
   };
   const { open, send, readNews, modelCalls, saves } = harness({
-    savedPlan, savedStory: old, completed: defaultFullStackSteps.slice(0, 7).map(({ topicId }) => topicId),
+    savedPlan, savedStory: old, completed: [dsa, ...defaultFullStackSteps.slice(0, 7).map(({ topicId }) => topicId)],
   });
   const checklist = await open();
   assert.deepEqual(checklist.plan, savedPlan);
   assert.ok(checklist.completed.has(completionKey(savedPlan.tasks[0])));
+  assert.ok(checklist.completed.has(completionKey(savedPlan.tasks[2])));
   const response = await send({ pathname: "/api/today-plan" });
   assert.deepEqual(await response.json(), { plan: savedPlan });
   assert.deepEqual(await readNews(), { story: old, is_read: true });

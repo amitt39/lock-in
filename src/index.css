@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&family=Sono:wght@400;500;600&family=IM+Fell+Great+Primer&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&family=Sono:wght@400;500;600&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -6,13 +6,10 @@
 
   /* Olive */
   --white: #fff;
-  --black: #000;
-  --olive-50: #fbfbf9;
   --olive-100: #f4f4f0;
   --olive-200: #e8e8e3;
   --olive-300: #d8d8d0;
   --olive-400: #abab9c;
-  --olive-500: #7c7c67;
   --olive-600: #5b5b4b;
   --olive-700: #474739;
   --olive-800: #2b2b22;
@@ -25,38 +22,20 @@
   --surface-raised: var(--olive-800);
   --text: var(--olive-100);
   --text-muted: var(--olive-400);
-  --text-subtle: var(--olive-500);
   --border: var(--olive-700);
   --tint: rgb(171 171 156 / 0.1);
   --tint-strong: rgb(171 171 156 / 0.2);
-  --overlay: rgb(0 0 0 / 0.6);
 
   /* Type */
   --font-sans: "Schibsted Grotesk", sans-serif;
   --font-mono: "Sono", monospace;
-  --font-serif: "IM Fell Great Primer", serif;
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
-  --text-lg: 1.125rem;
   --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --weight-normal: 400;
   --weight-medium: 500;
-  --weight-semibold: 600;
-  --leading-tight: 1.25;
   --leading-normal: 1.5;
   --tracking-wide: 0.025em;
-
-  /* Spacing */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-10: 2.5rem;
 
   /* Radius */
   --radius-sm: 0.25rem;
@@ -66,15 +45,6 @@
 
   /* Widths */
   --container-sm: 24rem;
-  --container-md: 28rem;
-  --container-2xl: 42rem;
-  --container-3xl: 48rem;
-  --container-5xl: 64rem;
-
-  /* Motion and effects */
-  --duration: 0.15s;
-  --ease: cubic-bezier(0.4, 0, 0.2, 1);
-  --blur: 12px;
 }
 
 .light {
@@ -85,11 +55,9 @@
   --surface-raised: var(--olive-200);
   --text: var(--olive-800);
   --text-muted: var(--olive-600);
-  --text-subtle: var(--olive-500);
   --border: var(--olive-300);
   --tint: rgb(43 43 34 / 0.05);
   --tint-strong: rgb(43 43 34 / 0.1);
-  --overlay: rgb(0 0 0 / 0.3);
 }
 
 @theme inline {
@@ -98,11 +66,9 @@
   --color-surface-raised: var(--surface-raised);
   --color-fg: var(--text);
   --color-muted: var(--text-muted);
-  --color-subtle: var(--text-subtle);
   --color-line: var(--border);
   --font-sans: "Schibsted Grotesk", sans-serif;
   --font-mono: "Sono", monospace;
-  --font-serif: "IM Fell Great Primer", serif;
 }
 
 @layer base {
