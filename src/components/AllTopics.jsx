@@ -71,7 +71,7 @@ function TopicsSkeleton() {
   );
 }
 
-export default function AllTopics({ userId, priority }) {
+export default function AllTopics({ userId }) {
   const [completed, setCompleted] = useState(null);
   const [loadError, setLoadError] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -138,7 +138,6 @@ export default function AllTopics({ userId, priority }) {
             completed={completed}
             saving={saving}
             onSetDone={setTopicDone}
-            priority={priority}
           />
         </>
       )}

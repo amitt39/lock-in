@@ -90,6 +90,36 @@ test("History paginates merged dates without skipping news-only or checklist-onl
   assert.equal(second.nextBefore, null);
 });
 
+test("History shows only the roadmap entries for a plan saved without news", async () => {
+  const date = "2026-12-24";
+  const client = createTestClient({
+    daily_plans: [{ plan_date: date, tasks: [{ ...extra, required: true }, dsa, ai], news_omitted: true }],
+    daily_tech_news: [{ news_date: date, story: { title: "An independently saved story" }, is_read: false }],
+  });
+  const { days } = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+  assert.equal(days.length, 1);
+  assert.equal(days[0].date, date);
+  assert.deepEqual(days[0].items.map(({ slot }) => slot), ["full-stack", "dsa", "ai-lesson"]);
+});
+
+test("History retains a saved empty day and shows only the article on a news-only day", async () => {
+  const date = "2026-12-24";
+  const emptyDate = "2026-12-23";
+  const client = createTestClient({
+    daily_plans: [
+      { plan_date: date, tasks: [], news_omitted: false },
+      { plan_date: emptyDate, tasks: [], news_omitted: true },
+    ],
+    daily_tech_news: [{ news_date: date, story: { title: "The saved article" }, is_read: true }],
+  });
+  const { days } = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+  assert.deepEqual(days.map(day => [day.date, day.items.map(({ slot, status }) => [slot, status])]), [
+    [date, [["tech-news", "Read"]]],
+    [emptyDate, []],
+  ]);
+  assert.equal(historyWithSamples(days, "2026-12-25").find(day => day.date === emptyDate), days[1]);
+});
+
 test("History is empty when the account has only today's tasks", async () => {
   const client = createTestClient({ daily_plans: [{ plan_date: "2026-12-25", tasks: [ai] }] });
   assert.deepEqual(await loadActivityHistory(client, { userId, before: "2026-12-25" }), {

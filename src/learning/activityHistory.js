@@ -41,7 +41,7 @@ function completedBy(timestamp, date) {
 
 export async function loadActivityHistory(client, { userId, before }) {
   const [plansResult, newsResult] = await Promise.all([
-    client.from("daily_plans").select("plan_date,tasks").eq("user_id", userId)
+    client.from("daily_plans").select("plan_date,tasks,news_omitted").eq("user_id", userId)
       .lt("plan_date", before).order("plan_date", { ascending: false }).limit(daysPerPage + 1),
     client.from("daily_tech_news").select("news_date,story_id,story,is_read").eq("user_id", userId)
       .lt("news_date", before).order("news_date", { ascending: false }).limit(daysPerPage + 1),
@@ -49,11 +49,16 @@ export async function loadActivityHistory(client, { userId, before }) {
   if (plansResult.error) throw plansResult.error;
   if (newsResult.error) throw newsResult.error;
 
-  const plans = new Map(plansResult.data.map(({ plan_date, tasks }) => [plan_date, resolveRoadmapTasks(tasks)]));
-  const news = new Map(newsResult.data.map((row) => [row.news_date, row]));
+  const plans = new Map(plansResult.data.map(({ plan_date, tasks, news_omitted }) => [plan_date, {
+    tasks: resolveRoadmapTasks(tasks),
+    newsOmitted: news_omitted,
+    empty: tasks.length === 0 && news_omitted,
+  }]));
+  const news = new Map(newsResult.data.filter(({ news_date }) => !plans.get(news_date)?.newsOmitted)
+    .map((row) => [row.news_date, row]));
   const dates = [...new Set([...plans.keys(), ...news.keys()])].sort().reverse();
   const pageDates = dates.slice(0, daysPerPage);
-  const entries = pageDates.flatMap((date) => plans.get(date) ?? []);
+  const entries = pageDates.flatMap((date) => plans.get(date)?.tasks ?? []);
   const topicIds = [...new Set(entries.map(({ task }) => task.topicId).filter(Boolean))];
 
   const [topicsResult, tasksResult] = await Promise.all([
@@ -74,7 +79,8 @@ export async function loadActivityHistory(client, { userId, before }) {
   ));
 
   const days = pageDates.flatMap((date) => {
-    const items = (plans.get(date) ?? []).map(({ slot, task, required }) => {
+    const plan = plans.get(date);
+    const items = (plan?.tasks ?? []).map(({ slot, task, required }) => {
       const timestamp = task.topicId
         ? topicTimes.get(task.topicId)
         : taskTimes.get(JSON.stringify([date, slot, task.id]));
@@ -98,7 +104,7 @@ export async function loadActivityHistory(client, { userId, before }) {
       });
     }
 
-    return items.length ? [{ date, items }] : [];
+    return items.length || plan?.empty ? [{ date, items }] : [];
   });
 
   return { days, nextBefore: dates.length > daysPerPage ? pageDates.at(-1) : null };

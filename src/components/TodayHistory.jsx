@@ -96,7 +96,9 @@ export default function TodayHistory({ userId, date, slotNames, timelineRef, tod
 
         return (
           <TimelineDay key={day.date} date={day.date} label={label}>
-            <HistoryTaskGroups items={day.items} slotNames={slotNames} />
+            {day.items.length > 0
+              ? <HistoryTaskGroups items={day.items} slotNames={slotNames} />
+              : <p className="text-sm text-muted">No tasks were scheduled.</p>}
           </TimelineDay>
         );
       })}

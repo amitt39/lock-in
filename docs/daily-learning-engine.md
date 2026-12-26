@@ -7,10 +7,10 @@ Open Today, see what to do, and manually check each task off when it is done. Fu
 ## Current scope
 
 - Open Today directly after sign-in. There is no skills check, placement questionnaire, or timer.
-- Today currently assigns one AI Concepts topic from the curriculum. It picks the first unchecked topic in module order. An unfinished topic returns on the next open day. Completing it leaves the current day’s checklist in place, and the next open day advances.
-- DSA assigns one concept per open day, starting with programming basics and then arrays. The learner checks it off after two different independent Easy solves on their chosen platform. Practice Problems in All topics are optional.
+- Today uses the task-selection agent on dates without a saved checklist. Every unfinished learning track contributes one task, and Tech news joins them when an eligible article is available. AI Concepts follows the first unchecked topic in module order.
+- DSA assigns one concept or pattern per open day in practice-roadmap order. The learner studies on Striver, practices on LeetCode, and checks off the assigned topic manually.
 - Every task in Today refers to a predefined item in All topics. Tech news is a recurring roadmap item with a new article attached when available. The read check belongs to that day, outside permanent topic progress.
-- Tech news selects one recent story you haven’t seen from practical Full-Stack and AI articles. The picked story and its manual read status are saved per account and date.
+- Tech news selects one recent story you haven’t seen from practical Full-Stack and AI articles. The picked story and its manual read status are saved per account and date. Today saves the remaining learning tasks when the feed loads successfully without an eligible story. With no active slots, Today saves an empty checklist without calling the model.
 - Save one checklist per account and local date when a plan is first generated. Reopening the same day restores that checklist instead of picking different tasks.
 - Save manual completion and undo. Share curriculum completion with All topics and keep separate records for exercises and other checklist tasks.
 
@@ -20,7 +20,64 @@ Open Today, see what to do, and manually check each task off when it is done. Fu
 2. [x] Add private daily plan storage with one saved plan per account and date.
 3. [x] Show saved plans on Today and persist manual checkboxes.
 4. [x] Generate a one-topic AI Concepts checklist and share its completion with All topics.
-5. [ ] Decide how to choose the first Full-Stack tasks and how existing completions guide the next eligible Full-Stack step. The first milestone is an interactive form. Required prerequisites block a task and recommended prerequisites guide its order.
-6. [ ] Connect those selection rules to Today so it can create a checklist when the day has no saved plan.
+5. [x] Define the junior Full-Stack path, from HTML foundations through deploying and explaining an authenticated application.
+6. [x] Connect those selection rules to Today so it can create a checklist when the day has no saved plan.
 
 History lists saved prior checklists and news by date with their recorded statuses. Carry-forward beyond the existing concept progression, extra batches, detailed DSA progression, and project and interview scheduling are deferred. Keep Today focused on the current checklist while the first task-selection rules are settled.
+
+## Full-Stack roadmap
+
+The [ordered roadmap](../data/full-stack-learning-path.json) maps all 36 Full-Stack modules. Today assigns one of the 160 required topics or one of two Core CS prerequisites, using the same manual checkmark as All topics. The first seven steps still finish with the contact form. Semantic HTML comes next.
+
+1. HTML and accessible forms
+2. CSS and responsive layouts
+3. Web fundamentals and Git
+4. JavaScript fundamentals
+5. DOM, asynchronous JavaScript, and browser requests
+6. Project tooling and TypeScript
+7. Node.js, HTTP, and Express
+8. REST APIs, validation, and error handling
+9. Relational data and PostgreSQL
+10. React, forms, and local state
+11. Authentication, authorization, and web security
+12. Application testing
+13. Deployment and operations
+14. Full-Stack project and walkthrough
+
+The agent follows the first unfinished required step. When a prerequisite is missing, the agent follows that dependency until it finds a topic the learner can start. For example, Today offers **What is the Relational Model?** before PostgreSQL tables and columns, and **Why Indexing Improves Query Performance** before PostgreSQL indexes. Existing checkmarks count across subjects.
+
+| After the required unit | Optional topics |
+|---|---|
+| CSS and responsive layouts | Tailwind CSS, after learning plain CSS. |
+| Relational data and PostgreSQL | Prisma or Drizzle for data access. MongoDB as an alternate datastore. Redis and caching once the uncached API works. |
+| React, forms, and local state | Advanced React, Redux Toolkit, Zustand, TanStack Query, React Hook Form, or Next.js. These build on basic React and ordinary forms. |
+| Authentication, authorization, and web security | File storage and uploads, WebSockets and real-time communication. |
+| Deployment and operations | Background jobs and queues, performance optimization, monorepos and alternate tooling. |
+| Full-Stack project and walkthrough | Interview-specific questions and timed drills. |
+
+Unlisted lessons in the main modules are extra practice or reference after the related unit. For example, advanced JavaScript internals follow JavaScript fundamentals, deeper rendering and workers follow the browser unit, and advanced SQL and profiling follow the database unit. Today only assigns steps listed in the required units and the prerequisites they use.
+
+## Verify the task selection agent
+
+Run `npm run dev:agent` with Node.js 22 or later. It starts a separate server on `127.0.0.1:4174`. Use `LOCK_IN_AGENT_HOST` and `LOCK_IN_AGENT_PORT` to override the bind address.
+
+Send `POST /api/task-selection` with the signed-in user’s Supabase access token in the `Authorization: Bearer` header and a JSON body such as `{"date":"2026-12-26"}`. Supply the user’s local calendar date. The server verifies the session and uses its identity to read progress and news history. The response contains the active learning tasks and an eligible news article when available, with app-resolved titles and available links. Selection is read-only. [Supabase user verification](https://supabase.com/docs/reference/javascript/auth-getuser)
+
+Set these variables for the server process or in the gitignored `.env.local` file.
+
+| Variable | Value |
+|---|---|
+| `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | The project's URL and publishable key. The existing `VITE_SUPABASE_*` values also work. |
+| `LOCK_IN_FULL_STACK_PATH_FILE` | Optional override for the [default Full-Stack path](../data/full-stack-learning-path.json). Use ordered `units` with `id` and `steps`, or a flat array of steps. Each step has `topicId` and a `prerequisites` array of earlier topic IDs. Use `[]` for a step with no prerequisites. A step marked `prerequisiteOnly: true` is assigned when required by a later step. Cross-subject entries are limited to the Core CS prerequisites supported by the save function. |
+| `LOCK_IN_MODEL_ENDPOINT` | Full URL of a Chat Completions-compatible endpoint with strict JSON Schema support. |
+| `LOCK_IN_MODEL_NAME`, `LOCK_IN_MODEL_API_KEY` | Model identifier and server-side credential. |
+
+The agent reports `MISSING_CANDIDATES` if an unfinished learning track has no eligible task. A news feed failure remains retryable. The server determines the active slots before each model request, including the news slot only when it has an eligible article. Only eligible IDs, titles, and curriculum progress counts go to the model. Invalid selections get one retry. [Chat Completions structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=chat)
+
+## Run Today with the agent
+
+Apply the Supabase migrations through `supabase/migrations/20261226000004_allow_partial_and_empty_daily_plans.sql` before deploying. The save function stores zero to three roadmap entries and the news decision in one transaction, including the article when there is one. Requests for the same account and date reopen the saved checklist. Older saved days retain their existing tasks and news.
+
+Run `npm run dev:agent` and `npm run dev` locally. Vite proxies `/api/today-plan` and the read-only `/api/task-selection` endpoint to the local agent. Use the same `LOCK_IN_AGENT_PORT` for both processes if you override the default port.
+
+In production, run `node server/index.js` on a Node host with the Supabase and model environment variables above. Route the frontend’s same-origin `POST /api/today-plan` to that server and forward its `Authorization` header. A static frontend needs this proxy or rewrite from its hosting platform. Keep the Groq key in the Node host’s environment. The separate `/api/task-selection` endpoint can still be used for read-only verification.

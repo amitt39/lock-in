@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
-import { filterTopics, priorityLabels } from "../topicPriorities";
+import { priorityLabels } from "../topicPriorities";
 import styles from "./TopicTree.module.css";
 
 const nestedIcons = { Boxes, Database, MonitorCog, Network };
@@ -13,12 +13,8 @@ function PriorityBadge({ priority }) {
   );
 }
 
-function SubjectViewport({ scrollRef, priority, children }) {
+function SubjectViewport({ scrollRef, children }) {
   const viewportRef = useRef(null);
-
-  useLayoutEffect(() => {
-    scrollRef.current.scrollTop = 0;
-  }, [priority, scrollRef]);
 
   useEffect(() => {
     const viewport = viewportRef.current;
@@ -68,7 +64,7 @@ function SubjectViewport({ scrollRef, priority, children }) {
   );
 }
 
-function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds, priority }) {
+function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds }) {
   const panelId = useId();
   const panelRef = useRef(null);
   const subjectScrollRef = useRef(null);
@@ -173,7 +169,7 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           inert={!expanded}
         >
           {isSubject && branch
-            ? <SubjectViewport scrollRef={subjectScrollRef} priority={priority}>{branch}</SubjectViewport>
+            ? <SubjectViewport scrollRef={subjectScrollRef}>{branch}</SubjectViewport>
             : branch}
         </div>
       )}
@@ -181,7 +177,7 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
   );
 }
 
-function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject, priority }) {
+function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject }) {
   return (
     <ul className={topicIdsBySubject ? styles.tree : styles.branch} role="list">
       {nodes.map((node) => (
@@ -193,7 +189,6 @@ function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onS
           saving={saving}
           onSetDone={onSetDone}
           topicIds={topicIdsBySubject?.get(node.id)}
-          priority={priority}
           openPath={openPath}
           setOpenPath={setOpenPath}
         />
@@ -210,9 +205,8 @@ function collectLeafIds(nodes, ids = []) {
   return ids;
 }
 
-export default function TopicTree({ subjects, icons, completed, saving, onSetDone, priority = "All" }) {
+export default function TopicTree({ subjects, icons, completed, saving, onSetDone }) {
   const [openPath, setOpenPath] = useState([]);
-  const visibleSubjects = useMemo(() => filterTopics(subjects, priority), [subjects, priority]);
   const topicIdsBySubject = useMemo(
     () => new Map(subjects.map((subject) => [subject.id, collectLeafIds(subject.topics ?? [])])),
     [subjects],
@@ -220,13 +214,12 @@ export default function TopicTree({ subjects, icons, completed, saving, onSetDon
 
   return (
     <TopicList
-      nodes={visibleSubjects}
+      nodes={subjects}
       icons={icons}
       completed={completed}
       saving={saving}
       onSetDone={onSetDone}
       topicIdsBySubject={topicIdsBySubject}
-      priority={priority}
       openPath={openPath}
       setOpenPath={setOpenPath}
     />

@@ -14,8 +14,8 @@ export function completionKey({ slot, task }) {
   return task.topicId ? topicKey(task.topicId) : checklistKey(slot, task.id);
 }
 
-export async function loadTodayChecklist(client, { userId, date, buildChecklist }) {
-  const saved = buildChecklist
+export async function loadTodayChecklist(client, { userId, date, savedPlan, buildChecklist }) {
+  const saved = savedPlan ?? (buildChecklist
     ? await getOrCreateDailyPlan(client, {
         userId,
         date,
@@ -24,10 +24,10 @@ export async function loadTodayChecklist(client, { userId, date, buildChecklist 
           return tasks.length ? tasks : null;
         },
       })
-    : await readDailyPlan(client, userId, date);
+    : await readDailyPlan(client, userId, date));
   if (!saved) return null;
   const plan = { ...saved, tasks: resolveRoadmapTasks(saved.tasks) };
-  if (plan.tasks.length === 0) return null;
+  if (plan.tasks.length === 0 && saved.tasks.length > 0) return null;
 
   const topicIds = [...new Set(plan.tasks.map(({ task }) => task.topicId).filter(Boolean))];
   const hasChecklistTasks = plan.tasks.some(({ task }) => !task.topicId);

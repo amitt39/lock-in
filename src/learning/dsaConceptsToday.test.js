@@ -1,20 +1,20 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createClient } from "@supabase/supabase-js";
+import units from "../../data/dsa-practice-roadmap.json" with { type: "json" };
 import subjects from "../../data/subjects.js";
-import { loadStudyToday } from "./dsaConceptsToday.js";
+import { loadStudyToday, selectDsaTopic } from "./dsaConceptsToday.js";
 import { completionKey, setTodayCompletion } from "./todayChecklistStore.js";
 
 const userId = "test-account";
 const first = "dsa-programming-fundamentals-concept-variables-and-constants";
-const second = "dsa-programming-fundamentals-concept-conditional-statements";
-const arrayStart = "dsa-arrays-concept-array-fundamentals";
+const second = "dsa-programming-fundamentals-concept-primitive-and-non-primitive-data-types";
 const ai = { slot: "ai-lesson", task: { id: "ai-concepts-origins-what-is-ai", title: "What Is Artificial Intelligence?", topicId: "ai-concepts-origins-what-is-ai" }, required: true };
 
 function createTestClient({ rpcError = false } = {}) {
   const plans = new Map();
   const completed = new Set();
-  const requestedDsaIds = new Set();
+  const dsaPageStarts = [];
   const client = createClient("https://example.test", "test-key", {
     auth: { persistSession: false, autoRefreshToken: false },
     global: {
@@ -51,16 +51,21 @@ function createTestClient({ rpcError = false } = {}) {
         }
 
         assert.equal(table, "topic_completions");
-        const ids = url.searchParams.get("topic_id").slice(4, -1).split(",");
-        if (ids.length > 1 && ids.every((id) => id.startsWith("dsa-"))) {
-          for (const id of ids) requestedDsaIds.add(id);
+        const filters = url.searchParams.getAll("topic_id");
+        if (filters.includes("like.dsa-%")) {
+          assert.equal(url.searchParams.get("order"), "topic_id.asc");
+          const after = filters.find((filter) => filter.startsWith("gt."))?.slice(3);
+          dsaPageStarts.push(after);
+          const ids = [...completed].filter((id) => id.startsWith("dsa-") && (after === undefined || id > after)).sort();
+          return Response.json(ids.slice(0, Number(url.searchParams.get("limit"))).map((topic_id) => ({ topic_id })));
         }
+        const ids = filters[0].slice(4, -1).split(",");
         return Response.json(ids.filter((id) => completed.has(id)).map((topic_id) => ({ topic_id })));
       },
     },
   });
 
-  return { client, plans, completed, requestedDsaIds };
+  return { client, plans, completed, dsaPageStarts };
 }
 
 test("Today adds one DSA concept to an existing AI plan and carries it forward until checked off", async () => {
@@ -72,9 +77,11 @@ test("Today adds one DSA concept to an existing AI plan and carries it forward u
   const initial = await loadStudyToday(client, { userId, date: firstDate });
   const [original, dsa] = initial.checklist.plan.tasks;
   assert.deepEqual(original, ai);
-  assert.equal(dsa.slot, "dsa");
-  assert.equal(dsa.task.topicId, first);
-  assert.ok(dsa.task.theory);
+  assert.deepEqual(dsa, {
+    slot: "dsa",
+    task: { id: first, topicId: first, title: "Variables and Constants" },
+    required: true,
+  });
 
   const carried = await loadStudyToday(client, { userId, date: secondDate });
   assert.equal(carried.checklist.plan.tasks.length, 2);
@@ -87,29 +94,79 @@ test("Today adds one DSA concept to an existing AI plan and carries it forward u
 
   const next = await loadStudyToday(client, { userId, date: "2026-12-27" });
   assert.equal(next.checklist.plan.tasks.find(({ slot }) => slot === "dsa").task.id, second);
+  assert.deepEqual(plans.get(firstDate), [ai, dsa]);
+  assert.equal(plans.get(secondDate).filter(({ slot }) => slot === "dsa").length, 1);
 });
 
-test("the daily sequence uses existing concepts and patterns and moves to arrays after programming basics", async () => {
-  const { client, completed, requestedDsaIds } = createTestClient();
-  await loadStudyToday(client, { userId, date: "2026-12-25" });
-
+test("the crosswalk contains each trackable DSA concept and pattern once with earlier prerequisites", () => {
   const dsa = subjects.find(({ id }) => id === "dsa");
-  const curriculum = new Map(dsa.topics.flatMap(({ topics }) =>
-    topics.flatMap((group) => group.topics.map((topic) => [topic.id, topic.type])),
-  ));
-  assert.ok(requestedDsaIds.size > 2);
-  for (const id of requestedDsaIds) {
-    assert.ok(["concept", "pattern"].includes(curriculum.get(id)), id);
-    if (id.startsWith("dsa-programming-fundamentals-")) completed.add(id);
+  const curriculum = dsa.topics.flatMap(({ topics }) =>
+    topics.flatMap((group) => group.topics),
+  ).filter(({ type }) => type === "concept" || type === "pattern");
+  const ids = units.flatMap(({ topicIds }) => topicIds);
+  assert.equal(ids.length, new Set(ids).size);
+  assert.deepEqual(new Set(ids), new Set(curriculum.map(({ id }) => id)));
+  const earlier = new Set();
+  for (const { order, prerequisites, topicIds } of units) {
+    assert.equal(order, earlier.size + 1);
+    assert.ok(topicIds.length);
+    assert.ok(prerequisites.every((required) => earlier.has(required)));
+    earlier.add(order);
   }
+});
 
-  const arrays = await loadStudyToday(client, { userId, date: "2026-12-26" });
-  assert.equal(arrays.checklist.plan.tasks.find(({ slot }) => slot === "dsa").task.id, arrayStart);
+test("a missing prerequisite blocks the earliest unfinished unit without selecting a later one", () => {
+  // The generator rejects this order. A selector handed an inconsistent sequence must stop.
+  const blocked = [
+    { order: 2, prerequisites: [1], topicIds: ["dependent"] },
+    { order: 3, prerequisites: [], topicIds: ["independent"] },
+    { order: 1, prerequisites: [], topicIds: ["first", "second"] },
+  ];
+  assert.deepEqual(selectDsaTopic(blocked, new Set(["first"])), { blocked: true });
+  const ordered = [blocked[2], blocked[0], blocked[1]];
+  assert.deepEqual(selectDsaTopic(ordered, new Set(["first", "independent"])), { topicId: "second" });
+  assert.deepEqual(selectDsaTopic(ordered, new Set(["first", "second"])), { topicId: "dependent" });
+});
 
-  for (const id of requestedDsaIds) completed.add(id);
-  const end = await loadStudyToday(client, { userId, date: "2026-12-27" });
+test("Today reuses All topics completions and advances from array basics to strings", async () => {
+  const { client, completed } = createTestClient();
+  for (const id of units.slice(0, 3).flatMap(({ topicIds }) => topicIds)) completed.add(id);
+  const strings = await loadStudyToday(client, { userId, date: "2026-12-26" });
+  assert.match(strings.checklist.plan.tasks.find(({ slot }) => slot === "dsa").task.id, /^dsa-strings-/);
+  assert.equal(strings.checklist.plan.tasks.find(({ slot }) => slot === "dsa").task.id, units[3].topicIds[0]);
+});
+
+test("Today finds the last unchecked concept across completion pages and reports a finished roadmap", async () => {
+  const { client, completed, dsaPageStarts } = createTestClient();
+  const ids = units.flatMap(({ topicIds }) => topicIds);
+  const last = ids.pop();
+  for (const id of ids) completed.add(id);
+  const finalTopic = await loadStudyToday(client, { userId, date: "2026-12-26" });
+  assert.equal(finalTopic.checklist.plan.tasks.find(({ slot }) => slot === "dsa").task.id, last);
+  assert.ok(dsaPageStarts.some(Boolean));
+
+  completed.add(last);
+  const end = await loadStudyToday(client, { userId, date: "2026-12-28" });
   assert.equal(end.dsaComplete, true);
   assert.equal(end.checklist.plan.tasks.some(({ slot }) => slot === "dsa"), false);
+});
+
+test("a valid legacy assignment stays pinned for its saved day", async () => {
+  const { client, plans, completed, dsaPageStarts } = createTestClient();
+  const date = "2026-12-25";
+  const id = "dsa-arrays-concept-array-fundamentals";
+  const legacy = {
+    slot: "dsa",
+    task: { id, topicId: id, title: "Array Fundamentals", theory: "Read and traverse an array." },
+    required: true,
+  };
+  plans.set(date, [ai, legacy]);
+  completed.add(id);
+
+  const result = await loadStudyToday(client, { userId, date });
+  assert.deepEqual(result.checklist.plan.tasks, [ai, legacy]);
+  assert.ok(result.checklist.completed.has(completionKey(legacy)));
+  assert.deepEqual(dsaPageStarts, []);
 });
 
 test("the AI checklist still loads if DSA provisioning is unavailable", async () => {

@@ -1,0 +1,277 @@
+{
+  "units": [
+    {
+      "id": "html",
+      "title": "HTML and accessible forms",
+      "modules": ["fullstack-html"],
+      "steps": [
+        {"topicId":"fullstack-html-concept-introduction-to-html","prerequisites":[]},
+        {"topicId":"fullstack-html-concept-html-document-structure","prerequisites":["fullstack-html-concept-introduction-to-html"]},
+        {"topicId":"fullstack-html-concept-forms","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-html-concept-input-types","prerequisites":["fullstack-html-concept-forms"]},
+        {"topicId":"fullstack-html-concept-labels","prerequisites":["fullstack-html-concept-input-types"]},
+        {"topicId":"fullstack-html-concept-native-form-validation","prerequisites":["fullstack-html-concept-input-types"]},
+        {"topicId":"fullstack-html-exercise-build-a-contact-form-with-native-validation","prerequisites":["fullstack-html-concept-labels","fullstack-html-concept-native-form-validation"]},
+        {"topicId":"fullstack-html-concept-semantic-html","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-html-concept-links-and-navigation","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-html-concept-accessibility-fundamentals","prerequisites":["fullstack-html-concept-semantic-html","fullstack-html-concept-labels"]},
+        {"topicId":"fullstack-html-concept-keyboard-navigation","prerequisites":["fullstack-html-concept-accessibility-fundamentals"]},
+        {"topicId":"fullstack-html-exercise-build-a-semantic-blog-page","prerequisites":["fullstack-html-concept-semantic-html","fullstack-html-concept-links-and-navigation"]},
+        {"topicId":"fullstack-html-exercise-build-an-accessible-login-form","prerequisites":["fullstack-html-exercise-build-a-contact-form-with-native-validation","fullstack-html-concept-keyboard-navigation"]}
+      ]
+    },
+    {
+      "id": "responsive",
+      "title": "CSS and responsive layouts",
+      "modules": ["fullstack-css","fullstack-responsive-web-design"],
+      "steps": [
+        {"topicId":"fullstack-css-concept-introduction-to-css","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-css-concept-element-class-and-id-selectors","prerequisites":["fullstack-css-concept-introduction-to-css"]},
+        {"topicId":"fullstack-css-concept-cascade","prerequisites":["fullstack-css-concept-element-class-and-id-selectors"]},
+        {"topicId":"fullstack-css-concept-specificity","prerequisites":["fullstack-css-concept-cascade"]},
+        {"topicId":"fullstack-css-concept-css-box-model","prerequisites":["fullstack-css-concept-introduction-to-css"]},
+        {"topicId":"fullstack-css-concept-css-units","prerequisites":["fullstack-css-concept-css-box-model"]},
+        {"topicId":"fullstack-css-concept-flexbox-fundamentals","prerequisites":["fullstack-css-concept-css-box-model"]},
+        {"topicId":"fullstack-css-concept-css-grid-fundamentals","prerequisites":["fullstack-css-concept-css-box-model"]},
+        {"topicId":"fullstack-responsive-web-design-concept-viewport-meta-tag","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-responsive-web-design-concept-media-queries","prerequisites":["fullstack-responsive-web-design-concept-viewport-meta-tag"]},
+        {"topicId":"fullstack-responsive-web-design-concept-mobile-first-design","prerequisites":["fullstack-responsive-web-design-concept-media-queries","fullstack-css-concept-css-units"]},
+        {"topicId":"fullstack-css-exercise-build-a-responsive-card-layout","prerequisites":["fullstack-css-concept-css-grid-fundamentals","fullstack-responsive-web-design-concept-mobile-first-design"]},
+        {"topicId":"fullstack-responsive-web-design-exercise-build-a-mobile-friendly-form","prerequisites":["fullstack-html-exercise-build-a-contact-form-with-native-validation","fullstack-html-concept-accessibility-fundamentals","fullstack-css-concept-flexbox-fundamentals","fullstack-responsive-web-design-concept-mobile-first-design"]}
+      ]
+    },
+    {
+      "id": "web-git",
+      "title": "Web fundamentals and Git",
+      "modules": ["fullstack-internet-and-web-fundamentals","fullstack-git-and-github"],
+      "steps": [
+        {"topicId":"fullstack-internet-and-web-fundamentals-concept-client-server-architecture","prerequisites":[]},
+        {"topicId":"fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals","prerequisites":["fullstack-internet-and-web-fundamentals-concept-client-server-architecture"]},
+        {"topicId":"fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle","prerequisites":["fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals"]},
+        {"topicId":"fullstack-internet-and-web-fundamentals-concept-browser-developer-tools","prerequisites":[]},
+        {"topicId":"fullstack-internet-and-web-fundamentals-exercise-analyze-a-network-request","prerequisites":["fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle","fullstack-internet-and-web-fundamentals-concept-browser-developer-tools"]},
+        {"topicId":"fullstack-git-and-github-concept-version-control-fundamentals","prerequisites":[]},
+        {"topicId":"fullstack-git-and-github-concept-local-repository","prerequisites":["fullstack-git-and-github-concept-version-control-fundamentals"]},
+        {"topicId":"fullstack-git-and-github-concept-git-commit","prerequisites":["fullstack-git-and-github-concept-local-repository"]},
+        {"topicId":"fullstack-git-and-github-concept-branches","prerequisites":["fullstack-git-and-github-concept-git-commit"]},
+        {"topicId":"fullstack-git-and-github-concept-git-merge","prerequisites":["fullstack-git-and-github-concept-branches"]},
+        {"topicId":"fullstack-git-and-github-concept-remote-repository","prerequisites":["fullstack-git-and-github-concept-local-repository"]},
+        {"topicId":"fullstack-git-and-github-concept-git-push","prerequisites":["fullstack-git-and-github-concept-remote-repository","fullstack-git-and-github-concept-git-commit"]},
+        {"topicId":"fullstack-git-and-github-exercise-create-a-pull-request","prerequisites":["fullstack-git-and-github-concept-git-push","fullstack-git-and-github-concept-branches"]}
+      ]
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript fundamentals",
+      "modules": ["fullstack-javascript-fundamentals","fullstack-advanced-javascript"],
+      "steps": [
+        {"topicId":"fullstack-javascript-fundamentals-concept-introduction-to-javascript","prerequisites":["fullstack-html-concept-html-document-structure"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-variables","prerequisites":["fullstack-javascript-fundamentals-concept-introduction-to-javascript"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-primitive-data-types","prerequisites":["fullstack-javascript-fundamentals-concept-variables"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-conditional-statements","prerequisites":["fullstack-javascript-fundamentals-concept-primitive-data-types"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-for-loops","prerequisites":["fullstack-javascript-fundamentals-concept-conditional-statements"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-functions","prerequisites":["fullstack-javascript-fundamentals-concept-variables"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-scope","prerequisites":["fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-arrays","prerequisites":["fullstack-javascript-fundamentals-concept-variables"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-objects","prerequisites":["fullstack-javascript-fundamentals-concept-variables"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-array-methods","prerequisites":["fullstack-javascript-fundamentals-concept-arrays","fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-javascript-fundamentals-exercise-implement-array-filtering-and-sorting","prerequisites":["fullstack-javascript-fundamentals-concept-array-methods","fullstack-javascript-fundamentals-concept-conditional-statements"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-destructuring","prerequisites":["fullstack-javascript-fundamentals-concept-arrays","fullstack-javascript-fundamentals-concept-objects"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-error-handling-basics","prerequisites":["fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-javascript-fundamentals-concept-es-modules","prerequisites":["fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-advanced-javascript-concept-closures","prerequisites":["fullstack-javascript-fundamentals-concept-scope"]},
+        {"topicId":"fullstack-advanced-javascript-concept-immutability","prerequisites":["fullstack-javascript-fundamentals-concept-arrays","fullstack-javascript-fundamentals-concept-objects"]}
+      ]
+    },
+    {
+      "id": "browser",
+      "title": "DOM, asynchronous JavaScript, and browser requests",
+      "modules": ["fullstack-dom-and-browser-apis","fullstack-asynchronous-javascript","fullstack-browser-internals"],
+      "steps": [
+        {"topicId":"fullstack-dom-and-browser-apis-concept-document-object-model","prerequisites":["fullstack-html-concept-html-document-structure","fullstack-javascript-fundamentals-concept-introduction-to-javascript"]},
+        {"topicId":"fullstack-dom-and-browser-apis-concept-selecting-elements","prerequisites":["fullstack-dom-and-browser-apis-concept-document-object-model","fullstack-css-concept-element-class-and-id-selectors"]},
+        {"topicId":"fullstack-dom-and-browser-apis-concept-updating-elements","prerequisites":["fullstack-dom-and-browser-apis-concept-selecting-elements"]},
+        {"topicId":"fullstack-dom-and-browser-apis-concept-event-listeners","prerequisites":["fullstack-dom-and-browser-apis-concept-selecting-elements","fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-dom-and-browser-apis-concept-form-events","prerequisites":["fullstack-html-concept-native-form-validation","fullstack-dom-and-browser-apis-concept-event-listeners"]},
+        {"topicId":"fullstack-dom-and-browser-apis-concept-formdata-api","prerequisites":["fullstack-dom-and-browser-apis-concept-form-events"]},
+        {"topicId":"fullstack-dom-and-browser-apis-exercise-build-a-form-validation-system","prerequisites":["fullstack-dom-and-browser-apis-concept-formdata-api","fullstack-dom-and-browser-apis-concept-updating-elements","fullstack-javascript-fundamentals-concept-conditional-statements"]},
+        {"topicId":"fullstack-asynchronous-javascript-concept-promises","prerequisites":["fullstack-javascript-fundamentals-concept-functions","fullstack-javascript-fundamentals-concept-error-handling-basics"]},
+        {"topicId":"fullstack-asynchronous-javascript-concept-async-and-await","prerequisites":["fullstack-asynchronous-javascript-concept-promises"]},
+        {"topicId":"fullstack-asynchronous-javascript-concept-error-handling-with-async-functions","prerequisites":["fullstack-asynchronous-javascript-concept-async-and-await","fullstack-javascript-fundamentals-concept-error-handling-basics"]},
+        {"topicId":"fullstack-asynchronous-javascript-concept-fetch-api","prerequisites":["fullstack-asynchronous-javascript-concept-async-and-await","fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"]},
+        {"topicId":"fullstack-browser-internals-concept-same-origin-policy","prerequisites":["fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"]},
+        {"topicId":"fullstack-browser-internals-concept-cors","prerequisites":["fullstack-browser-internals-concept-same-origin-policy","fullstack-asynchronous-javascript-concept-fetch-api"]},
+        {"topicId":"fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states","prerequisites":["fullstack-asynchronous-javascript-concept-fetch-api","fullstack-asynchronous-javascript-concept-error-handling-with-async-functions","fullstack-dom-and-browser-apis-concept-updating-elements"]}
+      ]
+    },
+    {
+      "id": "tooling",
+      "title": "Project tooling and TypeScript",
+      "modules": ["fullstack-package-managers-and-build-tools","fullstack-typescript"],
+      "steps": [
+        {"topicId":"fullstack-package-managers-and-build-tools-concept-package-json","prerequisites":["fullstack-javascript-fundamentals-concept-es-modules"]},
+        {"topicId":"fullstack-package-managers-and-build-tools-concept-npm","prerequisites":["fullstack-package-managers-and-build-tools-concept-package-json"]},
+        {"topicId":"fullstack-package-managers-and-build-tools-concept-lockfiles","prerequisites":["fullstack-package-managers-and-build-tools-concept-npm"]},
+        {"topicId":"fullstack-package-managers-and-build-tools-concept-npm-scripts","prerequisites":["fullstack-package-managers-and-build-tools-concept-package-json","fullstack-package-managers-and-build-tools-concept-npm"]},
+        {"topicId":"fullstack-package-managers-and-build-tools-exercise-set-up-a-vite-project","prerequisites":["fullstack-package-managers-and-build-tools-concept-npm-scripts","fullstack-javascript-fundamentals-concept-es-modules"]},
+        {"topicId":"fullstack-typescript-concept-type-annotations","prerequisites":["fullstack-javascript-fundamentals-concept-primitive-data-types"]},
+        {"topicId":"fullstack-typescript-concept-object-types","prerequisites":["fullstack-typescript-concept-type-annotations","fullstack-javascript-fundamentals-concept-objects"]},
+        {"topicId":"fullstack-typescript-concept-function-types","prerequisites":["fullstack-typescript-concept-type-annotations","fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-typescript-concept-union-types","prerequisites":["fullstack-typescript-concept-type-annotations"]},
+        {"topicId":"fullstack-typescript-concept-type-narrowing","prerequisites":["fullstack-typescript-concept-union-types","fullstack-javascript-fundamentals-concept-conditional-statements"]},
+        {"topicId":"fullstack-typescript-exercise-define-types-for-api-responses","prerequisites":["fullstack-typescript-concept-object-types","fullstack-typescript-concept-function-types","fullstack-asynchronous-javascript-concept-fetch-api","fullstack-typescript-concept-type-narrowing"]}
+      ]
+    },
+    {
+      "id": "servers",
+      "title": "Node.js, HTTP, and Express",
+      "modules": ["fullstack-node-js","fullstack-http-and-web-servers","fullstack-express-js"],
+      "steps": [
+        {"topicId":"fullstack-node-js-concept-introduction-to-node-js","prerequisites":["fullstack-javascript-fundamentals-concept-introduction-to-javascript"]},
+        {"topicId":"fullstack-node-js-concept-environment-variables","prerequisites":["fullstack-node-js-concept-introduction-to-node-js"]},
+        {"topicId":"fullstack-http-and-web-servers-concept-http-methods","prerequisites":["fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals"]},
+        {"topicId":"fullstack-http-and-web-servers-concept-http-headers","prerequisites":["fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"]},
+        {"topicId":"fullstack-http-and-web-servers-concept-http-status-codes","prerequisites":["fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"]},
+        {"topicId":"fullstack-node-js-exercise-create-an-http-server-without-express","prerequisites":["fullstack-node-js-concept-introduction-to-node-js","fullstack-http-and-web-servers-concept-http-methods","fullstack-http-and-web-servers-concept-http-status-codes"]},
+        {"topicId":"fullstack-express-js-concept-creating-an-express-server","prerequisites":["fullstack-node-js-exercise-create-an-http-server-without-express","fullstack-package-managers-and-build-tools-concept-npm"]},
+        {"topicId":"fullstack-express-js-concept-routing","prerequisites":["fullstack-express-js-concept-creating-an-express-server","fullstack-http-and-web-servers-concept-http-methods"]},
+        {"topicId":"fullstack-express-js-concept-middleware","prerequisites":["fullstack-express-js-concept-routing"]},
+        {"topicId":"fullstack-express-js-concept-json-body-parsing","prerequisites":["fullstack-express-js-concept-middleware","fullstack-http-and-web-servers-concept-http-headers"]}
+      ]
+    },
+    {
+      "id": "api",
+      "title": "REST APIs, validation, and error handling",
+      "modules": ["fullstack-rest-api-design","fullstack-validation-and-error-handling"],
+      "steps": [
+        {"topicId":"fullstack-rest-api-design-concept-resources-and-representations","prerequisites":["fullstack-express-js-concept-routing"]},
+        {"topicId":"fullstack-rest-api-design-concept-http-methods-and-crud","prerequisites":["fullstack-rest-api-design-concept-resources-and-representations","fullstack-http-and-web-servers-concept-http-methods"]},
+        {"topicId":"fullstack-rest-api-design-concept-request-and-response-contracts","prerequisites":["fullstack-rest-api-design-concept-http-methods-and-crud","fullstack-http-and-web-servers-concept-http-status-codes","fullstack-typescript-concept-object-types"]},
+        {"topicId":"fullstack-validation-and-error-handling-concept-server-side-validation","prerequisites":["fullstack-express-js-concept-json-body-parsing","fullstack-rest-api-design-concept-request-and-response-contracts","fullstack-html-concept-native-form-validation"]},
+        {"topicId":"fullstack-validation-and-error-handling-concept-schema-validation","prerequisites":["fullstack-validation-and-error-handling-concept-server-side-validation"]},
+        {"topicId":"fullstack-validation-and-error-handling-exercise-implement-reusable-validation-middleware","prerequisites":["fullstack-validation-and-error-handling-concept-schema-validation","fullstack-express-js-concept-middleware"]},
+        {"topicId":"fullstack-validation-and-error-handling-concept-http-error-mapping","prerequisites":["fullstack-http-and-web-servers-concept-http-status-codes","fullstack-javascript-fundamentals-concept-error-handling-basics"]},
+        {"topicId":"fullstack-validation-and-error-handling-exercise-build-a-global-error-handler","prerequisites":["fullstack-validation-and-error-handling-concept-http-error-mapping","fullstack-express-js-concept-middleware","fullstack-asynchronous-javascript-concept-error-handling-with-async-functions"]},
+        {"topicId":"fullstack-rest-api-design-exercise-implement-crud-endpoints","prerequisites":["fullstack-rest-api-design-concept-request-and-response-contracts","fullstack-validation-and-error-handling-exercise-implement-reusable-validation-middleware","fullstack-validation-and-error-handling-exercise-build-a-global-error-handler"]},
+        {"topicId":"fullstack-rest-api-design-concept-pagination","prerequisites":["fullstack-rest-api-design-concept-request-and-response-contracts"]},
+        {"topicId":"fullstack-rest-api-design-exercise-implement-offset-pagination","prerequisites":["fullstack-rest-api-design-concept-pagination","fullstack-rest-api-design-exercise-implement-crud-endpoints"]}
+      ]
+    },
+    {
+      "id": "database",
+      "title": "Relational data and PostgreSQL",
+      "modules": ["fullstack-sql-and-postgresql"],
+      "steps": [
+        {"topicId":"dbms-relational-model-what-is-the-relational-model","prerequisites":[],"prerequisiteOnly":true},
+        {"topicId":"fullstack-sql-and-postgresql-concept-tables-and-columns","prerequisites":["dbms-relational-model-what-is-the-relational-model"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-primary-and-foreign-keys","prerequisites":["fullstack-sql-and-postgresql-concept-tables-and-columns"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-constraints","prerequisites":["fullstack-sql-and-postgresql-concept-primary-and-foreign-keys"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-relationships","prerequisites":["fullstack-sql-and-postgresql-concept-primary-and-foreign-keys"]},
+        {"topicId":"fullstack-sql-and-postgresql-exercise-design-a-user-and-profile-schema","prerequisites":["fullstack-sql-and-postgresql-concept-relationships","fullstack-sql-and-postgresql-concept-constraints"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-crud-queries","prerequisites":["fullstack-sql-and-postgresql-concept-tables-and-columns"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-joins","prerequisites":["fullstack-sql-and-postgresql-concept-relationships","fullstack-sql-and-postgresql-concept-crud-queries"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-transactions","prerequisites":["fullstack-sql-and-postgresql-concept-crud-queries","fullstack-sql-and-postgresql-concept-constraints"]},
+        {"topicId":"dbms-indexing-and-hashing-why-indexing-improves-query-performance","prerequisites":[],"prerequisiteOnly":true},
+        {"topicId":"fullstack-sql-and-postgresql-concept-indexes","prerequisites":["fullstack-sql-and-postgresql-concept-crud-queries","dbms-indexing-and-hashing-why-indexing-improves-query-performance"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-postgresql-with-node-js","prerequisites":["fullstack-node-js-concept-introduction-to-node-js","fullstack-sql-and-postgresql-concept-crud-queries","fullstack-node-js-concept-environment-variables"]},
+        {"topicId":"fullstack-sql-and-postgresql-concept-parameterized-queries","prerequisites":["fullstack-sql-and-postgresql-concept-postgresql-with-node-js","fullstack-validation-and-error-handling-concept-server-side-validation"]},
+        {"topicId":"fullstack-sql-and-postgresql-exercise-implement-database-migrations","prerequisites":["fullstack-sql-and-postgresql-exercise-design-a-user-and-profile-schema","fullstack-sql-and-postgresql-concept-postgresql-with-node-js"]},
+        {"topicId":"fullstack-express-js-exercise-connect-express-to-postgresql","prerequisites":["fullstack-sql-and-postgresql-concept-parameterized-queries","fullstack-rest-api-design-exercise-implement-crud-endpoints","fullstack-sql-and-postgresql-exercise-implement-database-migrations"]}
+      ]
+    },
+    {
+      "id": "react",
+      "title": "React, forms, and local state",
+      "modules": ["fullstack-react","fullstack-state-management"],
+      "steps": [
+        {"topicId":"fullstack-react-concept-jsx","prerequisites":["fullstack-package-managers-and-build-tools-exercise-set-up-a-vite-project","fullstack-javascript-fundamentals-concept-introduction-to-javascript"]},
+        {"topicId":"fullstack-react-concept-components","prerequisites":["fullstack-react-concept-jsx"]},
+        {"topicId":"fullstack-react-concept-props","prerequisites":["fullstack-react-concept-components"]},
+        {"topicId":"fullstack-react-concept-state","prerequisites":["fullstack-react-concept-props","fullstack-advanced-javascript-concept-immutability"]},
+        {"topicId":"fullstack-state-management-concept-local-state","prerequisites":["fullstack-react-concept-state"]},
+        {"topicId":"fullstack-react-concept-list-rendering","prerequisites":["fullstack-react-concept-props","fullstack-javascript-fundamentals-concept-arrays"]},
+        {"topicId":"fullstack-react-concept-keys","prerequisites":["fullstack-react-concept-list-rendering"]},
+        {"topicId":"fullstack-react-concept-controlled-components","prerequisites":["fullstack-state-management-concept-local-state","fullstack-html-concept-forms"]},
+        {"topicId":"fullstack-react-exercise-build-a-controlled-registration-form","prerequisites":["fullstack-react-concept-controlled-components","fullstack-html-concept-native-form-validation","fullstack-html-concept-accessibility-fundamentals"]},
+        {"topicId":"fullstack-react-concept-useeffect","prerequisites":["fullstack-react-concept-state","fullstack-asynchronous-javascript-concept-async-and-await"]},
+        {"topicId":"fullstack-react-concept-effect-dependencies","prerequisites":["fullstack-react-concept-useeffect","fullstack-advanced-javascript-concept-closures"]},
+        {"topicId":"fullstack-react-concept-effect-cleanup","prerequisites":["fullstack-react-concept-effect-dependencies"]},
+        {"topicId":"fullstack-react-concept-loading-error-and-empty-states","prerequisites":["fullstack-react-concept-state","fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states"]},
+        {"topicId":"fullstack-react-exercise-fetch-and-display-api-data","prerequisites":["fullstack-react-concept-effect-cleanup","fullstack-react-concept-loading-error-and-empty-states","fullstack-react-concept-keys","fullstack-rest-api-design-exercise-implement-offset-pagination"]},
+        {"topicId":"fullstack-react-exercise-implement-client-side-routing","prerequisites":["fullstack-react-concept-components","fullstack-html-concept-links-and-navigation","fullstack-package-managers-and-build-tools-concept-npm"]}
+      ]
+    },
+    {
+      "id": "auth",
+      "title": "Authentication, authorization, and web security",
+      "modules": ["fullstack-authentication-and-authorization","fullstack-web-security"],
+      "steps": [
+        {"topicId":"fullstack-authentication-and-authorization-concept-authentication-vs-authorization","prerequisites":["fullstack-express-js-concept-routing"]},
+        {"topicId":"fullstack-authentication-and-authorization-concept-password-hashing-with-established-libraries","prerequisites":["fullstack-authentication-and-authorization-concept-authentication-vs-authorization"]},
+        {"topicId":"fullstack-authentication-and-authorization-concept-session-based-authentication","prerequisites":["fullstack-authentication-and-authorization-concept-authentication-vs-authorization","fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"]},
+        {"topicId":"fullstack-authentication-and-authorization-concept-secure-httponly-and-samesite-cookies","prerequisites":["fullstack-authentication-and-authorization-concept-session-based-authentication","fullstack-http-and-web-servers-concept-http-headers"]},
+        {"topicId":"fullstack-authentication-and-authorization-exercise-build-a-registration-api","prerequisites":["fullstack-authentication-and-authorization-concept-password-hashing-with-established-libraries","fullstack-validation-and-error-handling-exercise-implement-reusable-validation-middleware","fullstack-express-js-exercise-connect-express-to-postgresql"]},
+        {"topicId":"fullstack-authentication-and-authorization-exercise-build-a-login-and-logout-api","prerequisites":["fullstack-authentication-and-authorization-exercise-build-a-registration-api","fullstack-authentication-and-authorization-concept-session-based-authentication","fullstack-authentication-and-authorization-concept-secure-httponly-and-samesite-cookies"]},
+        {"topicId":"fullstack-authentication-and-authorization-concept-resource-ownership","prerequisites":["fullstack-authentication-and-authorization-concept-authentication-vs-authorization","fullstack-sql-and-postgresql-concept-relationships"]},
+        {"topicId":"fullstack-web-security-exercise-implement-server-side-ownership-checks","prerequisites":["fullstack-authentication-and-authorization-exercise-build-a-login-and-logout-api","fullstack-authentication-and-authorization-concept-resource-ownership","fullstack-express-js-exercise-connect-express-to-postgresql"]},
+        {"topicId":"fullstack-web-security-concept-cross-site-request-forgery-protection","prerequisites":["fullstack-authentication-and-authorization-concept-secure-httponly-and-samesite-cookies","fullstack-browser-internals-concept-same-origin-policy"]},
+        {"topicId":"fullstack-web-security-exercise-configure-trusted-cors-origins","prerequisites":["fullstack-browser-internals-concept-cors","fullstack-express-js-concept-middleware"]},
+        {"topicId":"fullstack-web-security-concept-secrets-management","prerequisites":["fullstack-node-js-concept-environment-variables"]}
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "Application testing",
+      "modules": ["fullstack-software-testing"],
+      "steps": [
+        {"topicId":"fullstack-software-testing-concept-assertions","prerequisites":["fullstack-javascript-fundamentals-concept-functions"]},
+        {"topicId":"fullstack-software-testing-exercise-write-unit-tests-for-utility-functions","prerequisites":["fullstack-software-testing-concept-assertions","fullstack-javascript-fundamentals-concept-es-modules"]},
+        {"topicId":"fullstack-software-testing-concept-integration-testing","prerequisites":["fullstack-software-testing-exercise-write-unit-tests-for-utility-functions"]},
+        {"topicId":"fullstack-software-testing-exercise-test-an-express-api-using-supertest","prerequisites":["fullstack-software-testing-concept-integration-testing","fullstack-rest-api-design-exercise-implement-crud-endpoints"]},
+        {"topicId":"fullstack-software-testing-exercise-test-authentication-and-authorization","prerequisites":["fullstack-software-testing-exercise-test-an-express-api-using-supertest","fullstack-web-security-exercise-implement-server-side-ownership-checks"]},
+        {"topicId":"fullstack-software-testing-exercise-test-a-react-component","prerequisites":["fullstack-software-testing-exercise-write-unit-tests-for-utility-functions","fullstack-react-concept-components"]},
+        {"topicId":"fullstack-software-testing-exercise-test-a-form-submission","prerequisites":["fullstack-software-testing-exercise-test-a-react-component","fullstack-react-exercise-build-a-controlled-registration-form"]},
+        {"topicId":"fullstack-software-testing-exercise-write-end-to-end-login-tests","prerequisites":["fullstack-software-testing-exercise-test-authentication-and-authorization","fullstack-react-exercise-implement-client-side-routing","fullstack-html-exercise-build-an-accessible-login-form"]}
+      ]
+    },
+    {
+      "id": "deployment",
+      "title": "Deployment and operations",
+      "modules": ["fullstack-devops-and-deployment"],
+      "steps": [
+        {"topicId":"fullstack-devops-and-deployment-concept-development-staging-and-production-environments","prerequisites":["fullstack-node-js-concept-environment-variables"]},
+        {"topicId":"fullstack-devops-and-deployment-concept-configuration-and-secrets","prerequisites":["fullstack-devops-and-deployment-concept-development-staging-and-production-environments","fullstack-web-security-concept-secrets-management"]},
+        {"topicId":"fullstack-devops-and-deployment-concept-ci-cd-fundamentals","prerequisites":["fullstack-git-and-github-exercise-create-a-pull-request","fullstack-package-managers-and-build-tools-concept-npm-scripts"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-automate-tests-before-deployment","prerequisites":["fullstack-devops-and-deployment-concept-ci-cd-fundamentals","fullstack-software-testing-exercise-test-an-express-api-using-supertest","fullstack-software-testing-exercise-test-a-form-submission"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-deploy-a-backend-api","prerequisites":["fullstack-devops-and-deployment-exercise-automate-tests-before-deployment","fullstack-devops-and-deployment-concept-configuration-and-secrets","fullstack-express-js-exercise-connect-express-to-postgresql"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-connect-a-deployed-api-to-a-managed-database","prerequisites":["fullstack-devops-and-deployment-exercise-deploy-a-backend-api","fullstack-sql-and-postgresql-exercise-implement-database-migrations"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-deploy-a-frontend-application","prerequisites":["fullstack-devops-and-deployment-exercise-automate-tests-before-deployment","fullstack-package-managers-and-build-tools-exercise-set-up-a-vite-project","fullstack-react-exercise-fetch-and-display-api-data"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-implement-application-health-checks","prerequisites":["fullstack-devops-and-deployment-exercise-deploy-a-backend-api","fullstack-http-and-web-servers-concept-http-status-codes"]},
+        {"topicId":"fullstack-devops-and-deployment-exercise-add-structured-production-logs","prerequisites":["fullstack-devops-and-deployment-exercise-deploy-a-backend-api","fullstack-validation-and-error-handling-exercise-build-a-global-error-handler"]}
+      ]
+    },
+    {
+      "id": "capstone",
+      "title": "Full-Stack project and walkthrough",
+      "modules": ["fullstack-full-stack-interview-questions"],
+      "steps": [
+        {"topicId":"fullstack-full-stack-interview-questions-concept-end-to-end-application-architecture","prerequisites":["fullstack-express-js-exercise-connect-express-to-postgresql","fullstack-react-exercise-fetch-and-display-api-data","fullstack-devops-and-deployment-exercise-connect-a-deployed-api-to-a-managed-database","fullstack-devops-and-deployment-exercise-deploy-a-frontend-application"]},
+        {"topicId":"fullstack-full-stack-interview-questions-exercise-build-a-todo-application-with-authentication","prerequisites":["fullstack-full-stack-interview-questions-concept-end-to-end-application-architecture","fullstack-authentication-and-authorization-exercise-build-a-login-and-logout-api","fullstack-web-security-exercise-implement-server-side-ownership-checks","fullstack-web-security-concept-cross-site-request-forgery-protection","fullstack-web-security-exercise-configure-trusted-cors-origins","fullstack-software-testing-exercise-write-end-to-end-login-tests"]},
+        {"topicId":"fullstack-full-stack-interview-questions-concept-technical-project-walkthroughs","prerequisites":["fullstack-full-stack-interview-questions-exercise-build-a-todo-application-with-authentication","fullstack-devops-and-deployment-exercise-implement-application-health-checks","fullstack-devops-and-deployment-exercise-add-structured-production-logs"]}
+      ]
+    }
+  ],
+  "optionalModules": [
+    {"moduleId":"fullstack-prisma-and-drizzle-orm","afterUnit":"database","description":"Pick one ORM after writing SQL and migrations by hand."},
+    {"moduleId":"fullstack-mongodb","afterUnit":"database","description":"An alternative data store after relational modeling and PostgreSQL."},
+    {"moduleId":"fullstack-advanced-react","afterUnit":"react","description":"Advanced rendering, component patterns, and performance after the basic React client."},
+    {"moduleId":"fullstack-tailwind-css","afterUnit":"responsive","description":"A styling tool to try after the plain CSS and responsive layout exercises."},
+    {"moduleId":"fullstack-next-js","afterUnit":"react","description":"A React framework to compare with the separate React and Express applications."},
+    {"moduleId":"fullstack-file-storage-and-file-handling","afterUnit":"auth","description":"Add uploads and downloads once ownership checks and validation are familiar."},
+    {"moduleId":"fullstack-redis-and-caching","afterUnit":"database","description":"Add caching once the uncached API and database queries work."},
+    {"moduleId":"fullstack-websockets-and-real-time-communication","afterUnit":"auth","description":"Add live updates after normal HTTP requests and authenticated connections."},
+    {"moduleId":"fullstack-background-jobs-and-message-queues","afterUnit":"deployment","description":"Move slow work off request handlers after deploying and testing the API."},
+    {"moduleId":"fullstack-performance-optimization","afterUnit":"deployment","description":"Measure a working application before optimizing frontend, API, or database behavior."},
+    {"moduleId":"fullstack-monorepos-and-modern-javascript-tooling","afterUnit":"deployment","description":"Compare workspaces, build orchestration, and alternate runtimes once the frontend and backend build independently."}
+  ]
+}

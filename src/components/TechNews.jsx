@@ -1,6 +1,6 @@
 import { techNewsTopic } from "../../data/tech-news-topic";
 import { useEffect, useRef, useState } from "react";
-import { loadDailyTechNews, setTechNewsRead } from "../learning/dailyTechNews";
+import { readDailyTechNews, setTechNewsRead } from "../learning/dailyTechNews";
 import { techStoryUrl } from "../learning/techNewsFeed";
 import { supabase } from "../supabase";
 import SavingCheckbox from "./SavingCheckbox";
@@ -15,7 +15,7 @@ export default function TechNews({ userId, date }) {
 
   useEffect(() => {
     let active = true;
-    loadDailyTechNews(supabase, { userId, date }).then(
+    readDailyTechNews(supabase, { userId, date }).then(
       (result) => { if (active) setNews(result); },
       () => { if (active) setLoadError(true); },
     );

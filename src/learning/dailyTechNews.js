@@ -6,7 +6,7 @@ function loadPublicFeed() {
   return feedRequest;
 }
 
-async function readNews(client, userId, date) {
+export async function readDailyTechNews(client, { userId, date }) {
   const { data, error } = await client.from("daily_tech_news")
     .select("story,is_read")
     .eq("user_id", userId)
@@ -17,24 +17,34 @@ async function readNews(client, userId, date) {
   return data;
 }
 
-export async function loadDailyTechNews(client, { userId, date, loadStories = loadPublicFeed }) {
-  const existing = await readNews(client, userId, date);
-  const replacingRelease = isReleaseStory(existing?.story);
-  if (existing && !replacingRelease) return existing;
-
-  const stories = await loadStories();
-  if (stories.length === 0) return null;
-
+async function excludeSeenStories(client, userId, stories) {
   const { data: previous, error: historyError } = await client.from("daily_tech_news")
     .select("story_id")
     .eq("user_id", userId)
     .in("story_id", stories.map(({ id }) => id));
   if (historyError) throw historyError;
   const shown = new Set(previous.map(({ story_id }) => story_id));
+  return stories.filter(({ id }) => !shown.has(id));
+}
 
-  for (const story of stories) {
-    if (shown.has(story.id)) continue;
+export async function readDailyTechNewsChoices(client, { userId, date, loadStories = loadPublicFeed }) {
+  const existing = await readDailyTechNews(client, { userId, date });
+  if (existing && !isReleaseStory(existing.story)) return [existing.story];
+  const stories = await loadStories();
+  return stories.length ? excludeSeenStories(client, userId, stories) : [];
+}
 
+export async function loadDailyTechNews(client, { userId, date, loadStories = loadPublicFeed }) {
+  const existing = await readDailyTechNews(client, { userId, date });
+  const replacingRelease = isReleaseStory(existing?.story);
+  if (existing && !replacingRelease) return existing;
+
+  const stories = await loadStories();
+  if (stories.length === 0) return null;
+
+  const choices = await excludeSeenStories(client, userId, stories);
+
+  for (const story of choices) {
     const { error } = await (replacingRelease
       ? client.rpc("replace_daily_release_news", {
           p_date: date,
@@ -48,12 +58,12 @@ export async function loadDailyTechNews(client, { userId, date, loadStories = lo
 
     // A concurrent request on another date may already have saved this story.
     if (error && error.code !== "23505") throw error;
-    const saved = await readNews(client, userId, date);
+    const saved = await readDailyTechNews(client, { userId, date });
     if (saved && !isReleaseStory(saved.story)) return saved;
     if (!error) throw new Error("The story could not be read after saving.");
   }
 
-  const latest = await readNews(client, userId, date);
+  const latest = await readDailyTechNews(client, { userId, date });
   return isReleaseStory(latest?.story) ? null : latest;
 }
 
