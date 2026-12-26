@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import GradualBlur from "./components/GradualBlur";
 import AllTopics from "./components/AllTopics";
 import Today from "./components/Today";
+import LearningGoal from "./components/LearningGoal";
 import SignIn from "./components/SignIn";
 import { supabase } from "./supabase";
 
@@ -163,6 +164,7 @@ function App() {
                     {name === "today" ? "Today" : "All topics"}
                   </button>
                 ))}
+                <LearningGoal key={session.user.id} userId={session.user.id} />
               </nav>
             )}
           </div>

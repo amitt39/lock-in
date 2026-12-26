@@ -89,3 +89,11 @@ Unchecking an extra keeps it on Today. **Return to roadmap** removes today's ass
 Run `npm run dev:agent` and `npm run dev` locally. Vite proxies `/api/today-plan` and the read-only `/api/task-selection` endpoint to the local agent. Use the same `LOCK_IN_AGENT_PORT` for both processes if you override the default port.
 
 In production, run `node server/index.js` on a Node host with the Supabase and model environment variables above. Route the frontend’s same-origin `POST /api/today-plan` to that server and forward its `Authorization` header. A static frontend needs this proxy or rewrite from its hosting platform. Keep the Groq key in the Node host’s environment. The separate `/api/task-selection` endpoint can still be used for read-only verification.
+
+## Saved learning goal
+
+[Migration 20261226000008](../supabase/migrations/20261226000008_learning_goals.sql) adds one optional goal per account. Open **Learning goal** while signed in and choose **Save goal** to confirm the suggested wording or your edits. The target date starts blank and is only a planning target.
+
+For each future milestone proposal, call `await readLearningGoal(client, userId)` from [learningGoalStore.js](../src/learning/learningGoalStore.js) with the authenticated client and its verified user ID. Each call reads the current row and returns `{ targetRole, primaryGoal, targetDate }`. The date is a `YYYY-MM-DD` string or `null`. A missing row returns `null` for the whole goal. Read failures throw so a reviewer can distinguish them from an unset goal.
+
+The form-to-database transition remains a separate roadmap rule. Goal edits leave milestones, daily selection, checkmarks and History unchanged.
