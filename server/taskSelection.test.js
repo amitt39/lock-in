@@ -4,6 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 import dsaUnits from "../data/dsa-practice-roadmap.json" with { type: "json" };
 import defaultFullStackPath from "../data/full-stack-learning-path.json" with { type: "json" };
 import subjects from "../data/subjects.js";
+import serverDraft from "../scripts/fixtures/http-server.json" with { type: "json" };
 import { aiConceptTopicIds } from "../src/learning/aiConceptsToday.js";
 import { readDailyTechNews } from "../src/learning/dailyTechNews.js";
 import { openTodayChecklist } from "../src/learning/openTodayChecklist.js";
@@ -34,7 +35,8 @@ const contactMilestone = [
   { topicId: nativeValidation, prerequisites: [inputTypes, formSubmission] },
   { topicId: contactForm, prerequisites: [labels, nativeValidation] },
 ];
-const semanticHtml = "fullstack-html-concept-semantic-html";
+const finishedStarter = contactMilestone.map(({ topicId }) => topicId);
+const serverIds = serverDraft.steps.map(({ topicId }) => topicId);
 const relationalModel = "dbms-relational-model-what-is-the-relational-model";
 const tablesAndColumns = "fullstack-sql-and-postgresql-concept-tables-and-columns";
 const keys = "fullstack-sql-and-postgresql-concept-primary-and-foreign-keys";
@@ -65,6 +67,7 @@ const pickFirst = ({ candidates }) => Object.fromEntries(
 function harness({
   planDate = date,
   fullStackPath,
+  activeSteps = contactMilestone,
   dsaRoadmap,
   completed = [],
   stories = [old, fresh, another],
@@ -106,6 +109,16 @@ function harness({
     }
 
     assert.equal(init.method, "GET");
+    if (url.pathname === "/rest/v1/rpc/read_full_stack_milestone") {
+      assert.deepEqual([...url.searchParams], [["order", "step_number.asc"]]);
+      if (!activeSteps) return Response.json({ code: "unavailable" }, { status: 400 });
+      if (activeSteps.every(({ topicId }) => completed.includes(topicId))) return Response.json([]);
+      return Response.json(activeSteps.map(({ topicId, prerequisites, prerequisiteOnly }, index) => ({
+        step_number: index + 1, topic_id: topicId, prerequisite_only: Boolean(prerequisiteOnly),
+        completed: completed.includes(topicId),
+        eligible: !completed.includes(topicId) && prerequisites.every((id) => completed.includes(id)),
+      })));
+    }
     assert.equal(url.searchParams.get("user_id"), `eq.${userId}`);
     if (url.pathname === "/rest/v1/daily_plans") {
       assert.equal(url.searchParams.get("plan_date"), `eq.${planDate}`);
@@ -180,7 +193,7 @@ test("the next day skips completed extras and assigns the first unfinished extra
 
 test("signed-in progress advances ordered slots and the preview resolves titles and links without writes", async () => {
   const { send, modelCalls, requests } = harness({
-    fullStackPath: path,
+    fullStackPath: path, activeSteps: path,
     completed: [html, dsa, ai, "unrelated-completion"],
     model: (input) => ({ ...pickFirst(input), "tech-news": another.id }),
   });
@@ -419,9 +432,9 @@ test("a fresh Today progresses through all nine steps and keeps the saved plan o
   }
 });
 
-test("returning learners fill only the missing steps and keep their old contact form checkmark", async () => {
+test("a gap in the starter takes priority even with an old exercise checkmark", async () => {
   const completed = [html, documentStructure, forms, inputTypes, labels, nativeValidation, contactForm];
-  for (const expected of [attributes, formSubmission, semanticHtml]) {
+  for (const expected of [attributes, formSubmission]) {
     const { open } = harness({ completed });
     const { plan } = await open();
     assert.equal(plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, expected);
@@ -429,28 +442,54 @@ test("returning learners fill only the missing steps and keep their old contact 
   }
 });
 
-test("finishing the contact form milestone unlocks Semantic HTML, and an existing checkmark skips it", async () => {
-  const finishedStarter = contactMilestone.map(({ topicId }) => topicId);
-  const next = harness({ completed: finishedStarter });
-  const nextChecklist = await next.open();
-  assert.equal(nextChecklist.plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, semanticHtml);
+test("a paused milestone leaves DSA, AI and news active and the saved day fixed after approval", async () => {
+  const activeSteps = [];
+  const { open, modelCalls, requests, send } = harness({ completed: finishedStarter, activeSteps });
+  const first = await open();
+  assert.deepEqual(first.plan.tasks.map(({ slot }) => slot), ["dsa", "ai-lesson"]);
+  assert.deepEqual(Object.keys(modelCalls[0].candidates), ["dsa", "ai-lesson", "tech-news"]);
+  activeSteps.push(...serverDraft.steps);
+  assert.deepEqual((await open()).plan, first.plan);
+  assert.deepEqual(await (await send({ pathname: "/api/today-plan" })).json(), { plan: first.plan });
+  assert.equal(requests.filter(([url]) => url.endsWith("/read_full_stack_milestone")).length, 1);
+  assert.equal(modelCalls.length, 1);
+});
 
-  const skipped = harness({ completed: [...finishedStarter, semanticHtml] });
-  const skippedChecklist = await skipped.open();
-  assert.equal(skippedChecklist.plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId,
-    "fullstack-html-concept-links-and-navigation");
+test("the approved server milestone follows its own order and existing checkmarks through Functions", async () => {
+  assert.equal(serverIds.length, 10);
+  assert.ok(serverDraft.steps.at(-1).prerequisites.includes("fullstack-javascript-fundamentals-concept-functions"));
+  for (const [i, expected] of serverIds.entries()) {
+    const completed = [...finishedStarter, ...serverIds.slice(0, i)];
+    if (i === 5) completed.push(...serverIds.slice(6, 9));
+    const { open, modelCalls } = harness({ completed, activeSteps: serverDraft.steps });
+    const { plan } = await open();
+    assert.equal(plan.tasks[0].task.topicId, expected);
+    assert.deepEqual(modelCalls[0].candidates["full-stack"].map(({ id }) => id), [expected]);
+    assert.deepEqual((await open()).plan, plan);
+    assert.equal(modelCalls.length, 1);
+  }
+});
+
+test("a milestone load error, unknown ID or blocked first step never pauses or skips ahead", async () => {
+  for (const activeSteps of [null, [{ topicId: "fullstack-unknown", prerequisites: [] }], [path[1], path[0]]]) {
+    const { send, saves, modelCalls } = harness({ activeSteps });
+    const response = await send({ pathname: "/api/today-plan" });
+    assert.equal(response.status, activeSteps ? 503 : 502);
+    assert.deepEqual(saves, []);
+    assert.deepEqual(modelCalls, []);
+  }
 });
 
 test("the PostgreSQL unit offers its missing DBMS prerequisite before a later eligible topic", async () => {
   const earlier = defaultFullStackSteps.slice(0, defaultFullStackSteps.findIndex(({ topicId }) => topicId === relationalModel))
     .map(({ topicId }) => topicId);
-  const blocked = harness({ completed: [...earlier, keys] });
+  const blocked = harness({ activeSteps: defaultFullStackSteps, completed: [...earlier, keys] });
   const checklist = await blocked.open();
   assert.deepEqual(blocked.modelCalls[0].candidates["full-stack"].map(({ id }) => id), [relationalModel]);
   assert.equal(checklist.plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, relationalModel);
   assert.equal(blocked.saves[0].tasks.find(({ slot }) => slot === "full-stack").task.topicId, relationalModel);
 
-  const eligible = harness({ completed: [...earlier, keys, relationalModel] });
+  const eligible = harness({ activeSteps: defaultFullStackSteps, completed: [...earlier, keys, relationalModel] });
   assert.equal((await eligible.open()).plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, tablesAndColumns);
 });
 
@@ -462,7 +501,7 @@ test("an unfinished prerequisite in an earlier unit prevents skipping to a later
     { id: "css", steps: [{ topicId: css, prerequisites: [html] }] },
     { id: "git", steps: [{ topicId: git, prerequisites: [] }] },
   ] };
-  const { open, modelCalls } = harness({ fullStackPath });
+  const { open, modelCalls } = harness({ fullStackPath, activeSteps: fullStackPath.units.flatMap(({ steps }) => steps) });
   await open();
   assert.deepEqual(modelCalls[0].candidates["full-stack"].map(({ id }) => id), [html]);
 });
@@ -477,7 +516,7 @@ test("an invented ID triggers one retry and a valid second selection succeeds", 
 
 test("a real Full-Stack ID with an unmet prerequisite is ineligible even when the model repeats it", async () => {
   const { send, modelCalls, requests } = harness({
-    fullStackPath: path,
+    fullStackPath: path, activeSteps: path,
     completed: [html],
     model: (input) => ({ ...pickFirst(input), "full-stack": formSubmission }),
   });
@@ -544,6 +583,7 @@ for (const finished of [
 
 test("a required Full-Stack prerequisite still needs its checkmark after the main topics are finished", async () => {
   const { open, modelCalls } = harness({
+    activeSteps: defaultFullStackSteps,
     completed: allLearningTopics.filter((id) => id !== relationalModel),
     stories: [],
   });

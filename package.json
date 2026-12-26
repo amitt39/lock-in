@@ -7,8 +7,9 @@
     "dev": "vite",
     "dev:agent": "node --env-file-if-exists=.env.local server/index.js",
     "build": "vite build",
-    "test": "node --test data/subjects.test.js src/learning/dailyPlanStore.test.js src/learning/learningGoalStore.test.js src/learning/todayChecklistStore.test.js src/learning/dailyFullStackExtras.test.js src/learning/aiConceptsToday.test.js src/learning/dailyTechNews.test.js src/learning/dsaConceptsToday.test.js src/learning/activityHistory.test.js server/taskSelection.test.js",
+    "test": "node --test data/subjects.test.js src/learning/dailyPlanStore.test.js src/learning/learningGoalStore.test.js src/learning/milestoneProposalStore.test.js src/learning/todayChecklistStore.test.js src/learning/dailyFullStackExtras.test.js src/learning/aiConceptsToday.test.js src/learning/dailyTechNews.test.js src/learning/dsaConceptsToday.test.js src/learning/activityHistory.test.js server/taskSelection.test.js scripts/milestonePreview.test.js",
     "lint": "oxlint",
+    "preview:milestones": "node scripts/preview-milestones.js",
     "preview": "vite preview"
   },
   "dependencies": {

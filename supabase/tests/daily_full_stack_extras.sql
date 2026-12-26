@@ -1,4 +1,5 @@
 -- Run against a disposable database with all migrations applied.
+\set server_draft `cat scripts/fixtures/http-server.json`
 begin;
 
 insert into auth.users (id) values
@@ -24,9 +25,12 @@ insert into public.daily_tech_news (user_id, news_date, story_id, story, is_read
 
 insert into public.topic_completions (user_id, topic_id)
   select '00000000-0000-4000-8000-000000000103', topic_id
-  from public.full_stack_extra_steps where position < (
-    select position from public.full_stack_extra_steps where topic_id = 'fullstack-css-concept-css-units'
-  );
+  from public.full_stack_extra_steps where position <= 9;
+-- Leave four independent steps in the approved server milestone.
+insert into public.topic_completions (user_id, topic_id)
+  select '00000000-0000-4000-8000-000000000103', step->>'topicId'
+    from jsonb_array_elements(:'server_draft'::jsonb->'steps') with ordinality as steps(step, n)
+    where n <= 5;
 
 -- A returning learner completed the original six lessons before the exercise.
 insert into public.topic_completions (user_id, topic_id)
@@ -35,6 +39,7 @@ insert into public.topic_completions (user_id, topic_id)
 
 set local role authenticated;
 set local request.jwt.claim.sub = '00000000-0000-4000-8000-000000000101';
+select public.approve_milestone_proposal((public.import_milestone_proposal(:'server_draft'::jsonb)).id) is not null;
 
 do $$
 declare
@@ -118,21 +123,21 @@ begin
   insert into public.topic_completions (user_id, topic_id) values (uid, contact_form);
   perform public.fetch_daily_full_stack_extras(current_date, 8, zone);
   select array_agg(topic_id order by position) into topics from public.daily_full_stack_extras where batch_start = 9;
-  if topics is distinct from array['fullstack-html-concept-semantic-html', 'fullstack-html-concept-links-and-navigation'] then
-    raise exception 'Checking the contact form should unlock the next eligible HTML topics';
+  if topics is distinct from array['fullstack-internet-and-web-fundamentals-concept-client-server-architecture'] then
+    raise exception 'Checking the contact form should unlock the approved server milestone';
   end if;
 
   -- A previously assigned exercise may become unchecked after later batches exist.
   insert into public.topic_completions (user_id, topic_id)
     select uid, topic_id from public.daily_full_stack_extras where batch_start = 9;
   delete from public.topic_completions where user_id = uid and topic_id = contact_form;
-  perform public.fetch_daily_full_stack_extras(current_date, 10, zone);
-  if (select count(*) from public.read_daily_full_stack_extras(array[current_date])) <> 10 then
+  perform public.fetch_daily_full_stack_extras(current_date, 9, zone);
+  if (select count(*) from public.read_daily_full_stack_extras(array[current_date])) <> 9 then
     raise exception 'An unchecked exercise in an older batch must still block later topics';
   end if;
 
   begin
-    perform public.fetch_daily_full_stack_extras(current_date + 1, 10, zone);
+    perform public.fetch_daily_full_stack_extras(current_date + 1, 9, zone);
     raise exception 'Fetch accepted a future date';
   exception when invalid_parameter_value then null;
   end;
@@ -154,6 +159,7 @@ end;
 $$;
 
 set local request.jwt.claim.sub = '00000000-0000-4000-8000-000000000103';
+select public.approve_milestone_proposal((public.import_milestone_proposal(:'server_draft'::jsonb)).id) is not null;
 do $$
 begin
   perform public.fetch_daily_full_stack_extras(current_date, 0, current_setting('TimeZone'));
@@ -164,6 +170,7 @@ end;
 $$;
 
 set local request.jwt.claim.sub = '00000000-0000-4000-8000-000000000104';
+select public.approve_milestone_proposal((public.import_milestone_proposal(:'server_draft'::jsonb)).id) is not null;
 do $$
 declare
   topics text[];

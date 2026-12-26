@@ -4,6 +4,7 @@ import GradualBlur from "./components/GradualBlur";
 import AllTopics from "./components/AllTopics";
 import Today from "./components/Today";
 import LearningGoal from "./components/LearningGoal";
+import MilestoneProposals from "./components/MilestoneProposals";
 import SignIn from "./components/SignIn";
 import { supabase } from "./supabase";
 
@@ -152,7 +153,7 @@ function App() {
               )}
             </Navbar>
             {session && (
-              <nav className="flex gap-4 pb-3 text-sm">
+              <nav className="flex flex-wrap items-center gap-4 pb-3 text-sm max-[400px]:gap-2">
                 {["today", "all"].map((name) => (
                   <button
                     key={name}
@@ -164,6 +165,7 @@ function App() {
                     {name === "today" ? "Today" : "All topics"}
                   </button>
                 ))}
+                <MilestoneProposals key={`proposals-${session.user.id}`} userId={session.user.id} />
                 <LearningGoal key={session.user.id} userId={session.user.id} />
               </nav>
             )}

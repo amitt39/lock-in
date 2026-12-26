@@ -77,15 +77,23 @@ function readFullStackUnits(units) {
   return units.flatMap(({ steps }) => steps);
 }
 
-function selectFullStackTopic(byId, completed) {
-  const unfinished = [...byId.values()].filter(({ topicId }) => !completed.has(topicId));
-  let step = unfinished.find(({ prerequisiteOnly }) => !prerequisiteOnly) ?? unfinished[0];
-  while (step) {
-    const prerequisite = step.prerequisites.find((id) => !completed.has(id));
-    if (!prerequisite) return step.topicId;
-    step = byId.get(prerequisite);
+// Read progress and eligibility from the same snapshot as the milestone boundary.
+// The configured catalog can reject an unknown topic, never unlock a successor.
+async function readFullStackMilestone(client, catalog) {
+  const { data, error } = await client.rpc("read_full_stack_milestone", {}, { get: true })
+    .order("step_number");
+  if (error) throw error;
+  if (!Array.isArray(data) || data.some((row, i) => row?.step_number !== i + 1 ||
+    !catalog.has(row.topic_id) || typeof row.completed !== "boolean" || typeof row.eligible !== "boolean")) {
+    throw invalidFullStackPath("Invalid active Full-Stack milestone.");
   }
-  return null;
+
+  const next = data.find((row) => !row.completed);
+  if (next && !next.eligible) throw invalidFullStackPath("The next Full-Stack step is blocked.");
+  return {
+    topicId: next?.topic_id,
+    progress: { completed: data.filter((row) => row.completed).length, total: data.length },
+  };
 }
 
 async function readCompletedIds(client, userId) {
@@ -142,16 +150,7 @@ function validateSelection(raw, candidates) {
   return tasks;
 }
 
-export async function selectDailyTasks({
-  client, userId, date, fullStackPath = defaultFullStackPath, dsaRoadmap = dsaUnits, model, loadStories,
-}) {
-  const fullStackSteps = validateFullStackPath(fullStackPath);
-  const [completed, news] = await Promise.all([
-    readCompletedIds(client, userId),
-    readDailyTechNewsChoices(client, { userId, date, loadStories }),
-  ]);
-
-  const fullStackTopic = selectFullStackTopic(fullStackSteps, completed);
+export function buildDailyCandidates({ fullStackTopic, completed, news, dsaRoadmap = dsaUnits }) {
   const dsaConfigured = dsaRoadmap?.length && dsaRoadmap.every(({ topicIds }) => topicIds?.length);
   const dsa = dsaConfigured ? selectDsaTopic(dsaRoadmap, completed) : { blocked: true };
   const ai = selectAiConcept(completed);
@@ -168,16 +167,31 @@ export async function selectDailyTasks({
   if (ai) candidates["ai-lesson"] = [ai];
   const newsCandidates = news.flatMap(newsTask);
   if (newsCandidates.length) candidates["tech-news"] = newsCandidates;
+  return candidates;
+}
+
+export async function selectDailyTasks({
+  client, userId, date, fullStackPath = defaultFullStackPath, dsaRoadmap = dsaUnits, model, loadStories,
+}) {
+  const catalog = validateFullStackPath(fullStackPath);
+  const [fullStack, completed, news] = await Promise.all([
+    readFullStackMilestone(client, catalog),
+    readCompletedIds(client, userId),
+    readDailyTechNewsChoices(client, { userId, date, loadStories }),
+  ]);
+
+  const candidates = buildDailyCandidates({ fullStackTopic: fullStack.topicId, completed, news, dsaRoadmap });
   if (Object.keys(candidates).length === 0) return [];
 
   const modelCandidates = Object.fromEntries(Object.entries(candidates).map(([slot, choices]) => [
     slot, choices.map(({ id, title }) => ({ id, title })),
   ]));
-  const progress = Object.fromEntries([
-    ["full-stack", [...fullStackSteps.keys()]],
-    ["dsa", dsaRoadmap.flatMap(({ topicIds }) => topicIds)],
-    ["ai-lesson", aiConceptTopicIds],
-  ].map(([slot, ids]) => [slot, { completed: ids.filter((id) => completed.has(id)).length, total: ids.length }]));
+  const counts = (ids) => ({ completed: ids.filter((id) => completed.has(id)).length, total: ids.length });
+  const progress = {
+    "full-stack": fullStack.progress,
+    dsa: counts(dsaRoadmap.flatMap(({ topicIds }) => topicIds)),
+    "ai-lesson": counts(aiConceptTopicIds),
+  };
 
   for (let attempt = 0; attempt < 2; attempt++) {
     const raw = await model({ candidates: modelCandidates, progress, retry: attempt === 1 });

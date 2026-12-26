@@ -1,0 +1,76 @@
+{
+  "title": "Build a Simple HTTP Server to Accept Form Submissions",
+  "outcome": "Learner can create a Node.js HTTP server that receives form data from the browser, logs it, and responds with a 200 OK, enabling end-to-end data flow from form to server.",
+  "why": "This milestone bridges the front‑end contact form with back‑end handling, the core skill needed for full‑stack roles. It validates understanding of HTTP, server setup, and request parsing, all critical for real applications.",
+  "practicalExercise": "Connect your existing contact form to a local server. Use dummy values only.\n1. In server.cjs, write a function isSubmission(method, path) that returns method === \"POST\" && path === \"/submit\". The two parameters receive strings. === tests exact equality and && requires both tests to pass. Call it with POST /submit, GET /submit and POST /other. Only the first should return true.\n2. Load the built-in module with const http = require(\"node:http\"). Define function handleRequest(req, res) and start http.createServer(handleRequest).listen(3000, \"127.0.0.1\"). Run node server.cjs and restart it after edits. Passing the function by name lets Node call it for each request. Inside it, read the request properties req.method and req.url. Use if (!isSubmission(req.method, req.url)) to catch other requests. In that branch set res.statusCode = 404 and return res.end() so they never reach the form handler.\n3. In the form, set method=\"post\", action=\"http://127.0.0.1:3000/submit\" and enctype=\"application/x-www-form-urlencoded\". Give the two inputs name=\"name\" and name=\"email\". These names become the submitted keys.\n4. For each matching request, start with let body = \"\" inside the handler. The request is a readable stream. Call req.setEncoding(\"utf8\") and register req.on(\"data\", function (chunk) { body += chunk }). This callback adds each piece to the same string. Define finishSubmission inside the handler so it can read that string. Register req.on(\"end\", finishSubmission) to process the complete body once. Trace the pieces and the end event, even if this small submission arrives in one piece.\n5. In the end callback, construct const fields = new URLSearchParams(body). Read fields.get(\"name\") and fields.get(\"email\") and print the decoded values in the terminal. Compare them with the encoded body. A space can appear as + and a literal plus as %2B. Set res.statusCode = 200 and finish with res.end(\"Received\").\n6. Open the form in the browser and open DevTools → Network before submitting. Enable Preserve log. Submit Ada Lee and ada+trial@example.com. Select submit, check POST /submit and 200 OK in Headers, compare Payload with the terminal values, and check Response for Received. Repeat independently with different dummy values.",
+  "stoppingCondition": "I can independently submit dummy values from the browser, verify that the server received those exact values, and identify the POST request and 200 OK response in the Network panel.",
+  "steps": [
+    {
+      "topicId": "fullstack-internet-and-web-fundamentals-concept-client-server-architecture",
+      "prerequisites": []
+    },
+    {
+      "topicId": "fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals",
+      "prerequisites": [
+        "fullstack-internet-and-web-fundamentals-concept-client-server-architecture"
+      ]
+    },
+    {
+      "topicId": "fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle",
+      "prerequisites": [
+        "fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals"
+      ]
+    },
+    {
+      "topicId": "fullstack-javascript-fundamentals-concept-introduction-to-javascript",
+      "prerequisites": [
+        "fullstack-html-concept-html-document-structure"
+      ]
+    },
+    {
+      "topicId": "fullstack-javascript-fundamentals-concept-variables",
+      "prerequisites": [
+        "fullstack-javascript-fundamentals-concept-introduction-to-javascript"
+      ]
+    },
+    {
+      "topicId": "fullstack-javascript-fundamentals-concept-functions",
+      "prerequisites": [
+        "fullstack-javascript-fundamentals-concept-variables"
+      ]
+    },
+    {
+      "topicId": "fullstack-node-js-concept-introduction-to-node-js",
+      "prerequisites": [
+        "fullstack-javascript-fundamentals-concept-introduction-to-javascript"
+      ]
+    },
+    {
+      "topicId": "fullstack-http-and-web-servers-concept-http-methods",
+      "prerequisites": [
+        "fullstack-internet-and-web-fundamentals-concept-http-and-https-fundamentals"
+      ]
+    },
+    {
+      "topicId": "fullstack-http-and-web-servers-concept-http-status-codes",
+      "prerequisites": [
+        "fullstack-internet-and-web-fundamentals-concept-request-response-lifecycle"
+      ]
+    },
+    {
+      "topicId": "fullstack-node-js-exercise-create-an-http-server-without-express",
+      "prerequisites": [
+        "fullstack-node-js-concept-introduction-to-node-js",
+        "fullstack-http-and-web-servers-concept-http-methods",
+        "fullstack-http-and-web-servers-concept-http-status-codes",
+        "fullstack-javascript-fundamentals-concept-functions"
+      ]
+    }
+  ],
+  "completionExercise": "fullstack-node-js-exercise-create-an-http-server-without-express",
+  "id": "trial-successor",
+  "approved": false,
+  "predecessors": [
+    "contact-form"
+  ]
+}

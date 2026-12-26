@@ -1,9 +1,17 @@
 # Run with PostgreSQL's isolationtester on a disposable local database.
-# The second RPC must wait for the plan lock in both permutations.
+# Fetch shares the day lock. A plan save on another date shares the account lock.
 setup
 {
   insert into auth.users (id) values ('00000000-0000-4000-8000-000000000501');
   set request.jwt.claim.sub = '00000000-0000-4000-8000-000000000501';
+  -- A short approved successor gives Fetch a real batch to race against Return.
+  insert into public.milestone_proposals (user_id, draft, approved_at)
+    select auth.uid(), jsonb_build_object(
+      'id', 'blog', 'predecessors', array['contact-form'],
+      'steps', jsonb_agg(jsonb_build_object('topicId', topic_id, 'prerequisites', prerequisites) order by position),
+      'completionExercise', 'fullstack-html-exercise-build-a-semantic-blog-page'
+    ), now()
+    from public.full_stack_extra_steps where position in (10, 11, 14);
   insert into public.daily_plans (user_id, plan_date, tasks, news_omitted)
     values (auth.uid(), current_date, jsonb_build_array(jsonb_build_object(
       'slot', 'full-stack', 'required', true,
@@ -91,5 +99,43 @@ step "refetch" {
   $$;
 }
 
+step "save_successor" {
+  begin;
+  do $$
+  declare
+    topic text := 'fullstack-html-concept-semantic-html';
+  begin
+    perform public.save_agent_daily_plan(current_date - 1, jsonb_build_array(jsonb_build_object(
+      'slot', 'full-stack', 'required', true,
+      'task', jsonb_build_object('id', topic, 'topicId', topic, 'title', 'Semantic HTML')
+    )), null);
+  exception when invalid_parameter_value then
+    if sqlerrm <> 'Full-Stack eligibility changed' then raise; end if;
+  end;
+  $$;
+}
+step "commit_save" { commit; }
+step "blocked" {
+  do $$
+  begin
+    if exists (select from public.daily_plans where plan_date = current_date - 1) then
+      raise exception 'Saved a successor after Return';
+    end if;
+  end;
+  $$;
+}
+step "saved" {
+  do $$
+  begin
+    if (select tasks->0->'task'->>'topicId' from public.daily_plans where plan_date = current_date - 1)
+        is distinct from 'fullstack-html-concept-semantic-html' then
+      raise exception 'Return lost the saved plan';
+    end if;
+  end;
+  $$;
+}
+
 permutation "return" "fetch" "commit_return" "commit_fetch" "return_won" "refetch"
 permutation "fetch" "remember" "return" "commit_fetch" "commit_return" "fetch_won" "refetch"
+permutation "return" "save_successor" "commit_return" "commit_save" "blocked" "refetch"
+permutation "save_successor" "return" "commit_save" "commit_return" "saved" "refetch"

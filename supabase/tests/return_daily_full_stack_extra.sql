@@ -1,4 +1,5 @@
 -- Run against a disposable database with all migrations applied.
+\set server_draft `cat scripts/fixtures/http-server.json`
 begin;
 
 insert into auth.users (id) values
@@ -44,6 +45,11 @@ create trigger fail_extra_delete before delete on public.topic_completions
 
 set local role authenticated;
 set local request.jwt.claim.sub = '00000000-0000-4000-8000-000000000201';
+select public.approve_milestone_proposal((public.import_milestone_proposal(:'server_draft'::jsonb)).id) is not null;
+insert into public.topic_completions (user_id, topic_id)
+  select auth.uid(), step->>'topicId'
+    from jsonb_array_elements(:'server_draft'::jsonb->'steps') with ordinality as steps(step, n)
+    where n <= 2;
 
 do $$
 declare
@@ -109,7 +115,7 @@ begin
     raise exception 'A repeated return removed the refetched assignment or its checkmark';
   end if;
 
-  -- Finish the contact form batch to unlock Semantic HTML and Links.
+  -- Finish the contact form batch to unlock Lifecycle and Introduction to JavaScript.
   perform public.fetch_daily_full_stack_extras(current_date, 2, zone);
   insert into public.topic_completions (user_id, topic_id)
     values (auth.uid(), 'fullstack-html-exercise-build-a-contact-form-with-native-validation');
@@ -128,7 +134,7 @@ begin
   perform public.fetch_daily_full_stack_extras(current_date, 4, zone);
   if not exists (select 1 from public.daily_full_stack_extras where position = 5 and topic_id = labels)
      or exists (select 1 from public.daily_full_stack_extras where position > 5) then
-    raise exception 'Next fetch must append Labels and stop before Accessibility Fundamentals';
+    raise exception 'Next fetch must append Labels and stop before the approved successor';
   end if;
 
   begin
