@@ -136,3 +136,17 @@ for suite in supabase/tests/*.sql; do psql -X -v ON_ERROR_STOP=1 -f "$suite" || 
 isolationtester < supabase/tests/approval_selection.spec
 isolationtester < supabase/tests/return_fetch.spec
 ```
+
+## Scheduled milestone reviewer
+
+The GitHub Actions workflow runs daily at 00:30 UTC (06:00 in India) and can also be run manually from the default branch. It uses the configured account's current saved Learning goal and Full-Stack checkmarks. It skips before reaching the model if the account has no saved goal, already has a pending or approved successor for its current milestone, or another review is in progress. The next review becomes eligible when the approved successor becomes current.
+
+The reviewer uses the same curriculum and validator as the local preview. It derives prerequisite order from the approved catalog and asks the model to choose a practical exercise and any essential supporting topics. It saves only a pending proposal, which appears in **Proposals**. Review its learning order and exercise before approving it. Scheduled runs never approve proposals. A database lease and a final eligibility check prevent retries, goal edits, and intervening manual proposals from publishing a stale draft.
+
+### Enable the production schedule
+
+1. Apply [migration 20261226000011](../supabase/migrations/20261226000011_scheduled_milestone_reviewer.sql) after 20261226000010.
+2. Create a GitHub Actions environment named `milestone-reviewer` and restrict deployments to the default branch. Set environment variables `SUPABASE_URL`, `LOCK_IN_REVIEWER_ACCOUNT_ID` (the exact Supabase user UUID), `LOCK_IN_MODEL_ENDPOINT`, and `LOCK_IN_MODEL_NAME`. Set environment secrets `LOCK_IN_REVIEWER_SUPABASE_KEY` (a backend-only Supabase secret key) and `LOCK_IN_MODEL_API_KEY`.
+3. Set repository variable `LOCK_IN_REVIEWER_ENABLED` to `true` once the workflow is on the default branch. Run **Review next LOCK IN milestone** manually and check the status. Expect `pending_saved` or a skip reason such as `successor_exists`. To pause automatic runs, set the repository variable to `false`.
+
+For a one-off run, use `npm run review:milestone` with the same environment variables. This command can save a pending draft in the configured database. Use a disposable account for testing. The database test `supabase/tests/scheduled_milestone_reviewer.sql` rolls back its fixtures.

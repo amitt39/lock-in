@@ -1,0 +1,34 @@
+name: Review next LOCK IN milestone
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lock-in-milestone-reviewer
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: vars.LOCK_IN_REVIEWER_ENABLED == 'true' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: milestone-reviewer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm ci --omit=dev
+      - run: npm run review:milestone
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          LOCK_IN_REVIEWER_ACCOUNT_ID: ${{ vars.LOCK_IN_REVIEWER_ACCOUNT_ID }}
+          LOCK_IN_REVIEWER_SUPABASE_KEY: ${{ secrets.LOCK_IN_REVIEWER_SUPABASE_KEY }}
+          LOCK_IN_MODEL_ENDPOINT: ${{ vars.LOCK_IN_MODEL_ENDPOINT }}
+          LOCK_IN_MODEL_NAME: ${{ vars.LOCK_IN_MODEL_NAME }}
+          LOCK_IN_MODEL_API_KEY: ${{ secrets.LOCK_IN_MODEL_API_KEY }}
