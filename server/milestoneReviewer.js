@@ -5,6 +5,29 @@ import { milestoneFixtures, validateMilestones } from "../scripts/milestones.js"
 
 const maxSteps = 12;
 const proposalFields = ["title", "outcome", "why", "practicalExercise", "stoppingCondition"];
+const firstPortfolioProject = { id: "feedback-tracker", name: "Feedback Tracker" };
+const firstPortfolioExercise = "fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states";
+
+function firstPortfolioDraft(context) {
+  const exercise = context.byId.get(firstPortfolioExercise);
+  if (!exercise || !context.exerciseOptions.has(exercise.ref)) {
+    throw new Error("The first portfolio exercise is unavailable in the curriculum.");
+  }
+  return {
+    title: "Feedback Tracker: Submit and view saved feedback",
+    outcome: "Build the first usable workflow in a portfolio project. A visitor submits feedback and sees it after refreshing the page.",
+    why: "Demonstrate a working browser, server, and database flow you can build and explain in a junior full-stack interview.",
+    practicalExercise: [
+      "Create a Feedback Tracker project using what you learned about Node.js and PostgreSQL. Adapt your practice server in the project and use a separate practice database.",
+      "Add a submission form and a read-only GET endpoint that returns the saved feedback as JSON. Use fetch to load it and render the list in the browser.",
+      "Show a loading message, an empty state and a retryable error. Keep server-side validation on submissions.",
+      "Submit valid dummy feedback, refresh, and verify that it still appears. Try invalid input, an empty database and a failed loading request.",
+    ].join("\n"),
+    stoppingCondition: "I can independently submit and view saved feedback, verify it survives refresh, and demonstrate the empty, loading, and error states.",
+    exerciseRef: exercise.ref,
+    extraRefs: [],
+  };
+}
 
 function prepareReview(snapshot) {
   const [starter] = milestoneFixtures();
@@ -24,7 +47,9 @@ function prepareReview(snapshot) {
     return { ...step, ref: index + 1, title: topic.title, type: topic.type };
   });
   const byId = new Map(catalog.map((topic) => [topic.topicId, topic]));
-  const context = { chain, catalog, byId, used, checked };
+  const startedProject = chain.find(({ portfolioProject }) => portfolioProject?.id === firstPortfolioProject.id);
+  const portfolioProject = snapshot.portfolio_ready === true ? firstPortfolioProject : undefined;
+  const context = { chain, catalog, byId, used, checked, portfolioProject, firstProject: portfolioProject && !startedProject };
   const exerciseOptions = new Map();
   for (const topic of catalog) {
     if (topic.type !== "exercise" || used.has(topic.topicId) || checked.has(topic.topicId) ||
@@ -34,6 +59,7 @@ function prepareReview(snapshot) {
   }
   return { ...context, exerciseOptions, data: {
     goal: snapshot.goal,
+    ...(portfolioProject ? { portfolioProject } : {}),
     approvedMilestones: chain.map(({ title, outcome, stoppingCondition, steps }) => ({
       title, outcome, stoppingCondition, complete: steps.every(({ topicId }) => checked.has(topicId)),
     })),
@@ -97,7 +123,10 @@ function validateDraft(answer, context, anchor) {
     }
   }
   const id = "review-" + createHash("sha256").update(anchor).digest("hex").slice(0, 24);
-  const draft = { id, ...fields, approved: false, predecessors: [...predecessors], steps, completionExercise };
+  const draft = {
+    id, ...fields, approved: false, predecessors: [...predecessors], steps, completionExercise,
+    ...(context.portfolioProject ? { portfolioProject: context.portfolioProject } : {}),
+  };
   validateMilestones([...context.chain, draft]);
   return draft;
 }
@@ -111,6 +140,9 @@ export async function runMilestoneReview({ claim, finish, propose }) {
     if (!context.exerciseOptions.size) {
       await finish(snapshot.token, null);
       return "no_catalog_successor";
+    }
+    if (context.firstProject) {
+      return await finish(snapshot.token, validateDraft(firstPortfolioDraft(context), context, snapshot.anchor));
     }
     let draft;
     for (const retry of [false, true]) {
@@ -138,7 +170,7 @@ const instructions = [
   "The successor unlocks only after the current milestone is completed. Assume the skills described by all approved outcomes and stopping conditions will already be demonstrated by then.",
   "End with an unfinished exercise and a concrete stopping condition. Choose a capability beyond the approved outcomes; do not repeat a technique already demonstrated merely because its dedicated exercise is unchecked. Avoid open-ended polish.",
   "Prioritize independently submitting, validating on the server, saving, and verifying a database record. If the approved work already receives submissions, advance toward server validation or persistence, such as modeling stored data. Browser request inspection is already covered if the approved stopping condition requires it.",
-  "Once completed milestones demonstrate that workflow, propose project work that adds one usable capability to a single portfolio project.",
+  "When portfolioProject is supplied, every proposed milestone must add one usable capability to that named project, building on its earlier milestones. Keep that project name and do not restart the project or propose a standalone exercise.",
   "Return a JSON object with title, outcome, why, practicalExercise and stoppingCondition as strings, exerciseRef as an integer, and extraRefs as an integer array. In catalog rows, 1 means true.",
 ].join(" ");
 

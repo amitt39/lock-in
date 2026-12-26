@@ -103,4 +103,65 @@ begin
 end;
 $$;
 
+do $$
+declare
+  account constant uuid := '00000000-0000-4000-8000-000000000901';
+  server jsonb := current_setting('test.draft')::jsonb;
+  migrations constant text := 'fullstack-sql-and-postgresql-exercise-implement-database-migrations';
+  persistence constant text := 'fullstack-sql-and-postgresql-exercise-connect-node-js-to-postgresql';
+  postgres_proposal jsonb;
+  portfolio_exercise constant text := 'fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states';
+  portfolio_draft jsonb;
+  result text;
+  snapshot jsonb;
+  token uuid;
+begin
+  perform set_config('request.jwt.claim.sub', account::text, true);
+  insert into public.topic_completions (user_id, topic_id)
+    select account, s->>'topicId' from jsonb_array_elements(server->'steps') s;
+  postgres_proposal := server || jsonb_build_object(
+    'id', 'postgresql', 'predecessors', jsonb_build_array(server->>'id'), 'completionExercise', persistence,
+    'steps', jsonb_build_array(
+      jsonb_build_object('topicId', migrations, 'prerequisites', '[]'::jsonb),
+      jsonb_build_object('topicId', persistence, 'prerequisites', jsonb_build_array(migrations))
+    )
+  );
+  perform public.approve_milestone_proposal((public.import_milestone_proposal(postgres_proposal)).id);
+  insert into public.topic_completions (user_id, topic_id) values (account, persistence);
+  if public.claim_milestone_review(account)->>'status' is distinct from 'waiting_for_postgresql' then
+    raise exception 'An out-of-order exercise check must not trigger a portfolio draft';
+  end if;
+
+  insert into public.topic_completions (user_id, topic_id) values (account, migrations);
+  snapshot := public.claim_milestone_review(account);
+  token := (snapshot->>'token')::uuid;
+  if snapshot->>'anchor' is distinct from 'postgresql'
+    or snapshot->'portfolio_ready' is distinct from 'true'::jsonb then
+    raise exception 'Completed PostgreSQL should release the portfolio milestone';
+  end if;
+
+  portfolio_draft := server || jsonb_build_object(
+    'id', 'first-portfolio', 'predecessors', jsonb_build_array('postgresql'),
+    'completionExercise', portfolio_exercise, 'steps', jsonb_build_array(
+      jsonb_build_object('topicId', portfolio_exercise, 'prerequisites', '[]'::jsonb)
+    )
+  );
+  delete from public.topic_completions where user_id = account and topic_id = persistence;
+  if public.finish_milestone_review(account, token, portfolio_draft) is distinct from 'stale' then
+    raise exception 'A returned exercise must invalidate an in-flight portfolio draft';
+  end if;
+  insert into public.topic_completions (user_id, topic_id) values (account, persistence);
+  snapshot := public.claim_milestone_review(account);
+  token := (snapshot->>'token')::uuid;
+  result := public.finish_milestone_review(account, token, portfolio_draft);
+  snapshot := public.claim_milestone_review(account);
+  if result is distinct from 'pending_saved'
+    or snapshot->>'status' is distinct from 'successor_exists'
+    or not exists (select from public.milestone_proposals
+      where user_id = account and source_id = 'first-portfolio' and approved_at is null) then
+    raise exception 'Expected one pending portfolio draft';
+  end if;
+end;
+$$;
+
 rollback;

@@ -150,3 +150,16 @@ The reviewer uses the same curriculum and validator as the local preview. It der
 3. Set repository variable `LOCK_IN_REVIEWER_ENABLED` to `true` once the workflow is on the default branch. Run **Review next LOCK IN milestone** manually and check the status. Expect `pending_saved` or a skip reason such as `successor_exists`. To pause automatic runs, set the repository variable to `false`.
 
 For a one-off run, use `npm run review:milestone` with the same environment variables. This command can save a pending draft in the configured database. Use a disposable account for testing. The database test `supabase/tests/scheduled_milestone_reviewer.sql` rolls back its fixtures.
+
+### Portfolio learning transition
+
+Before drafting past the PostgreSQL milestone, the reviewer waits until all its
+steps are checked, including **Connect Node.js to PostgreSQL**. Checking off that
+exercise confirms the independent save-and-verify workflow. Checking only the
+exercise early does not advance the reviewer, and removing a checkmark during a
+review prevents it from saving a draft.
+
+The next review drafts **Feedback Tracker: Submit and view saved feedback** as
+a pending milestone. Future proposals use the same project and the saved goal.
+The normal approval and duplicate-proposal rules still apply. This requires
+[migration 20261226000013](../supabase/migrations/20261226000013_portfolio_reviewer_transition.sql).

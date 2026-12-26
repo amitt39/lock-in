@@ -20,7 +20,7 @@ const answer = {
 };
 
 test("waiting, approved, missing-goal and leased reviews skip model and writes", async () => {
-  for (const status of ["successor_exists", "no_goal", "review_in_progress"]) {
+  for (const status of ["successor_exists", "no_goal", "review_in_progress", "waiting_for_postgresql"]) {
     const actual = await runMilestoneReview({
       claim: async () => ({ status }),
       finish: async () => assert.fail("unexpected write"),
@@ -113,4 +113,54 @@ test("does not immediately retry a rate limited model request", async () => {
     finish: async (_token, draft) => assert.equal(draft, null),
   }), /HTTP 429/);
   assert.equal(requests, 1);
+});
+
+test("verified PostgreSQL completion drafts one pending portfolio workflow using existing topics", async () => {
+  const databaseSteps = [
+    "dbms-relational-model-what-is-the-relational-model",
+    "fullstack-sql-and-postgresql-concept-tables-and-columns",
+    "fullstack-sql-and-postgresql-concept-primary-and-foreign-keys",
+    "fullstack-sql-and-postgresql-concept-relationships",
+    "fullstack-sql-and-postgresql-concept-constraints",
+    "fullstack-sql-and-postgresql-exercise-design-a-user-and-profile-schema",
+    "fullstack-sql-and-postgresql-concept-crud-queries",
+    "fullstack-node-js-concept-environment-variables",
+    "fullstack-sql-and-postgresql-concept-postgresql-with-node-js",
+    "fullstack-sql-and-postgresql-exercise-implement-database-migrations",
+    "fullstack-sql-and-postgresql-exercise-connect-node-js-to-postgresql",
+  ].map((id) => catalog[ref(id) - 1]);
+  const database = {
+    id: "verified-postgresql",
+    title: "Save and verify a record",
+    outcome: "Independently save and verify a PostgreSQL record.",
+    predecessors: [serverDraft.id],
+    steps: databaseSteps,
+    completionExercise: databaseSteps.at(-1).topicId,
+  };
+
+  let saved;
+  const result = await runMilestoneReview({
+    claim: async () => ({
+      ...snapshot,
+      anchor: database.id,
+      chain: [starter.id, serverDraft.id, database.id],
+      milestones: [serverDraft, database],
+      checked: [...snapshot.checked, ...serverDraft.steps, ...databaseSteps].map((step) => step.topicId ?? step),
+      portfolio_ready: true,
+    }),
+    propose: async () => assert.fail("the first project follows the defined curriculum"),
+    finish: async (token, draft) => {
+      assert.equal(token, snapshot.token);
+      saved = draft;
+      return "pending_saved";
+    },
+  });
+  assert.equal(result, "pending_saved");
+  assert.equal(saved.approved, false);
+  assert.equal(saved.predecessors[0], database.id);
+  assert.deepEqual(saved.portfolioProject, { id: "feedback-tracker", name: "Feedback Tracker" });
+  assert.match(saved.outcome, /after refreshing the page/);
+  assert.equal(saved.completionExercise, "fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states");
+  assert.equal(saved.steps.at(-1).topicId, saved.completionExercise);
+  assert.ok(saved.steps.length <= 12);
 });
