@@ -71,6 +71,30 @@
   --font-mono: "Sono", monospace;
 }
 
+.skeleton {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background-color: color-mix(in srgb, var(--surface-raised) 80%, var(--border));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton::after {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--text) 13%, transparent), transparent);
+    content: "";
+    animation: skeleton-shimmer 1.5s ease-in-out 3;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
 @layer base {
   html,
   body,

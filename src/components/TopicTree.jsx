@@ -1,6 +1,7 @@
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
 import { priorityLabels } from "../topicPriorities";
+import { Skeleton } from "./LoadingSkeleton";
 import styles from "./TopicTree.module.css";
 
 const nestedIcons = { Boxes, Database, MonitorCog, Network };
@@ -134,8 +135,17 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           )}
           <span className="min-w-0 flex-1 wrap-anywhere">{node.title}</span>
           {isSubject && (
-            <span className="shrink-0 text-xs text-muted tabular-nums">
-              {topicIds.filter((id) => completed.has(id)).length} / {topicIds.length}
+            <span className="grid shrink-0 items-center text-right text-xs text-muted tabular-nums">
+              <span aria-hidden="true" className="invisible col-start-1 row-start-1">
+                {topicIds.length} / {topicIds.length}
+              </span>
+              {completed === null ? (
+                <Skeleton className="col-start-1 row-start-1 h-2.5 w-full" />
+              ) : (
+                <span className="col-start-1 row-start-1">
+                  {topicIds.filter((id) => completed.has(id)).length} / {topicIds.length}
+                </span>
+              )}
             </span>
           )}
           {expandable && (
@@ -148,14 +158,18 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
             <span className="shrink-0 text-xs text-muted">On Today</span>
           )}
           {!expandable && node.recurrence !== "daily" && (
-            <input
-              type="checkbox"
-              aria-label={`Completed: ${node.title}`}
-              checked={completed.has(node.id)}
-              disabled={saving.has(node.id)}
-              onChange={(event) => onSetDone(node, event.target.checked)}
-              className="size-4 shrink-0 cursor-pointer disabled:cursor-wait"
-            />
+            completed === null ? (
+              <Skeleton className="size-4 shrink-0" />
+            ) : (
+              <input
+                type="checkbox"
+                aria-label={`Completed: ${node.title}`}
+                checked={completed.has(node.id)}
+                disabled={saving.has(node.id)}
+                onChange={(event) => onSetDone(node, event.target.checked)}
+                className="size-4 shrink-0 cursor-pointer disabled:cursor-wait"
+              />
+            )
           )}
         </Row>
       </div>

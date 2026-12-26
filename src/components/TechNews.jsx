@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { readDailyTechNews, setTechNewsRead } from "../learning/dailyTechNews";
 import { techStoryUrl } from "../learning/techNewsFeed";
 import { supabase } from "../supabase";
+import { LoadingStatus, Skeleton } from "./LoadingSkeleton";
 import SavingCheckbox from "./SavingCheckbox";
 
 export default function TechNews({ userId, date }) {
@@ -48,13 +49,27 @@ export default function TechNews({ userId, date }) {
   return (
     <section className="mt-4" aria-labelledby={techNewsTopic.id}>
       <h2 id={techNewsTopic.id} className="px-3 text-xs text-muted">{techNewsTopic.title}</h2>
+      <LoadingStatus>{news === undefined && !loadError ? "Loading tech news…" : ""}</LoadingStatus>
       {loadError ? (
         <div className="flex items-center gap-3 px-3 py-1 text-sm text-muted">
           <p role="alert">Could not load tech news.</p>
           <button type="button" onClick={retry} className="underline">Retry</button>
         </div>
       ) : news === undefined ? (
-        <p role="status" className="px-3 py-1 text-sm text-muted">Loading tech news…</p>
+        <div aria-hidden="true" className="flex items-start gap-3 px-3 py-1">
+          <Skeleton className="mt-1 size-4 shrink-0" />
+          <div className="min-w-0 flex-1">
+            <div className="flex h-6 items-center">
+              <Skeleton className="h-3.5 w-4/5" />
+            </div>
+            <div className="mt-1 flex h-5 items-center">
+              <Skeleton className="h-3 w-3/5" />
+            </div>
+            <div className="flex h-6 items-center">
+              <Skeleton className="h-3 w-28 max-w-full" />
+            </div>
+          </div>
+        </div>
       ) : news === null ? (
         <p className="px-3 py-1 text-sm text-muted">No new story is available today.</p>
       ) : (

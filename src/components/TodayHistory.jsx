@@ -1,8 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { historyDateOffset, historyWithSamples, loadActivityHistory } from "../learning/activityHistory";
 import { supabase } from "../supabase";
-import TimelineDay from "./TimelineDay";
-import { scrollToTimelineDay } from "./timelineScroll";
+import { LoadingStatus } from "./LoadingSkeleton";
+import TimelineDay, { TimelineDaySkeleton } from "./TimelineDay";
 import TaskStatusMark from "./TaskStatusMark";
 
 const monthAbbreviations = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
@@ -14,95 +14,122 @@ function formatHistoryDate(date) {
 
 export default function TodayHistory({ userId, date, slotNames, timelineRef, todayRef }) {
   const [history, setHistory] = useState(undefined);
-  const [error, setError] = useState(false);
+  const [loadErrorDate, setLoadErrorDate] = useState(null);
   const [attempt, setAttempt] = useState(0);
-  const [loadingOlder, setLoadingOlder] = useState(false);
-  const positioned = useRef(false);
+  const [olderStatus, setOlderStatus] = useState(null);
   const previousTodayTop = useRef(null);
+  const olderRequest = useRef(null);
   const yesterday = historyDateOffset(date, -1);
+  const loadError = loadErrorDate === date;
+  const loading = history?.before !== date && !loadError;
+  const loadingOlder = !loading && !loadError && olderStatus?.date === date && !olderStatus.error;
+  const olderError = !loading && !loadError && olderStatus?.date === date && olderStatus.error;
 
   useEffect(() => {
     let active = true;
     loadActivityHistory(supabase, { userId, before: date }).then(
-      (result) => { if (active) setHistory(result); },
-      () => { if (active) setError(true); },
+      (result) => {
+        if (!active) return;
+        previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+        setHistory({ ...result, before: date });
+        setOlderStatus(null);
+      },
+      () => {
+        if (!active) return;
+        previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+        setLoadErrorDate(date);
+        setOlderStatus(null);
+      },
     );
-    return () => { active = false; };
-  }, [userId, date, attempt]);
+    return () => {
+      active = false;
+      olderRequest.current = null;
+    };
+  }, [userId, date, attempt, todayRef]);
 
   useLayoutEffect(() => {
-    if (!history) return;
     const timeline = timelineRef.current;
     const today = todayRef.current;
-    if (!timeline || !today) return;
-
-    const todayTop = today.getBoundingClientRect().top;
-    if (previousTodayTop.current !== null) {
-      timeline.scrollTop += todayTop - previousTodayTop.current;
-      previousTodayTop.current = null;
-    } else if (!positioned.current) {
-      scrollToTimelineDay(timeline, today);
-      positioned.current = true;
-    }
-  }, [history, timelineRef, todayRef]);
+    if (!timeline || !today || previousTodayTop.current === null) return;
+    timeline.scrollTop += today.getBoundingClientRect().top - previousTodayTop.current;
+    previousTodayTop.current = null;
+  }, [history, loading, loadingOlder, timelineRef, todayRef]);
 
   async function loadOlder() {
-    if (loadingOlder || !history?.nextBefore) return;
-    setLoadingOlder(true);
-    setError(false);
+    if (loading || loadError || olderRequest.current || !history?.nextBefore) return;
+    const request = {};
+    olderRequest.current = request;
+    previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+    setOlderStatus({ date, error: false });
+
+    let failed = false;
     try {
       const result = await loadActivityHistory(supabase, { userId, before: history.nextBefore });
-      previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+      if (olderRequest.current !== request) return;
       setHistory((previous) => ({
+        ...previous,
         days: [...previous.days, ...result.days],
         nextBefore: result.nextBefore,
       }));
     } catch {
-      setError(true);
+      failed = true;
     } finally {
-      setLoadingOlder(false);
+      if (olderRequest.current === request) {
+        previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+        olderRequest.current = null;
+        setOlderStatus(failed ? { date, error: true } : null);
+      }
     }
   }
 
   function retry() {
-    setError(false);
+    previousTodayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+    setLoadErrorDate(null);
     setAttempt((value) => value + 1);
   }
 
-  if (history === undefined) {
-    return error ? (
-      <div className="mb-4 flex items-center gap-3 px-3 py-1 text-sm">
-        <p role="alert">Could not load past tasks.</p>
-        <button type="button" onClick={retry} className="underline">Retry</button>
-      </div>
-    ) : <p role="status" className="sr-only">Loading past tasks…</p>;
-  }
-
-  const days = import.meta.env.DEV ? historyWithSamples(history.days, date) : history.days;
-  if (days.length === 0 && !history.nextBefore) return null;
+  const days = import.meta.env.DEV && history ? historyWithSamples(history.days, history.before) : history?.days ?? [];
 
   return (
-    <div className="mb-5 grid gap-5" aria-label="Past tasks">
-      {history.nextBefore && (
-        <div className="grid justify-items-center gap-1">
-          <button type="button" className="text-sm text-muted hover:underline" disabled={loadingOlder} onClick={loadOlder}>
-            {loadingOlder ? "Loading…" : "Load older tasks"}
-          </button>
-          {error && <p role="alert" className="text-sm">Could not load older tasks. Please try again.</p>}
+    <>
+      <LoadingStatus>{loading ? "Loading past tasks…" : loadingOlder ? "Loading older tasks…" : ""}</LoadingStatus>
+      {(days.length > 0 || history?.nextBefore || loading || loadError) && (
+        <div className="mb-5 grid gap-5" aria-label="Past tasks">
+          {history?.nextBefore && (
+            <div className="grid justify-items-center gap-1">
+              <button
+                type="button"
+                className="text-sm text-muted hover:underline"
+                disabled={loadingOlder || loading || loadError}
+                onClick={loadOlder}
+              >
+                {loadingOlder ? "Loading…" : "Load older tasks"}
+              </button>
+              {olderError && <p role="alert" className="text-sm">Could not load older tasks. Please try again.</p>}
+            </div>
+          )}
+          {loadingOlder && <TimelineDaySkeleton />}
+          {[...days].reverse().map((day) => {
+            const label = day.date === yesterday ? "Yesterday" : formatHistoryDate(day.date);
+
+            return (
+              <TimelineDay key={day.date} date={day.date} label={label}>
+                {day.items.length > 0
+                  ? <HistoryTaskGroups items={day.items} slotNames={slotNames} />
+                  : <p className="text-sm text-muted">No tasks were scheduled.</p>}
+              </TimelineDay>
+            );
+          })}
+          {loading && <TimelineDaySkeleton />}
+          {loadError && (
+            <div className="flex items-center gap-3 px-3 py-1 text-sm">
+              <p role="alert">Could not load past tasks.</p>
+              <button type="button" className="underline" onClick={retry}>Retry</button>
+            </div>
+          )}
         </div>
       )}
-      {[...days].reverse().map((day) => {
-        const label = day.date === yesterday ? "Yesterday" : formatHistoryDate(day.date);
-
-        return (
-          <TimelineDay key={day.date} date={day.date} label={label}>
-            {day.items.length > 0
-              ? <HistoryTaskGroups items={day.items} slotNames={slotNames} />
-              : <p className="text-sm text-muted">No tasks were scheduled.</p>}
-          </TimelineDay>
-        );
-      })}
-    </div>
+    </>
   );
 }
 

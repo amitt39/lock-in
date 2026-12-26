@@ -37,6 +37,10 @@ function App() {
     return () => subscription.unsubscribe();
   }, []);
 
+  useLayoutEffect(() => {
+    if (session !== undefined) document.getElementById("startup-screen")?.remove();
+  }, [session]);
+
   async function signOut() {
     setSigningOut(true);
     setSignOutError("");
@@ -51,7 +55,7 @@ function App() {
   }
 
   useEffect(() => {
-    // Navbar reads this key and controls the light class on the document.
+    // The startup screen reads this key before Navbar mounts.
     const root = document.documentElement;
     function saveTheme() {
       const theme = root.classList.contains("light") ? "light" : "dark";
@@ -67,6 +71,8 @@ function App() {
     saveTheme();
     return () => observer.disconnect();
   }, []);
+
+  if (session === undefined) return null;
 
   return (
     <>
@@ -116,7 +122,6 @@ function App() {
             )}
           </div>
         </header>
-        {session === undefined && <p role="status" className="py-3 text-sm text-muted">Checking sign-in…</p>}
         {session === null && <SignIn />}
         {session && (
           <>

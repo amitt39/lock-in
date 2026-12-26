@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ArrowDown } from "lucide-react";
 import { localPlanDate } from "../learning/dailyPlanStore";
 import { openTodayChecklist } from "../learning/openTodayChecklist";
 import { completionKey, setTodayCompletion } from "../learning/todayChecklistStore";
 import { supabase } from "../supabase";
+import { LoadingStatus, TaskGroupsSkeleton } from "./LoadingSkeleton";
 import TechNews from "./TechNews";
 import SavingCheckbox from "./SavingCheckbox";
 import TodayHistory from "./TodayHistory";
@@ -23,7 +24,19 @@ export default function Today({ userId }) {
   const timelineRef = useRef(null);
   const todayRef = useRef(null);
   const todayHeadingRef = useRef(null);
+  const previousDayTop = useRef(null);
   const [showJump, setShowJump] = useState(false);
+
+  useLayoutEffect(() => {
+    const timeline = timelineRef.current;
+    const today = todayRef.current;
+    if (previousDayTop.current === null) {
+      scrollToTimelineDay(timeline, today);
+    } else {
+      timeline.scrollTop += today.getBoundingClientRect().top - previousDayTop.current;
+      previousDayTop.current = null;
+    }
+  }, [date]);
 
   useEffect(() => {
     const timeline = timelineRef.current;
@@ -49,7 +62,10 @@ export default function Today({ userId }) {
 
   useEffect(() => {
     function refreshDate() {
-      if (document.visibilityState === "visible") setDate(localPlanDate());
+      const nextDate = localPlanDate();
+      if (document.visibilityState !== "visible" || nextDate === date) return;
+      previousDayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+      setDate(nextDate);
     }
     window.addEventListener("focus", refreshDate);
     document.addEventListener("visibilitychange", refreshDate);
@@ -57,7 +73,7 @@ export default function Today({ userId }) {
       window.removeEventListener("focus", refreshDate);
       document.removeEventListener("visibilitychange", refreshDate);
     };
-  }, []);
+  }, [date]);
 
   return (
     <>
@@ -66,11 +82,17 @@ export default function Today({ userId }) {
         ref={timelineRef}
         className={`${styles.timeline} relative col-start-1 row-start-1 row-end-3 min-h-0 overflow-y-auto px-1 pb-4 [overflow-anchor:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden`}
       >
+        <TodayHistory
+          userId={userId}
+          date={date}
+          slotNames={slotNames}
+          timelineRef={timelineRef}
+          todayRef={todayRef}
+        />
         <DailyChecklist
           key={date}
           userId={userId}
           date={date}
-          timelineRef={timelineRef}
           todayRef={todayRef}
           todayHeadingRef={todayHeadingRef}
         />
@@ -90,7 +112,7 @@ export default function Today({ userId }) {
   );
 }
 
-function DailyChecklist({ userId, date, timelineRef, todayRef, todayHeadingRef }) {
+function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
   const [checklist, setChecklist] = useState(undefined);
   const [loadError, setLoadError] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -136,43 +158,32 @@ function DailyChecklist({ userId, date, timelineRef, todayRef, todayHeadingRef }
   }
 
   return (
-    <>
-      <TodayHistory
-        userId={userId}
-        date={date}
-        slotNames={slotNames}
-        timelineRef={timelineRef}
-        todayRef={todayRef}
-      />
-      <TimelineDay date={date} label="Today" sectionRef={todayRef} headingRef={todayHeadingRef} className="min-h-[calc(100%-1.5rem)]">
-        {loadError ? (
-          <div className="flex items-center gap-3 py-3 text-sm">
-            <p role="alert">Could not load today's checklist.</p>
-            <button type="button" className="underline" onClick={retryLoad}>Retry</button>
-          </div>
-        ) : checklist === undefined ? (
-          <div role="status" className="grid gap-2">
-            <span className="sr-only">Loading today's checklist…</span>
-            <div aria-hidden="true" className="h-16 rounded-lg bg-surface-raised motion-safe:animate-pulse" />
-          </div>
-        ) : checklist === null || (checklist.plan.tasks.length === 0 && checklist.plan.news_omitted) ? (
-          <p className="py-3 text-sm text-muted">No tasks are scheduled for today.</p>
-        ) : checklist.plan.tasks.length > 0 && (
-          <>
-            {saveError && <p role="alert" className="mb-3 text-sm">{saveError}</p>}
-            <TaskGroups
-              tasks={checklist.plan.tasks}
-              completed={checklist.completed}
-              saving={saving}
-              onToggle={toggle}
-            />
-          </>
-        )}
-        {!loadError && checklist !== undefined && !checklist?.plan.news_omitted && (
-          <TechNews userId={userId} date={date} />
-        )}
-      </TimelineDay>
-    </>
+    <TimelineDay date={date} label="Today" sectionRef={todayRef} headingRef={todayHeadingRef} className="min-h-[calc(100%-1.5rem)]">
+      <LoadingStatus>{checklist === undefined && !loadError ? "Loading today's checklist…" : ""}</LoadingStatus>
+      {loadError ? (
+        <div className="flex items-center gap-3 py-3 text-sm">
+          <p role="alert">Could not load today's checklist.</p>
+          <button type="button" className="underline" onClick={retryLoad}>Retry</button>
+        </div>
+      ) : checklist === undefined ? (
+        <TaskGroupsSkeleton />
+      ) : checklist === null || (checklist.plan.tasks.length === 0 && checklist.plan.news_omitted) ? (
+        <p className="py-3 text-sm text-muted">No tasks are scheduled for today.</p>
+      ) : checklist.plan.tasks.length > 0 && (
+        <>
+          {saveError && <p role="alert" className="mb-3 text-sm">{saveError}</p>}
+          <TaskGroups
+            tasks={checklist.plan.tasks}
+            completed={checklist.completed}
+            saving={saving}
+            onToggle={toggle}
+          />
+        </>
+      )}
+      {!loadError && checklist !== undefined && !checklist?.plan.news_omitted && (
+        <TechNews userId={userId} date={date} />
+      )}
+    </TimelineDay>
   );
 }
 

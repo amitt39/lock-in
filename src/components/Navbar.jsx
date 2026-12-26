@@ -36,9 +36,9 @@ function NavbarClock() {
 }
 
 export default function Navbar({ children }) {
-  const [theme, setTheme] = useState(() => {
-    return localStorage.getItem("theme") || "dark";
-  });
+  const [theme, setTheme] = useState(() => (
+    document.documentElement.classList.contains("light") ? "light" : "dark"
+  ));
 
   function toggleTheme() {
     setTheme(theme === "dark" ? "light" : "dark");

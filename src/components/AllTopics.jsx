@@ -12,6 +12,7 @@ import subjects from "../../data/subjects.js";
 import { useEffect, useRef, useState } from "react";
 import { supabase } from "../supabase";
 import { setTopicCompletion } from "../learning/topicCompletionStore";
+import { LoadingStatus } from "./LoadingSkeleton";
 import TopicTree from "./TopicTree";
 
 const subjectIcons = {
@@ -48,27 +49,6 @@ async function loadCompletions(userId, signal) {
   }
 
   return completed;
-}
-
-function TopicsSkeleton() {
-  return (
-    <div className="min-h-0 overflow-hidden" role="status">
-      <span className="sr-only">Loading your progress…</span>
-      <div aria-hidden="true" className="motion-safe:animate-pulse">
-        {subjects.map((subject) => (
-          <div key={subject.id} className="flex h-[41px] items-center gap-2 border-b border-line px-2">
-            <span className="size-[18px] shrink-0 rounded-sm bg-surface-raised" />
-            <span
-              className="h-3.5 max-w-[55%] rounded-sm bg-surface-raised"
-              style={{ width: `${subject.title.length * 0.5}rem` }}
-            />
-            <span className="ms-auto h-2.5 w-12 shrink-0 rounded-sm bg-surface-raised" />
-            <span className="h-3 w-2 shrink-0 rounded-sm bg-surface-raised" />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
 }
 
 export default function AllTopics({ userId }) {
@@ -117,18 +97,17 @@ export default function AllTopics({ userId }) {
 
   return (
     <main className="flex min-h-0 flex-col">
-      {completed === null ? (
-        loadError ? (
-          <div className="flex items-center gap-3 py-3 text-sm">
-            <p role="alert">Could not load your progress.</p>
-            <button type="button" className="underline" onClick={() => {
-              setLoadError(false);
-              setLoadAttempt((attempt) => attempt + 1);
-            }}>
-              Retry
-            </button>
-          </div>
-        ) : <TopicsSkeleton />
+      <LoadingStatus>{completed === null && !loadError ? "Loading your progress…" : ""}</LoadingStatus>
+      {completed === null && loadError ? (
+        <div className="flex items-center gap-3 py-3 text-sm">
+          <p role="alert">Could not load your progress.</p>
+          <button type="button" className="underline" onClick={() => {
+            setLoadError(false);
+            setLoadAttempt((attempt) => attempt + 1);
+          }}>
+            Retry
+          </button>
+        </div>
       ) : (
         <>
           {saveError && <p role="alert" className="pb-2 text-sm">{saveError}</p>}

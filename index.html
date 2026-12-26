@@ -7,9 +7,53 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LOCK IN</title>
+  <script>
+    try {
+      document.documentElement.classList.toggle("light", localStorage.getItem("theme") === "light");
+    } catch {}
+  </script>
+  <style>
+    html { background: #0c0c09; }
+    html.light { background: #f4f4f0; }
+
+    #startup-screen {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: #0c0c09;
+    }
+
+    .light #startup-screen { background: #f4f4f0; }
+    #startup-screen .startup-logo-light,
+    .light #startup-screen .startup-logo-dark { display: none; }
+    .light #startup-screen .startup-logo-light { display: block; }
+
+    #startup-screen .startup-message {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      #startup-screen img { animation: startup-pulse 1.6s ease-in-out 3; }
+    }
+
+    @keyframes startup-pulse {
+      50% { opacity: 0.72; }
+    }
+  </style>
 </head>
 
 <body>
+  <div id="startup-screen" role="status">
+    <img class="startup-logo-dark" src="/src/assets/logoDark.svg" alt="LOCK IN" width="56" height="56" />
+    <img class="startup-logo-light" src="/src/assets/logoLight.svg" alt="LOCK IN" width="56" height="56" />
+    <span class="startup-message">Checking sign-in…</span>
+  </div>
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
