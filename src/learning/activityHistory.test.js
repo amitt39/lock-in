@@ -19,6 +19,11 @@ function createTestClient(tables) {
         const url = new URL(input);
         const table = url.pathname.split("/").at(-1);
         const params = url.searchParams;
+        if (table === "read_daily_full_stack_extras") {
+          assert.equal(init.method, "POST");
+          const { p_dates } = JSON.parse(init.body);
+          return Response.json((tables.daily_full_stack_extras ?? []).filter(({ plan_date }) => p_dates.includes(plan_date)));
+        }
         assert.equal(init.method, "GET");
         assert.equal(params.get("user_id"), `eq.${userId}`);
         let rows = [...(tables[table] ?? [])];
@@ -118,6 +123,25 @@ test("History retains a saved empty day and shows only the article on a news-onl
     [emptyDate, []],
   ]);
   assert.equal(historyWithSamples(days, "2026-12-25").find(day => day.date === emptyDate), days[1]);
+});
+
+test("History lists extras only on the date they were assigned and completed", async () => {
+  const date = "2026-12-24";
+  const yesterday = "2026-12-23";
+  const completed = "fullstack-html-concept-html-document-structure";
+  const later = "fullstack-html-concept-forms";
+  const unfinished = "fullstack-html-concept-input-types";
+  const client = createTestClient({
+    daily_plans: [date, yesterday].map((plan_date) => ({ plan_date, tasks: [ai], news_omitted: true })),
+    daily_full_stack_extras: [
+      { plan_date: date, topic_id: completed, completed_on: date },
+      { plan_date: date, topic_id: later, completed_on: "2026-12-25" },
+      { plan_date: date, topic_id: unfinished, completed_on: null },
+      { plan_date: yesterday, topic_id: completed, completed_on: date },
+    ],
+  });
+  const { days } = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+  assert.deepEqual(days.map((day) => day.items.filter(({ slot }) => slot === "extras").map(({ id }) => id)), [[completed], []]);
 });
 
 test("History is empty when the account has only today's tasks", async () => {

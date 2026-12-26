@@ -6,7 +6,7 @@ import { supabase } from "../supabase";
 import { LoadingStatus, Skeleton } from "./LoadingSkeleton";
 import SavingCheckbox from "./SavingCheckbox";
 
-export default function TechNews({ userId, date }) {
+export default function TechNews({ userId, date, onStatusChange }) {
   const [news, setNews] = useState(undefined);
   const [loadError, setLoadError] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -17,11 +17,15 @@ export default function TechNews({ userId, date }) {
   useEffect(() => {
     let active = true;
     readDailyTechNews(supabase, { userId, date }).then(
-      (result) => { if (active) setNews(result); },
+      (result) => {
+        if (!active) return;
+        setNews(result);
+        onStatusChange(result ? (result.is_read ? "read" : "unread") : "absent");
+      },
       () => { if (active) setLoadError(true); },
     );
     return () => { active = false; };
-  }, [userId, date, attempt]);
+  }, [userId, date, attempt, onStatusChange]);
 
   async function toggle(read) {
     if (pending.current) return;
@@ -31,6 +35,7 @@ export default function TechNews({ userId, date }) {
     try {
       const savedRead = await setTechNewsRead(supabase, { userId, date, read });
       setNews((previous) => ({ ...previous, is_read: savedRead }));
+      onStatusChange(savedRead ? "read" : "unread");
     } catch {
       setSaveError(true);
     } finally {

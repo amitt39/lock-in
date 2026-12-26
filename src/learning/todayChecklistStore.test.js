@@ -62,6 +62,22 @@ test("Today reads an existing checklist and leaves a missing day empty", async (
   assert.deepEqual(requests.map(({ table, method }) => [table, method]), [["daily_plans", "GET"]]);
 });
 
+test("unchecking an extra clears only its All topics checkmark", async () => {
+  const { client, requests } = createTestClient();
+  const entry = { slot: "extras", task: curriculum.task, required: false };
+  await setTodayCompletion(client, { userId, date, entry, done: true });
+  await setTodayCompletion(client, { userId, date, entry, done: false });
+  assert.deepEqual(requests.map(({ table, method }) => [table, method]), [
+    ["topic_completions", "POST"],
+    ["topic_completions", "DELETE"],
+  ]);
+  assert.deepEqual(Object.fromEntries(requests[1].url.searchParams), {
+    user_id: `eq.${userId}`, topic_id: `eq.${formId}`,
+  });
+  const reopened = await loadTodayChecklist(client, { userId, date });
+  assert.equal(reopened.completed.has(completionKey(entry)), false);
+});
+
 test("curriculum completion is shared and practical completion survives reopening separately", async () => {
   const { client, requests } = createTestClient();
 

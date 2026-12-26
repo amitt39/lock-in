@@ -16,12 +16,24 @@ const token = "user-access-token";
 const date = "2026-12-26";
 const html = "fullstack-html-concept-introduction-to-html";
 const documentStructure = "fullstack-html-concept-html-document-structure";
+const attributes = "fullstack-html-concept-attributes";
 const forms = "fullstack-html-concept-forms";
 const inputTypes = "fullstack-html-concept-input-types";
 const labels = "fullstack-html-concept-labels";
+const formSubmission = "fullstack-html-concept-form-submission";
 const nativeValidation = "fullstack-html-concept-native-form-validation";
 const contactForm = "fullstack-html-exercise-build-a-contact-form-with-native-validation";
-const formSubmission = "fullstack-html-concept-form-submission";
+const contactMilestone = [
+  { topicId: html, prerequisites: [] },
+  { topicId: documentStructure, prerequisites: [html] },
+  { topicId: attributes, prerequisites: [html] },
+  { topicId: forms, prerequisites: [documentStructure, attributes] },
+  { topicId: inputTypes, prerequisites: [forms] },
+  { topicId: labels, prerequisites: [forms] },
+  { topicId: formSubmission, prerequisites: [forms] },
+  { topicId: nativeValidation, prerequisites: [inputTypes, formSubmission] },
+  { topicId: contactForm, prerequisites: [labels, nativeValidation] },
+];
 const semanticHtml = "fullstack-html-concept-semantic-html";
 const relationalModel = "dbms-relational-model-what-is-the-relational-model";
 const tablesAndColumns = "fullstack-sql-and-postgresql-concept-tables-and-columns";
@@ -51,6 +63,7 @@ const pickFirst = ({ candidates }) => Object.fromEntries(
 );
 
 function harness({
+  planDate = date,
   fullStackPath,
   dsaRoadmap,
   completed = [],
@@ -81,12 +94,12 @@ function harness({
     if (url.pathname === "/rest/v1/rpc/save_agent_daily_plan") {
       assert.equal(init.method, "POST");
       const { p_plan_date, p_tasks, p_story } = JSON.parse(init.body);
-      assert.equal(p_plan_date, date);
+      assert.equal(p_plan_date, planDate);
       assert.ok(p_tasks.every(({ slot }) => learningSlots.includes(slot)));
       saves.push({ tasks: p_tasks, story: p_story });
       if (saveFails) return Response.json({ code: "23505" }, { status: 409 });
       if (!plan) {
-        plan = { plan_date: date, tasks: p_tasks, news_omitted: p_story === null };
+        plan = { plan_date: planDate, tasks: p_tasks, news_omitted: p_story === null };
         if (p_story !== null) news ??= { story: p_story, is_read: false };
       }
       return new Response(null, { status: 204 });
@@ -95,7 +108,7 @@ function harness({
     assert.equal(init.method, "GET");
     assert.equal(url.searchParams.get("user_id"), `eq.${userId}`);
     if (url.pathname === "/rest/v1/daily_plans") {
-      assert.equal(url.searchParams.get("plan_date"), `eq.${date}`);
+      assert.equal(url.searchParams.get("plan_date"), `eq.${planDate}`);
       return Response.json(plan ? [plan] : []);
     }
     if (url.pathname === "/rest/v1/topic_completions") {
@@ -113,7 +126,7 @@ function harness({
 
     assert.equal(url.pathname, "/rest/v1/daily_tech_news");
     if (url.searchParams.has("story_id")) return Response.json([{ story_id: old.id }]);
-    assert.equal(url.searchParams.get("news_date"), `eq.${date}`);
+    assert.equal(url.searchParams.get("news_date"), `eq.${planDate}`);
     return Response.json(news ? [news] : []);
   }
 
@@ -132,7 +145,7 @@ function harness({
     },
     requestBackend,
   });
-  const send = ({ pathname = "/api/task-selection", accessToken = token, body = { date } } = {}) => handler(
+  const send = ({ pathname = "/api/task-selection", accessToken = token, body = { date: planDate } } = {}) => handler(
     new Request(`http://localhost${pathname}`, {
       method: "POST",
       headers: { Authorization: `Bearer ${accessToken}` },
@@ -145,12 +158,25 @@ function harness({
   });
   client.auth.getSession = async () => ({ data: { session: { access_token: token, user: { id: userId } } } });
   const open = () => openTodayChecklist(client, {
-    userId, date,
+    userId, date: planDate,
     request: (url, init) => handler(new Request(`http://localhost${url}`, init)),
   });
-  const readNews = () => readDailyTechNews(client, { userId, date });
+  const readNews = () => readDailyTechNews(client, { userId, date: planDate });
   return { send, open, readNews, modelCalls, requests, saves };
 }
+
+test("the next day skips completed extras and assigns the first unfinished extra through the normal queue", async () => {
+  const planDate = "2026-12-27";
+  const { open, requests } = harness({ planDate, completed: [html, documentStructure], stories: [] });
+  const { plan } = await open();
+  assert.equal(plan.plan_date, planDate);
+  assert.equal(plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, attributes);
+  assert.ok(requests.every(([path]) => !path.includes("extras")));
+
+  const afterCompletingForms = harness({ planDate, completed: [html, documentStructure, attributes, forms], stories: [] });
+  const next = await afterCompletingForms.open();
+  assert.equal(next.plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, inputTypes);
+});
 
 test("signed-in progress advances ordered slots and the preview resolves titles and links without writes", async () => {
   const { send, modelCalls, requests } = harness({
@@ -249,7 +275,7 @@ test("an existing saved day preserves legacy tasks and already-read news", async
     ],
   };
   const { open, send, readNews, modelCalls, saves } = harness({
-    savedPlan, savedStory: old, completed: [dsa, ...defaultFullStackSteps.slice(0, 7).map(({ topicId }) => topicId)],
+    savedPlan, savedStory: old, completed: [dsa, html, documentStructure, forms, inputTypes, labels, nativeValidation, contactForm],
   });
   const checklist = await open();
   assert.deepEqual(checklist.plan, savedPlan);
@@ -338,19 +364,19 @@ for (const { name, completed, id, title } of [
   { name: "a fresh account", completed: [], id: html, title: "Introduction to HTML" },
   {
     name: "an account with an unfinished prerequisite",
-    completed: [html, documentStructure, inputTypes],
+    completed: [html, documentStructure, attributes, inputTypes],
     id: forms,
     title: "Forms",
   },
   {
     name: "an account with the prior gap completed",
-    completed: [html, documentStructure, forms, inputTypes],
+    completed: [html, documentStructure, attributes, forms, inputTypes],
     id: labels,
     title: "Labels",
   },
   {
     name: "an account ready for the practice exercise",
-    completed: [html, documentStructure, forms, inputTypes, labels, nativeValidation],
+    completed: [html, documentStructure, attributes, forms, inputTypes, labels, formSubmission, nativeValidation],
     id: contactForm,
     title: "Build a Contact Form with Native Validation",
   },
@@ -365,7 +391,7 @@ for (const { name, completed, id, title } of [
   });
 }
 
-test("the expanded roadmap maps all Full-Stack modules and keeps the seven original steps", () => {
+test("the roadmap maps all Full-Stack modules and starts with the audited contact form prerequisites", () => {
   const coreModules = defaultFullStackPath.units.flatMap(({ modules }) => modules);
   const optionalModules = defaultFullStackPath.optionalModules.map(({ moduleId }) => moduleId);
   const allModules = [...coreModules, ...optionalModules];
@@ -373,19 +399,38 @@ test("the expanded roadmap maps all Full-Stack modules and keeps the seven origi
   assert.deepEqual(allModules.sort(), curriculum.map(({ id }) => id).sort());
   const unitIds = new Set(defaultFullStackPath.units.map(({ id }) => id));
   assert.ok(defaultFullStackPath.optionalModules.every(({ afterUnit }) => unitIds.has(afterUnit)));
-  assert.deepEqual(defaultFullStackSteps.slice(0, 7), [
-    { topicId: html, prerequisites: [] },
-    { topicId: documentStructure, prerequisites: [html] },
-    { topicId: forms, prerequisites: [documentStructure] },
-    { topicId: inputTypes, prerequisites: [forms] },
-    { topicId: labels, prerequisites: [inputTypes] },
-    { topicId: nativeValidation, prerequisites: [inputTypes] },
-    { topicId: contactForm, prerequisites: [labels, nativeValidation] },
-  ]);
+  assert.deepEqual(defaultFullStackSteps.slice(0, contactMilestone.length), contactMilestone);
 });
 
-test("finishing the seventh step unlocks Semantic HTML, and an existing checkmark skips it", async () => {
-  const finishedStarter = defaultFullStackSteps.slice(0, 7).map(({ topicId }) => topicId);
+test("a fresh Today progresses through all nine steps and keeps the saved plan on refresh after checking each one", async () => {
+  const completed = [];
+  for (const [index, { topicId }] of contactMilestone.entries()) {
+    const { open, modelCalls, saves } = harness({ planDate: `2026-12-0${index + 1}`, completed, stories: [] });
+    const { plan } = await open();
+    const entry = plan.tasks.find(({ slot }) => slot === "full-stack");
+    assert.equal(entry.task.topicId, topicId);
+    assert.deepEqual(modelCalls[0].candidates["full-stack"].map(({ id }) => id), [topicId]);
+    completed.push(topicId);
+    const refreshed = await open();
+    assert.deepEqual(refreshed.plan, plan);
+    assert.ok(refreshed.completed.has(completionKey(entry)));
+    assert.equal(modelCalls.length, 1);
+    assert.equal(saves.length, 1);
+  }
+});
+
+test("returning learners fill only the missing steps and keep their old contact form checkmark", async () => {
+  const completed = [html, documentStructure, forms, inputTypes, labels, nativeValidation, contactForm];
+  for (const expected of [attributes, formSubmission, semanticHtml]) {
+    const { open } = harness({ completed });
+    const { plan } = await open();
+    assert.equal(plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, expected);
+    completed.push(expected);
+  }
+});
+
+test("finishing the contact form milestone unlocks Semantic HTML, and an existing checkmark skips it", async () => {
+  const finishedStarter = contactMilestone.map(({ topicId }) => topicId);
   const next = harness({ completed: finishedStarter });
   const nextChecklist = await next.open();
   assert.equal(nextChecklist.plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, semanticHtml);

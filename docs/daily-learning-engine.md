@@ -23,11 +23,15 @@ Open Today, see what to do, and manually check each task off when it is done. Fu
 5. [x] Define the junior Full-Stack path, from HTML foundations through deploying and explaining an authenticated application.
 6. [x] Connect those selection rules to Today so it can create a checklist when the day has no saved plan.
 
-History lists saved prior checklists and news by date with their recorded statuses. Carry-forward beyond the existing concept progression, extra batches, detailed DSA progression, and project and interview scheduling are deferred. Keep Today focused on the current checklist while the first task-selection rules are settled.
+History lists saved prior checklists and news by date with their recorded statuses. It includes only extras completed on their assignment date. Carry-forward beyond the existing concept progression, detailed DSA progression, and project and interview scheduling are deferred. Keep Today focused on the current checklist while the first task-selection rules are settled.
 
 ## Full-Stack roadmap
 
-The [ordered roadmap](../data/full-stack-learning-path.json) maps all 36 Full-Stack modules. Today assigns one of the 160 required topics or one of two Core CS prerequisites, using the same manual checkmark as All topics. The first seven steps still finish with the contact form. Semantic HTML comes next.
+The [ordered roadmap](../data/full-stack-learning-path.json) maps all 36 Full-Stack modules. Today assigns one of the 162 required Full-Stack topics or one of two Core CS prerequisites, using the same manual checkmark as All topics.
+
+The first nine steps lead to **Build a Contact Form with Native Validation**. HTML Document Structure and Attributes both follow Introduction to HTML. Forms requires both and unlocks Input Types, Labels, and Form Submission. Native Form Validation requires Input Types and Form Submission. The exercise requires Labels and Native Form Validation.
+
+**Fetch more** stops at the exercise until it is checked, even if the batch has space left. Once the required checklist and latest batch are complete, the next fetch resumes in roadmap order with Semantic HTML. Existing checkmarks still count, and saved assignments stay in place.
 
 1. HTML and accessible forms
 2. CSS and responsive layouts
@@ -76,7 +80,9 @@ The agent reports `MISSING_CANDIDATES` if an unfinished learning track has no el
 
 ## Run Today with the agent
 
-Apply the Supabase migrations through `supabase/migrations/20261226000004_allow_partial_and_empty_daily_plans.sql` before deploying. The save function stores zero to three roadmap entries and the news decision in one transaction, including the article when there is one. Requests for the same account and date reopen the saved checklist. Older saved days retain their existing tasks and news.
+Apply the Supabase migrations through `supabase/migrations/20261226000007_contact_form_milestone.sql` before deploying. The plan save function stores zero to three roadmap entries and the news decision in one transaction, including the article when there is one. Requests for the same account and date reopen the saved checklist. Older saved days retain their existing tasks and news.
+
+After a non-empty checklist is complete, **Fetch more** calls an authenticated Supabase function for up to four Full-Stack roadmap topics. It stops at the first unmet prerequisite. The database stores these assignments separately, checks the caller's saved progress and news, and serializes requests for the same day. Checking an extra uses the ordinary topic completion, so future plans use the same ordered queue. History shows extras checked on their assignment date in the local time zone used at fetch. Extras use the default roadmap catalog seeded from `data/full-stack-learning-path.json`. When that roadmap changes, update the catalog in a new migration.
 
 Run `npm run dev:agent` and `npm run dev` locally. Vite proxies `/api/today-plan` and the read-only `/api/task-selection` endpoint to the local agent. Use the same `LOCK_IN_AGENT_PORT` for both processes if you override the default port.
 

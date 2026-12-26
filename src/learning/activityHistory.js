@@ -1,6 +1,7 @@
 import aiConcepts from "../../data/ai-concepts.json" with { type: "json" };
 import { resolveRoadmapTasks } from "../../data/roadmapTopics.js";
 import { techNewsTopic } from "../../data/tech-news-topic.js";
+import { readDailyFullStackExtras } from "./dailyFullStackExtras.js";
 import { localPlanDate } from "./dailyPlanStore.js";
 
 const daysPerPage = 10;
@@ -61,7 +62,7 @@ export async function loadActivityHistory(client, { userId, before }) {
   const entries = pageDates.flatMap((date) => plans.get(date)?.tasks ?? []);
   const topicIds = [...new Set(entries.map(({ task }) => task.topicId).filter(Boolean))];
 
-  const [topicsResult, tasksResult] = await Promise.all([
+  const [topicsResult, tasksResult, extras] = await Promise.all([
     topicIds.length
       ? client.from("topic_completions").select("topic_id,completed_at").eq("user_id", userId).in("topic_id", topicIds)
       : { data: [] },
@@ -69,6 +70,7 @@ export async function loadActivityHistory(client, { userId, before }) {
       ? client.from("daily_task_completions").select("plan_date,slot,task_id,completed_at")
           .eq("user_id", userId).in("plan_date", pageDates)
       : { data: [] },
+    readDailyFullStackExtras(client, pageDates),
   ]);
   if (topicsResult.error) throw topicsResult.error;
   if (tasksResult.error) throw tasksResult.error;
@@ -80,17 +82,18 @@ export async function loadActivityHistory(client, { userId, before }) {
 
   const days = pageDates.flatMap((date) => {
     const plan = plans.get(date);
-    const items = (plan?.tasks ?? []).map(({ slot, task, required }) => {
+    const items = (plan?.tasks ?? []).flatMap(({ slot, task, required }) => {
       const timestamp = task.topicId
         ? topicTimes.get(task.topicId)
         : taskTimes.get(JSON.stringify([date, slot, task.id]));
-      return {
+      if (required === false && (!timestamp || localPlanDate(new Date(timestamp)) !== date)) return [];
+      return [{
         id: JSON.stringify([slot, task.id]),
         slot,
         title: task.title,
         extra: required === false,
         status: completedBy(timestamp, date) ? "Completed" : "Unfinished",
-      };
+      }];
     });
 
     const story = news.get(date);
@@ -102,6 +105,11 @@ export async function loadActivityHistory(client, { userId, before }) {
         extra: false,
         status: story.is_read ? "Read" : "Unread",
       });
+    }
+
+    for (const { entry, date: assignedDate, completedOn } of extras) {
+      if (assignedDate !== date || completedOn !== date) continue;
+      items.push({ id: entry.task.id, slot: "extras", title: entry.task.title, status: "Completed" });
     }
 
     return items.length || plan?.empty ? [{ date, items }] : [];

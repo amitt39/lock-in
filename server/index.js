@@ -36,6 +36,9 @@ createServer(async (req, res) => {
       options.duplex = "half";
     }
     const result = await handle(new Request(new URL(req.url, "http://localhost"), options));
+    if (/^[0-9a-f]{40}$/.test(env.RENDER_GIT_COMMIT)) {
+      res.setHeader("X-Lock-In-Commit", env.RENDER_GIT_COMMIT);
+    }
     res.writeHead(result.status, Object.fromEntries(result.headers));
     res.end(await result.text());
   } catch {

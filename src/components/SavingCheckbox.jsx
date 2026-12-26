@@ -1,14 +1,14 @@
 import { LoaderCircle } from "lucide-react";
 import TaskStatusMark from "./TaskStatusMark";
 
-export default function SavingCheckbox({ label, checked, saving, onChange }) {
+export default function SavingCheckbox({ label, checked, saving, disabled = false, onChange }) {
   return (
     <span className="relative mt-1 size-4 shrink-0">
       <input
         type="checkbox"
         aria-label={label}
         checked={checked}
-        disabled={saving}
+        disabled={saving || disabled}
         onChange={(event) => onChange(event.target.checked)}
         className={`block size-4 cursor-pointer appearance-none rounded-[3px] border border-muted bg-transparent checked:border-fg ${saving ? "opacity-0" : ""}`}
       />

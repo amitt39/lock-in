@@ -136,8 +136,9 @@ export default function TodayHistory({ userId, date, slotNames, timelineRef, tod
 function HistoryTaskGroups({ items, slotNames }) {
   const groups = new Map();
   for (const item of items) {
-    if (!groups.has(item.slot)) groups.set(item.slot, []);
-    groups.get(item.slot).push(item);
+    const slot = item.extra ? "extras" : item.slot;
+    if (!groups.has(slot)) groups.set(slot, []);
+    groups.get(slot).push(item);
   }
 
   return (
@@ -153,7 +154,6 @@ function HistoryTaskGroups({ items, slotNames }) {
                 <li key={item.id} className="flex items-start gap-3 px-3 py-1">
                   <TaskStatusMark done={done} className="mt-0.5 size-[18px] shrink-0 text-fg" />
                   <div className="min-w-0">
-                    {item.extra && <p className="text-xs text-muted">Extra</p>}
                     <p className="wrap-anywhere">{item.title}</p>
                     <span className="sr-only">{item.status}</span>
                   </div>
