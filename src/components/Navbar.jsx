@@ -38,7 +38,7 @@ function NavbarClock() {
   return (
     <div className="grid justify-items-center gap-0.5 whitespace-nowrap font-mono leading-tight text-muted tabular-nums">
       <time dateTime={time} className="text-sm max-[350px]:text-xs">{time}</time>
-      <time dateTime={date} className="text-xs">{[day, month, year].join(":")}</time>
+      <time dateTime={date} className="text-xs">{[day, month, year].join(".")}</time>
     </div>
   );
 }
