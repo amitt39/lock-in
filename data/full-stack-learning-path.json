@@ -178,6 +178,7 @@
         {"topicId":"fullstack-sql-and-postgresql-concept-postgresql-with-node-js","prerequisites":["fullstack-node-js-concept-introduction-to-node-js","fullstack-sql-and-postgresql-concept-crud-queries","fullstack-node-js-concept-environment-variables"]},
         {"topicId":"fullstack-sql-and-postgresql-concept-parameterized-queries","prerequisites":["fullstack-sql-and-postgresql-concept-postgresql-with-node-js","fullstack-validation-and-error-handling-concept-server-side-validation"]},
         {"topicId":"fullstack-sql-and-postgresql-exercise-implement-database-migrations","prerequisites":["fullstack-sql-and-postgresql-exercise-design-a-user-and-profile-schema","fullstack-sql-and-postgresql-concept-postgresql-with-node-js"]},
+        {"topicId":"fullstack-sql-and-postgresql-exercise-connect-node-js-to-postgresql","prerequisites":["fullstack-node-js-exercise-create-an-http-server-without-express","fullstack-sql-and-postgresql-exercise-implement-database-migrations"]},
         {"topicId":"fullstack-express-js-exercise-connect-express-to-postgresql","prerequisites":["fullstack-sql-and-postgresql-concept-parameterized-queries","fullstack-rest-api-design-exercise-implement-crud-endpoints","fullstack-sql-and-postgresql-exercise-implement-database-migrations"]}
       ]
     },

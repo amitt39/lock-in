@@ -144,12 +144,22 @@ async function catalogRows(file) {
     }));
 }
 
-test("the contact form catalog update matches Today and leaves the later roadmap in order", async () => {
+test("catalog migrations match Today and preserve the starter and later topic positions", async () => {
   const original = await catalogRows("20261226000005_daily_full_stack_extras.sql");
   const milestone = await catalogRows("20261226000007_contact_form_milestone.sql");
   assert.equal(milestone.length, 9);
-  const steps = [...milestone, ...original.slice(7).map((step) => ({ ...step, position: step.position + 2 }))];
-  assert.deepEqual(steps, fullStackPath.units.flatMap(({ steps }) => steps).map((step, index) => ({
-    prerequisiteOnly: false, ...step, position: index + 1,
-  })));
+  const nodePostgresql = await catalogRows("20261226000012_node_postgresql_exercise.sql");
+  assert.equal(nodePostgresql.length, 1);
+  const steps = [
+    ...milestone,
+    ...original.slice(7).map((step) => ({ ...step, position: step.position + 2 })),
+    ...nodePostgresql,
+  ];
+  assert.deepEqual(steps.map(({ position }) => position), steps.map((_, index) => index + 1));
+  const configured = fullStackPath.units.flatMap(({ steps }) => steps);
+  const added = new Set(nodePostgresql.map(({ topicId }) => topicId));
+  assert.deepEqual(steps.filter(({ topicId }) => !added.has(topicId)).map(({ topicId }) => topicId),
+    configured.filter(({ topicId }) => !added.has(topicId)).map(({ topicId }) => topicId));
+  assert.deepEqual(new Map(steps.map(({ position: _position, ...step }) => [step.topicId, step])),
+    new Map(configured.map((step) => [step.topicId, { prerequisiteOnly: false, ...step }])));
 });
