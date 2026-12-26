@@ -18,20 +18,17 @@
 }
 
 .focusedTree {
+  display: block;
   border-block-start: 1px solid var(--border);
   scrollbar-gutter: stable;
   --scroll-thumb: color-mix(in srgb, var(--text-muted) 40%, var(--border));
-}
-
-.focusedTree > .node:not(.bounded) {
-  grid-row: span 2;
 }
 
 .focusedTree > .node > .rowSlot {
   border-block-end: 1px solid var(--border);
 }
 
-.focusedTree > .node > .rowSlot > button {
+.focusedTree > .node > .rowSlot > a {
   min-block-size: 2.5rem;
   font-weight: 600;
 }
@@ -203,6 +200,36 @@
   content: none;
 }
 
+/* On phones the overview is the only scroll area. Reserving space for every
+   subject heading can leave an expanded module list only one line tall. */
+@media (max-width: 640px), (hover: none) and (pointer: coarse) and (max-height: 520px) {
+  .tree {
+    --indent: 1.125rem;
+    display: block;
+    overflow-x: hidden;
+  }
+
+  .tree > .bounded {
+    display: block;
+  }
+
+  .tree > .bounded > .panel[data-expanded="true"] {
+    min-block-size: 0;
+  }
+
+  .tree .branchScroll {
+    overflow: visible;
+  }
+
+  .tree .branchBlur {
+    display: none;
+  }
+
+  .tree .row {
+    min-block-size: 44px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .row,
   .panel,
@@ -212,5 +239,51 @@
   }
   .branchBlur {
     --branch-blur-duration: 0s;
+  }
+}
+
+.topicPage {
+  flex: 1;
+  min-block-size: 0;
+  min-inline-size: 0;
+  overflow-y: auto;
+  padding: 0.25rem 0.125rem 1rem;
+}
+
+.topicNavigation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem;
+}
+
+.topicNavLink {
+  display: flex;
+  min-inline-size: 0;
+  min-block-size: 3.5rem;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+}
+
+.topicNavLink[rel="next"] {
+  grid-column: 2;
+  flex-direction: row-reverse;
+  text-align: end;
+}
+
+.topicNavLink:is(:hover, :focus-visible) {
+  background-color: var(--tint);
+}
+
+@media (max-width: 400px) {
+  .topicNavigation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .topicNavLink[rel="next"] {
+    grid-column: 1;
   }
 }

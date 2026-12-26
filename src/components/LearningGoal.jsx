@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { readLearningGoal, saveLearningGoal } from "../learning/learningGoalStore";
 import { supabase } from "../supabase";
 import { LoadingStatus, Skeleton } from "./LoadingSkeleton";
+import styles from "./LearningGoal.module.css";
 
 const suggestion = {
   targetRole: "Junior Full-Stack Developer",
@@ -49,14 +50,14 @@ export default function LearningGoal({ userId }) {
         ref={dialog}
         aria-labelledby="goal-title"
         onClose={() => setStatus("closed")}
-        className="pointer-events-auto m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-lg border border-line bg-surface p-5 text-sm text-fg shadow-xl backdrop:bg-black/50 sm:p-6"
+        className="pointer-events-auto m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-1rem)] max-w-md min-w-0 overflow-x-hidden overflow-y-auto rounded-lg border border-line bg-surface p-4 text-sm text-fg shadow-xl backdrop:bg-black/50 sm:p-6"
       >
         <div className="mb-4 flex items-center justify-between gap-2">
           <h2 id="goal-title" className="text-xl font-semibold">Learning goal</h2>
           <button
             type="button"
             aria-label="Close learning goal"
-            className="-me-2 grid size-9 place-items-center rounded-md text-muted hover:bg-surface-raised hover:text-fg"
+            className="-me-2 grid size-9 shrink-0 place-items-center rounded-md text-muted hover:bg-surface-raised hover:text-fg"
             onClick={() => dialog.current.close()}
           >
             <X aria-hidden="true" className="size-5" />
@@ -130,9 +131,9 @@ function GoalForm({ userId, goal }) {
   }
 
   return (
-    <form className="grid gap-4" onSubmit={save} noValidate>
+    <form className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4" onSubmit={save} noValidate>
       {!hasGoal && <p className="text-muted">Edit these suggestions or save them as they are.</p>}
-      <label className="grid min-w-0 gap-1.5 font-medium">
+      <label className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5 font-medium">
         Target role
         <input
           className={fieldClass} name="targetRole" required readOnly={saving}
@@ -141,7 +142,7 @@ function GoalForm({ userId, goal }) {
           aria-describedby={error?.field === "targetRole" ? "goal-error" : undefined}
         />
       </label>
-      <label className="grid min-w-0 gap-1.5 font-medium">
+      <label className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5 font-medium">
         Primary goal
         <textarea
           className={`${fieldClass} resize-y`} rows={2} name="primaryGoal" required readOnly={saving}
@@ -150,8 +151,8 @@ function GoalForm({ userId, goal }) {
           aria-describedby={error?.field === "primaryGoal" ? "goal-error" : undefined}
         />
       </label>
-      <div className="grid min-w-0 gap-1.5">
-        <div className="flex min-h-6 items-center justify-between">
+      <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-1.5">
+        <div className="flex min-h-6 flex-wrap items-center justify-between gap-x-2">
           <label htmlFor="goal-date" className="font-medium">Target date <span className="text-muted">(optional)</span></label>
           {draft.targetDate && (
             <button type="button" aria-label="Clear target date" className="min-h-6 underline" disabled={saving}
@@ -162,13 +163,13 @@ function GoalForm({ userId, goal }) {
           )}
         </div>
         <input
-          id="goal-date" name="targetDate" type="date" className={fieldClass} readOnly={saving}
+          id="goal-date" name="targetDate" type="date" className={fieldClass + " " + styles.dateField} readOnly={saving}
           value={draft.targetDate ?? ""} onChange={(event) => edit("targetDate", event.target.value || null)}
           aria-describedby="goal-date-hint"
         />
         <p id="goal-date-hint" className="text-muted">This date is for planning only.</p>
       </div>
-      <p role="alert" id="goal-error" className="rounded-md bg-error-surface px-3 py-2 text-error empty:hidden">
+      <p role="alert" id="goal-error" className="rounded-md bg-error-surface px-3 py-2 text-error wrap-anywhere empty:hidden">
         {error?.message}
       </p>
       <div className="flex flex-wrap items-center justify-between gap-2">

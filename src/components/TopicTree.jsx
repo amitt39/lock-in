@@ -1,5 +1,6 @@
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
+import { ArrowLeft, ArrowRight, Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
+import { followTopicLink, moduleTopicEntries, topicViewHash } from "../learning/topicNavigation";
 import { priorityLabels } from "../topicPriorities";
 import GradualBlur from "./GradualBlur";
 import { Skeleton } from "./LoadingSkeleton";
@@ -76,7 +77,7 @@ function BranchViewport({ scrollRef, expanded, children }) {
   );
 }
 
-function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds, onSelectSubject, onOpenModule, containBranch }) {
+function TopicNode({ node, subjectIcon, completed, saving, onSetDone, expandedSubjectId, topicIds, onSelectSubject, onOpenModule, topicNavigation }) {
   const panelId = useId();
   const panelRef = useRef(null);
   const branchScrollRef = useRef(null);
@@ -85,13 +86,11 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
   const nestedIcon = Object.hasOwn(nestedIcons, node.icon) ? nestedIcons[node.icon] : null;
   const Icon = isSubject ? subjectIcon : nestedIcon;
   const topics = node.topics ?? [];
-  const isModule = !isSubject && Boolean(onOpenModule) && topics.length > 0;
-  // Subjects remain collapsible even before their curriculum is added.
-  const expandable = !isModule && (isSubject || topics.length > 0);
-  const hasChildren = expandable || isModule;
-  const bounded = isSubject || (containBranch && expandable);
-  const expanded = expandable && openPath[0] === node.id;
-  const showBranch = topics.length > 0 && (expanded || retainBranch);
+  const isModule = !isSubject && Boolean(onOpenModule);
+  const topicGroup = Boolean(topicNavigation && topics.length > 0);
+  const hasChildren = isSubject || isModule || topicGroup;
+  const expanded = isSubject && expandedSubjectId === node.id;
+  const showBranch = isSubject && topics.length > 0 && (expanded || retainBranch);
   if (expanded && showBranch && !retainBranch) setRetainBranch(true);
 
   useLayoutEffect(() => {
@@ -106,26 +105,29 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
     return () => { cancelled = true; };
   }, [expanded, retainBranch]);
 
-  const Row = hasChildren ? "button" : "div";
-  const buttonProps = hasChildren
-    ? {
-        type: "button",
-        "aria-expanded": expandable ? expanded : undefined,
-        "aria-controls": expandable ? panelId : undefined,
-        onClick: (event) => {
-          if (isModule) {
-            onOpenModule(node, event.currentTarget);
-            return;
-          }
-          if (isSubject) {
-            if (!expanded && branchScrollRef.current) branchScrollRef.current.scrollTop = 0;
-            onSelectSubject(node.id);
-            return;
-          }
-          setOpenPath(expanded ? [] : [node.id]);
-        },
+  function follow(event) {
+    const link = event.currentTarget;
+    followTopicLink(event, () => topicNavigation.open(node.id, link));
+  }
+
+  const Row = topicGroup ? "a" : (isSubject || isModule) ? "button" : "div";
+  const rowProps = topicGroup ? {
+    "data-topic-id": node.id,
+    href: topicNavigation.href(node.id),
+    onClick: follow,
+  } : isSubject || isModule ? {
+    type: "button",
+    "aria-expanded": isSubject ? expanded : undefined,
+    "aria-controls": isSubject ? panelId : undefined,
+    onClick: (event) => {
+      if (isModule) {
+        onOpenModule(node, event.currentTarget);
+      } else {
+        if (!expanded && branchScrollRef.current) branchScrollRef.current.scrollTop = 0;
+        onSelectSubject(node.id);
       }
-    : {};
+    },
+  } : {};
 
   const branch = showBranch && (
     <TopicList
@@ -133,17 +135,15 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
       completed={completed}
       saving={saving}
       onSetDone={onSetDone}
-      openPath={expanded ? openPath.slice(1) : []}
-      setOpenPath={setOpenPath && ((path) => setOpenPath([node.id, ...path]))}
-      onOpenModule={isSubject ? onOpenModule : undefined}
+      onOpenModule={onOpenModule}
     />
   );
 
   return (
-    <li className={`${isSubject ? "border-b border-line" : styles.node} ${bounded ? styles.bounded : ""}`}>
+    <li className={isSubject ? styles.bounded + " border-b border-line" : styles.node}>
       <div className={styles.rowSlot}>
         <Row
-          {...buttonProps}
+          {...rowProps}
           data-module-id={isModule ? node.id : undefined}
           className={`${styles.row} flex w-full items-center gap-2 py-2 ${isSubject ? "font-bold" : ""}`}
         >
@@ -155,7 +155,17 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
               className="shrink-0 text-muted"
             />
           )}
-          <span className="min-w-0 flex-1 wrap-anywhere">{node.title}</span>
+          {!hasChildren && topicNavigation ? (
+            <a
+              data-topic-id={node.id}
+              href={topicNavigation.href(node.id)}
+              onClick={follow}
+              className="flex min-h-7 min-w-0 flex-1 items-center justify-between gap-2 underline-offset-4 hover:underline focus-visible:underline"
+            >
+              <span className="min-w-0 wrap-anywhere">{node.title}</span>
+              <ChevronRight size={14} strokeWidth={1.5} aria-hidden="true" className="shrink-0 text-muted" />
+            </a>
+          ) : <span className="min-w-0 flex-1 wrap-anywhere">{node.title}</span>}
           {isSubject && (
             <span className="grid shrink-0 items-center text-right text-xs text-muted tabular-nums">
               <span aria-hidden="true" className="invisible col-start-1 row-start-1">
@@ -195,7 +205,7 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           )}
         </Row>
       </div>
-      {expandable && (
+      {isSubject && (
         <div
           id={panelId}
           ref={panelRef}
@@ -204,16 +214,14 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           aria-hidden={!expanded}
           inert={!expanded}
         >
-          {bounded && branch
-            ? <BranchViewport scrollRef={branchScrollRef} expanded={expanded}>{branch}</BranchViewport>
-            : branch}
+          {branch && <BranchViewport scrollRef={branchScrollRef} expanded={expanded}>{branch}</BranchViewport>}
         </div>
       )}
     </li>
   );
 }
 
-function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject, onSelectSubject, onOpenModule, containBranches, listRef, hidden, className = styles.branch }) {
+function TopicList({ nodes, expandedSubjectId, icons, completed, saving, onSetDone, topicIdsBySubject, onSelectSubject, onOpenModule, topicNavigation, listRef, hidden, className = styles.branch }) {
   return (
     <ul ref={listRef} hidden={hidden} className={className} role="list">
       {nodes.map((node) => (
@@ -225,45 +233,117 @@ function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onS
           saving={saving}
           onSetDone={onSetDone}
           topicIds={topicIdsBySubject?.get(node.id)}
-          openPath={openPath}
-          setOpenPath={setOpenPath}
+          expandedSubjectId={expandedSubjectId}
           onSelectSubject={onSelectSubject}
           onOpenModule={onOpenModule}
-          containBranch={containBranches}
+          topicNavigation={topicNavigation}
         />
       ))}
     </ul>
   );
 }
 
-function FocusedModule({ subject, module, completed, saving, onSetDone, onBack }) {
+function TopicIndexPage({ node, parentTitle, completed, saving, onSetDone, topicReturnTo, topicHref, onSelectTopic, onBack }) {
   const titleId = useId();
   const titleRef = useRef(null);
-  const [openPath, setOpenPath] = useState([]);
+  const listRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const link = topicReturnTo && listRef.current.querySelector(
+      '[data-topic-id="' + CSS.escape(topicReturnTo.topicId) + '"]',
+    );
+    if (link) {
+      listRef.current.scrollTop = topicReturnTo.scrollTop;
+      link.focus({ preventScroll: true });
+    } else {
+      titleRef.current.focus({ preventScroll: true });
+    }
+  }, [topicReturnTo]);
+
+  function openTopic(topicId) {
+    onSelectTopic(topicId, { topicId, scrollTop: listRef.current.scrollTop });
+  }
+
+  return (
+    <section aria-labelledby={titleId} className="flex min-h-0 min-w-0 flex-1 flex-col pt-3">
+      <button type="button" onClick={onBack} className="mb-3 inline-flex min-h-11 shrink-0 items-center gap-2 self-start rounded-sm text-left text-sm hover:underline">
+        <ArrowLeft size={16} className="shrink-0" aria-hidden="true" />
+        <span className="min-w-0 wrap-anywhere">Back to {parentTitle}</span>
+      </button>
+      <h1 id={titleId} ref={titleRef} tabIndex={-1} className="mb-4 shrink-0 text-xl font-semibold wrap-anywhere focus:outline-none">
+        {node.title}
+      </h1>
+      <TopicList
+        listRef={listRef}
+        className={styles.focusedTree}
+        nodes={node.topics}
+        completed={completed}
+        saving={saving}
+        onSetDone={onSetDone}
+        topicNavigation={{ href: topicHref, open: openTopic }}
+      />
+    </section>
+  );
+}
+
+function TopicDetail({ entry, previous, next, subject, parentTitle, completed, saving, onSetDone, topicHref, onSelectTopic, onBack }) {
+  const { node, groups } = entry;
+  const titleId = useId();
+  const titleRef = useRef(null);
 
   useLayoutEffect(() => {
     titleRef.current.focus({ preventScroll: true });
   }, []);
 
   return (
-    <section aria-labelledby={titleId} className="flex min-h-0 flex-1 flex-col pt-3">
-      <button type="button" onClick={onBack} className="mb-3 inline-flex min-h-9 shrink-0 items-center gap-2 self-start rounded-sm text-left text-sm hover:underline">
+    <section aria-labelledby={titleId} className={styles.topicPage}>
+      <button type="button" onClick={onBack}
+        className="inline-flex min-h-11 items-center gap-2 rounded-sm text-left text-sm text-muted hover:text-fg hover:underline">
         <ArrowLeft size={16} className="shrink-0" aria-hidden="true" />
-        Back to {subject.title}
+        <span className="min-w-0 wrap-anywhere">Back to {parentTitle}</span>
       </button>
-      <h1 id={titleId} ref={titleRef} tabIndex={-1} className="mb-4 shrink-0 text-xl font-semibold focus:outline-none">
-        {module.title}
-      </h1>
-      <TopicList
-        className={styles.focusedTree}
-        nodes={module.topics}
-        completed={completed}
-        saving={saving}
-        onSetDone={onSetDone}
-        openPath={openPath}
-        setOpenPath={setOpenPath}
-        containBranches
-      />
+      <header className="mt-3 min-w-0 border-b border-line pb-5">
+        <p className="text-sm text-muted wrap-anywhere">{[subject.title, ...groups].join(" / ")}</p>
+        <h1 id={titleId} ref={titleRef} tabIndex={-1}
+          className="mt-2 text-2xl leading-tight font-semibold wrap-anywhere focus:outline-none">
+          {node.title}
+        </h1>
+        {Object.hasOwn(priorityLabels, node.priority) && (
+          <div className="mt-3"><PriorityBadge priority={node.priority} /></div>
+        )}
+      </header>
+      {node.recurrence === "daily" ? <p className="py-5 text-sm text-muted">Assigned on Today</p> : (
+        <div className="py-4">
+          {completed === null ? <Skeleton className="h-6 w-36" /> : (
+            <label className="inline-flex min-h-11 items-center gap-3 text-sm">
+              <input type="checkbox" className="size-5 shrink-0 cursor-pointer disabled:cursor-wait"
+                checked={completed.has(node.id)} disabled={saving.has(node.id)}
+                onChange={(event) => onSetDone(node, event.target.checked)} />
+              {completed.has(node.id) ? "Completed" : "Mark as complete"}
+            </label>
+          )}
+        </div>
+      )}
+      {(previous || next) && (
+        <nav aria-label="Topic navigation" className={styles.topicNavigation}>
+          {[previous, next].map((neighbor, index) => {
+            if (!neighbor) return null;
+            const direction = index ? "Next topic" : "Previous topic";
+            const Arrow = index ? ArrowRight : ArrowLeft;
+            return (
+              <a key={neighbor.node.id} href={topicHref(neighbor.node.id)}
+                className={styles.topicNavLink} rel={index ? "next" : "prev"}
+                onClick={(event) => followTopicLink(event, () => onSelectTopic(neighbor.node.id))}>
+                <Arrow size={16} className="shrink-0 text-muted" aria-hidden="true" />
+                <span className="grid min-w-0 gap-1">
+                  <span className="text-xs text-muted">{direction}</span>
+                  <span className="wrap-anywhere">{neighbor.node.title}</span>
+                </span>
+              </a>
+            );
+          })}
+        </nav>
+      )}
     </section>
   );
 }
@@ -276,9 +356,16 @@ function collectLeafIds(nodes, ids = []) {
   return ids;
 }
 
-export default function TopicTree({ subjects, icons, completed, saving, onSetDone, subjectId, moduleId, returnTo, onSelectSubject, onSelectModule, onBack }) {
+export default function TopicTree({ subjects, icons, completed, saving, onSetDone, subjectId, moduleId, topicId, returnTo, topicReturnTo, onSelectSubject, onSelectModule, onSelectTopic, onBack }) {
   const subject = subjects.find((item) => item.id === subjectId);
   const module = subject?.topics?.find((item) => item.id === moduleId);
+  const entries = useMemo(() => module ? moduleTopicEntries(module) : [], [module]);
+  const selectedTopic = entries.find(({ node }) => node.id === topicId);
+  const group = selectedTopic?.node.topics?.length ? selectedTopic : null;
+  const leaf = group ? null : selectedTopic;
+  const siblings = leaf ? entries.filter(({ node, parent }) => !node.topics?.length && parent === leaf.parent) : [];
+  const siblingIndex = siblings.indexOf(leaf);
+  const topicHref = (id) => topicViewHash({ tab: "all", subjectId, moduleId, topicId: id });
   const overviewRef = useRef(null);
   const topicIdsBySubject = useMemo(
     () => new Map(subjects.map((subject) => [subject.id, collectLeafIds(subject.topics ?? [])])),
@@ -318,18 +405,37 @@ export default function TopicTree({ subjects, icons, completed, saving, onSetDon
         saving={saving}
         onSetDone={onSetDone}
         topicIdsBySubject={topicIdsBySubject}
-        openPath={subject ? [subject.id] : []}
+        expandedSubjectId={subject?.id}
         onSelectSubject={onSelectSubject}
         onOpenModule={openModule}
-      />
-      {module && (
-        <FocusedModule
-          subject={subject}
-          module={module}
+      />      {module && !leaf && (
+        <TopicIndexPage
+          key={group?.node.id ?? module.id}
+          node={group?.node ?? module}
+          parentTitle={group ? (group.parent ?? module).title : subject.title}
+          topicReturnTo={topicReturnTo}
+          topicHref={topicHref}
+          onSelectTopic={onSelectTopic}
           completed={completed}
           saving={saving}
           onSetDone={onSetDone}
-          onBack={onBack}
+          onBack={() => onBack(group?.parent?.id)}
+        />
+      )}
+      {leaf && (
+        <TopicDetail
+          key={leaf.node.id}
+          entry={leaf}
+          previous={siblings[siblingIndex - 1]}
+          next={siblings[siblingIndex + 1]}
+          subject={subject}
+          parentTitle={(leaf.parent ?? module).title}
+          completed={completed}
+          saving={saving}
+          onSetDone={onSetDone}
+          topicHref={topicHref}
+          onSelectTopic={onSelectTopic}
+          onBack={() => onBack(leaf.parent?.id)}
         />
       )}
     </>

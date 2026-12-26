@@ -7,11 +7,15 @@ import LearningGoal from "./components/LearningGoal";
 import MilestoneProposals from "./components/MilestoneProposals";
 import SignIn from "./components/SignIn";
 import { supabase } from "./supabase";
+import { readTopicView, topicViewHash } from "./learning/topicNavigation";
 
 const todayView = { tab: "today" };
 
 function readView() {
-  return window.history.state?.lockInView ?? todayView;
+  const saved = window.history.state?.lockInView;
+  const { hash } = window.location;
+  if (saved && (!hash || topicViewHash(saved) === hash)) return saved;
+  return readTopicView(hash) ?? todayView;
 }
 
 function App() {
@@ -29,36 +33,64 @@ function App() {
       setView(readView());
     }
     window.addEventListener("popstate", restoreView);
-    return () => window.removeEventListener("popstate", restoreView);
+    window.addEventListener("hashchange", restoreView);
+    return () => {
+      window.removeEventListener("popstate", restoreView);
+      window.removeEventListener("hashchange", restoreView);
+    };
   }, []);
 
   function navigate(next, replace = false) {
     if (goingBack.current) return;
     const state = { ...window.history.state, lockInView: next };
-    if (replace) window.history.replaceState(state, "");
-    else window.history.pushState(state, "");
+    const url = window.location.pathname + window.location.search + topicViewHash(next);
+    if (replace) window.history.replaceState(state, "", url);
+    else window.history.pushState(state, "", url);
     setView(next);
   }
 
-  function goBack() {
+  function goUp(parentTopicId) {
     if (goingBack.current) return;
-    goingBack.current = true;
-    window.history.back();
+    if (view.hasParent) {
+      goingBack.current = true;
+      window.history.back();
+      return;
+    }
+    const { subjectId, moduleId, topicId } = view;
+    navigate({
+      tab: "all",
+      ...(moduleId && { subjectId }),
+      ...(topicId && { moduleId }),
+      ...(parentTopicId && { topicId: parentTopicId }),
+    }, true);
   }
 
   function selectSubject(subjectId) {
     if (view.subjectId === subjectId) {
-      goBack();
+      goUp();
       return;
     }
     // Switching accordion sections keeps one subject entry above the overview.
-    navigate({ tab: "all", subjectId }, Boolean(view.subjectId));
+    navigate({ tab: "all", subjectId, hasParent: view.subjectId ? view.hasParent : true }, Boolean(view.subjectId));
   }
 
   function selectModule(moduleId, returnTo) {
     if (goingBack.current) return;
     window.history.replaceState({ ...window.history.state, lockInView: { ...view, returnTo } }, "");
-    navigate({ tab: "all", subjectId: view.subjectId, moduleId });
+    navigate({ tab: "all", subjectId: view.subjectId, moduleId, hasParent: true });
+  }
+
+  function selectTopic(topicId, topicReturnTo) {
+    if (goingBack.current) return;
+    if (topicReturnTo) {
+      window.history.replaceState({ ...window.history.state, lockInView: { ...view, topicReturnTo } }, "");
+    }
+    // Previous and Next share a history entry so Back returns to the topic list.
+    const replace = Boolean(view.topicId && !topicReturnTo);
+    navigate({
+      tab: "all", subjectId: view.subjectId, moduleId: view.moduleId, topicId,
+      hasParent: replace ? view.hasParent : true,
+    }, replace);
   }
 
   useLayoutEffect(() => {
@@ -160,7 +192,7 @@ function App() {
                     type="button"
                     aria-pressed={view.tab === name}
                     className={view.tab === name ? "font-bold underline" : "text-muted"}
-                    onClick={() => { if (view.tab !== name) navigate({ tab: name }); }}
+                    onClick={() => { if (view.tab !== name || (name === "all" && view.subjectId)) navigate({ tab: name }); }}
                   >
                     {name === "today" ? "Today" : "All topics"}
                   </button>
@@ -183,10 +215,13 @@ function App() {
                 userId={session.user.id}
                 subjectId={view.subjectId}
                 moduleId={view.moduleId}
+                topicId={view.topicId}
                 returnTo={view.returnTo}
+                topicReturnTo={view.topicReturnTo}
                 onSelectSubject={selectSubject}
                 onSelectModule={selectModule}
-                onBack={goBack}
+                onSelectTopic={selectTopic}
+                onBack={goUp}
               />
             )}
           </>

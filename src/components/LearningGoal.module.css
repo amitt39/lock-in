@@ -1,0 +1,10 @@
+.dateField {
+  display: block;
+  max-inline-size: 100%;
+  -webkit-min-logical-width: 0;
+}
+
+.dateField::-webkit-date-and-time-value {
+  min-inline-size: 0;
+  text-align: start;
+}

@@ -1,5 +1,5 @@
-import { Check, ClipboardList, LoaderCircle, X } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { ArrowLeft, Check, ChevronRight, ClipboardList, LoaderCircle, X } from "lucide-react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { findRoadmapTopic } from "../../data/roadmapTopics";
 import { approveMilestoneProposal, readMilestoneProposals } from "../learning/milestoneProposalStore";
 import { supabase } from "../supabase";
@@ -32,11 +32,13 @@ export default function MilestoneProposals({ userId }) {
       </button>
       <dialog
         ref={dialog} aria-labelledby="proposals-title" onClose={() => setOpen(false)}
-        className="pointer-events-auto m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-xl overflow-hidden rounded-lg border border-line bg-surface text-sm text-fg shadow-xl backdrop:bg-black/50 open:flex open:flex-col"
+        className="pointer-events-auto m-auto max-h-[calc(100dvh-1.5rem)] w-[calc(100%-1rem)] max-w-208 sm:w-[calc(100%-2rem)] overflow-hidden rounded-lg border border-line bg-surface text-sm text-fg shadow-xl backdrop:bg-black/50 open:flex open:flex-col"
       >
-        <div className="flex items-center justify-between gap-2 border-b border-line px-5 py-3">
-          <h2 id="proposals-title" className="text-lg font-semibold">Milestone proposals</h2>
-          <button type="button" className="-me-2 grid size-9 place-items-center rounded-md text-muted hover:bg-surface-raised hover:text-fg"
+        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-line px-4 py-2 sm:px-5">
+          <h2 id="proposals-title" className="flex min-w-0 items-center gap-2 text-lg font-semibold">
+            <ClipboardList aria-hidden="true" className="size-5 shrink-0 text-muted" /> Milestone proposals
+          </h2>
+          <button type="button" className="grid size-10 shrink-0 place-items-center rounded-md text-muted hover:bg-surface-raised hover:text-fg"
             aria-label="Close milestone proposals" onClick={() => dialog.current.close()}>
             <X aria-hidden="true" className="size-5" />
           </button>
@@ -54,6 +56,10 @@ function ProposalReview({ userId }) {
   const [busy, setBusy] = useState("");
   const [error, setError] = useState("");
   const pending = useRef(false);
+  const [onDetails, setOnDetails] = useState(false);
+  const detailsRef = useRef(null);
+  const listRef = useRef(null);
+  const restoreSelection = useRef(false);
   const proposal = rows?.find(({ id }) => id === selected) ?? rows?.[0];
 
   useEffect(() => {
@@ -64,6 +70,20 @@ function ProposalReview({ userId }) {
     );
     return () => { active = false; };
   }, [userId, loadAttempt]);
+
+  useLayoutEffect(() => {
+    if (onDetails) detailsRef.current?.focus({ preventScroll: true });
+    else if (restoreSelection.current) {
+      restoreSelection.current = false;
+      listRef.current?.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+    }
+  }, [onDetails, selected]);
+
+  function openProposal(id) {
+    setSelected(id);
+    setError("");
+    setOnDetails(true);
+  }
 
   async function save(action) {
     if (pending.current) return;
@@ -101,42 +121,93 @@ function ProposalReview({ userId }) {
     );
   }
 
+  if (!proposal && !importDraft) {
+    return <p className="p-5 text-muted">No milestone proposals yet.</p>;
+  }
+
+  const hasList = rows.length > 1;
+  const showDetails = !hasList || onDetails;
+  const predecessors = proposal?.draft.predecessors.map((id) => (
+    rows.find(({ draft }) => draft.id === id)?.draft.title ??
+    (id === "contact-form" ? "the contact form milestone" : "the previous milestone")
+  ));
+
   return (
-    <>
-      <div key={proposal?.id} className="min-h-0 overflow-y-auto overscroll-contain p-5 [scrollbar-width:thin]"
-        tabIndex={0} role="region" aria-label="Proposal details">
-        {rows.length > 1 && (
-          <select aria-label="Choose proposal" className="mb-4 w-full rounded-md border border-line bg-bg p-2"
-            value={proposal.id} disabled={Boolean(busy)}
-            onChange={(event) => { setSelected(event.target.value); setError(""); }}>
-            {rows.map(({ id, draft }) => <option key={id} value={id}>{draft.title}</option>)}
-          </select>
-        )}
-        {proposal ? <ProposalDetails draft={proposal.draft} /> : <p>No milestone proposals yet.</p>}
-      </div>
-      <div className="grid gap-2 border-t border-line px-5 py-3 empty:hidden">
-        {proposal && <p className="text-muted">After approval, new tasks unlock when you finish every step of the previous milestone. Saved tasks stay in place.</p>}
-        {error && <p className="text-error" role="alert">{error}</p>}
-        {(proposal || importDraft) && <div className="flex flex-wrap items-center gap-3">
-          <span role="status" className="flex items-center gap-1.5 font-medium">
-            {busy && <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />}
-            {busy === "import" ? "Importing…" : busy ? "Approving…" : proposal?.status === "approved"
-              ? <><Check aria-hidden="true" className="size-4" />Approved</>
-              : proposal && "Pending"}
-          </span>
-          {importDraft && (
-            <button type="button" className="min-h-8 text-muted underline hover:text-fg"
-              aria-disabled={Boolean(busy)} onClick={() => save("import")}>Import server draft</button>
-          )}
-          {proposal?.status === "pending" && (
-            <button type="button" aria-disabled={Boolean(busy)} onClick={() => save("approve")}
-              className="ms-auto min-h-11 rounded-md bg-fg px-4 py-2 font-semibold text-bg aria-disabled:cursor-wait">
-              Approve
+    <div className={hasList
+      ? "grid min-h-0 min-w-0 flex-1 overflow-hidden md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)]"
+      : "flex min-h-0 min-w-0 flex-1 flex-col"}>
+      {hasList && (
+        <div ref={listRef} className={showDetails
+          ? "hidden min-h-0 overflow-y-auto border-line p-3 md:block md:border-e"
+          : "min-h-0 overflow-y-auto border-line p-3 md:border-e"}>
+          <ul aria-label="Proposals" className="grid min-w-0 gap-1">
+            {rows.map((item) => (
+              <li key={item.id} className="min-w-0">
+                <button type="button" aria-pressed={proposal.id === item.id} disabled={Boolean(busy)}
+                  onClick={() => openProposal(item.id)}
+                  className="flex min-h-12 w-full min-w-0 items-center gap-3 rounded-md p-3 text-start hover:bg-surface-raised aria-pressed:bg-surface-raised">
+                  <span className="grid min-w-0 flex-1 gap-1">
+                    <span className="font-semibold wrap-anywhere">{item.draft.title}</span>
+                    <ProposalStatus status={item.status} />
+                  </span>
+                  <ChevronRight aria-hidden="true" className="size-4 shrink-0 text-muted" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <div className={showDetails ? "flex min-h-0 min-w-0 flex-1 flex-col" : "hidden min-h-0 min-w-0 md:flex md:flex-col"}>
+        <div key={proposal?.id}
+          className="min-h-0 min-w-0 flex-1 overflow-x-hidden overflow-y-auto overscroll-contain px-4 pt-4 pb-5 sm:px-6 [scrollbar-width:thin]"
+          tabIndex={0} role="region" aria-label="Proposal details">
+          {hasList && (
+            <button type="button"
+              className="mb-2 inline-flex min-h-10 items-center gap-2 text-muted hover:text-fg md:hidden"
+              onClick={() => { restoreSelection.current = true; setOnDetails(false); }}>
+              <ArrowLeft size={16} aria-hidden="true" />
+              All proposals
             </button>
           )}
-        </div>}
+          {proposal ? <ProposalDetails proposal={proposal} predecessors={predecessors} titleRef={detailsRef} /> :
+            <p>No milestone proposals yet.</p>}
+        </div>
+        {(error || importDraft || proposal?.status === "pending" || busy) && (
+          <div className="grid shrink-0 min-w-0 gap-2 border-t border-line bg-surface px-4 py-3 sm:px-6">
+            {error && <p className="text-error wrap-anywhere" role="alert">{error}</p>}
+            {proposal?.status === "pending" && (
+              <p className="text-xs text-muted">Unlocks after you finish the previous milestone.</p>
+            )}
+            <div className="flex min-w-0 flex-wrap items-center gap-2">
+              {busy && <span role="status" className="flex items-center gap-1.5 text-muted">
+                <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />
+                {busy === "import" ? "Importing…" : "Approving…"}
+              </span>}
+              {importDraft && (
+                <button type="button" className="min-h-8 text-muted underline hover:text-fg"
+                  aria-disabled={Boolean(busy)} onClick={() => save("import")}>Import server draft</button>
+              )}
+              {proposal?.status === "pending" && (
+                <button type="button" aria-disabled={Boolean(busy)} onClick={() => save("approve")}
+                  className="flex min-h-11 w-full items-center justify-center rounded-md bg-fg px-4 py-2 font-semibold text-bg aria-disabled:cursor-wait sm:ms-auto sm:w-auto">
+                  Approve
+                </button>
+              )}
+            </div>
+          </div>
+        )}
       </div>
-    </>
+    </div>
+  );
+}
+
+function ProposalStatus({ status }) {
+  const approved = status === "approved";
+  return (
+    <span className="inline-flex w-fit max-w-full items-center gap-1 rounded-full border border-line px-2 py-0.5 text-xs text-muted">
+      {approved && <Check aria-hidden="true" className="size-3 shrink-0" />}
+      {approved ? "Approved" : "Pending"}
+    </span>
   );
 }
 
@@ -144,43 +215,45 @@ function topicTitle(id) {
   return findRoadmapTopic(id)?.title ?? id;
 }
 
-function ProposalDetails({ draft }) {
+function ProposalDetails({ proposal, predecessors, titleRef }) {
+  const { draft, status } = proposal;
   return (
-    <article className="grid gap-5 [overflow-wrap:anywhere]">
-      <header>
-        {draft.predecessors.length > 0 && (
-          <p className="mb-1 text-muted">
-            After {draft.predecessors.map((id) => id === "contact-form" ? "the contact form milestone" : id.replaceAll("-", " ")).join(", ")}
-          </p>
-        )}
-        <h3 className="text-xl leading-snug font-semibold">{draft.title}</h3>
-        <p className="mt-2">{draft.outcome}</p>
+    <article className="grid min-w-0 gap-4 wrap-anywhere">
+      <header className="grid min-w-0 gap-2">
+        <ProposalStatus status={status} />
+        <h3 ref={titleRef} tabIndex={-1} className="text-xl leading-snug font-semibold focus:outline-none">{draft.title}</h3>
+        {predecessors.length > 0 && <p className="text-xs text-muted">After {predecessors.join(", ")}</p>}
+        <p>{draft.outcome}</p>
       </header>
-      <section>
-        <h4 className="mb-1 font-semibold">Why this helps</h4>
-        <p>{draft.why}</p>
+      <section className="grid gap-1 rounded-md border border-line bg-bg px-3 py-3">
+        <h4 className="font-semibold">Done when</h4>
+        <p className="text-muted">{draft.stoppingCondition}</p>
       </section>
-      <section>
-        <h4 className="font-semibold">Learning order</h4>
-        <ol className="ms-5 list-decimal divide-y divide-line marker:text-muted">
-          {draft.steps.map(({ topicId, prerequisites }) => (
-            <li key={topicId} className="py-2 ps-1">
-              {topicTitle(topicId)}
-              {prerequisites.length > 0 && (
-                <p className="mt-0.5 text-xs text-muted">Requires {prerequisites.map(topicTitle).join(", ")}</p>
-              )}
-            </li>
-          ))}
-        </ol>
+      <section className="grid gap-1">
+        <h4 className="font-semibold">Why this helps</h4>
+        <p className="text-muted">{draft.why}</p>
       </section>
-      <details className="rounded-md border border-line bg-bg px-3">
-        <summary className="cursor-pointer py-3 font-semibold">Practical exercise</summary>
-        <p className="pb-3 leading-relaxed whitespace-pre-line">{draft.practicalExercise}</p>
-      </details>
-      <section>
-        <h4 className="mb-1 font-semibold">Done when</h4>
-        <p>{draft.stoppingCondition}</p>
-      </section>
+      <div className="divide-y divide-line border-y border-line">
+        <details>
+          <summary className="min-h-11 cursor-pointer py-3 font-semibold">
+            Learning order <span className="ms-2 text-xs font-normal text-muted">{draft.steps.length} steps</span>
+          </summary>
+          <ol className="ms-5 list-decimal divide-y divide-line pb-2 marker:text-muted">
+            {draft.steps.map(({ topicId, prerequisites }) => (
+              <li key={topicId} className="py-2 ps-1">
+                {topicTitle(topicId)}
+                {prerequisites.length > 0 && (
+                  <p className="mt-0.5 text-xs text-muted">Requires {prerequisites.map(topicTitle).join(", ")}</p>
+                )}
+              </li>
+            ))}
+          </ol>
+        </details>
+        <details>
+          <summary className="min-h-11 cursor-pointer py-3 font-semibold">Practical exercise</summary>
+          <p className="pb-3 leading-relaxed whitespace-pre-line">{draft.practicalExercise}</p>
+        </details>
+      </div>
     </article>
   );
 }
