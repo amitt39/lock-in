@@ -84,6 +84,8 @@ Apply the Supabase migrations through `supabase/migrations/20261226000007_contac
 
 After a non-empty checklist is complete, **Fetch more** calls an authenticated Supabase function for up to four Full-Stack roadmap topics. It stops at the first unmet prerequisite. The database stores these assignments separately, checks the caller's saved progress and news, and serializes requests for the same day. Checking an extra uses the ordinary topic completion, so future plans use the same ordered queue. History shows extras checked on their assignment date in the local time zone used at fetch. Extras use the default roadmap catalog seeded from `data/full-stack-learning-path.json`. When that roadmap changes, update the catalog in a new migration.
 
+Unchecking an extra keeps it on Today. **Return to roadmap** removes today's assignment and clears its same-day All topics checkmark in one transaction. Fetch more can offer the topic again in prerequisite order. Each assignment gets a new ID so a delayed retry cannot remove a later assignment of the same topic.
+
 Run `npm run dev:agent` and `npm run dev` locally. Vite proxies `/api/today-plan` and the read-only `/api/task-selection` endpoint to the local agent. Use the same `LOCK_IN_AGENT_PORT` for both processes if you override the default port.
 
 In production, run `node server/index.js` on a Node host with the Supabase and model environment variables above. Route the frontend’s same-origin `POST /api/today-plan` to that server and forward its `Authorization` header. A static frontend needs this proxy or rewrite from its hosting platform. Keep the Groq key in the Node host’s environment. The separate `/api/task-selection` endpoint can still be used for read-only verification.

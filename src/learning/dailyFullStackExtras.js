@@ -1,4 +1,5 @@
 import { findRoadmapTopic } from "../../data/roadmapTopics.js";
+import { localPlanDate } from "./dailyPlanStore.js";
 import { completionKey } from "./todayChecklistStore.js";
 
 export function requiredChecklistComplete(checklist, newsStatus) {
@@ -16,10 +17,11 @@ export function latestExtrasComplete(extras) {
 }
 
 function resolveExtras(rows) {
-  return rows.flatMap(({ plan_date, topic_id, batch_start, completed_at, completed_on }) => {
+  return rows.flatMap(({ assignment_id, plan_date, topic_id, batch_start, completed_at, completed_on }) => {
     const topic = findRoadmapTopic(topic_id);
     if (!topic || topic.recurrence === "daily") return [];
     return [{
+      assignmentId: assignment_id,
       date: plan_date,
       batchStart: batch_start,
       entry: { slot: "extras", task: { id: topic_id, topicId: topic_id, title: topic.title }, required: false },
@@ -32,6 +34,18 @@ function resolveExtras(rows) {
 export async function readDailyFullStackExtras(client, dates) {
   if (dates.length === 0) return [];
   const { data, error } = await client.rpc("read_daily_full_stack_extras", { p_dates: dates });
+  if (error) throw error;
+  return resolveExtras(data);
+}
+
+// null tells Today to reopen the current day. An empty array is a successful return.
+export async function returnDailyFullStackExtra(client, { date, assignmentId }, today = localPlanDate) {
+  if (date !== today()) return null;
+  const { data, error } = await client.rpc("return_daily_full_stack_extra", {
+    p_plan_date: date,
+    p_assignment_id: assignmentId,
+  });
+  if (error?.code === "22023" && date !== today()) return null;
   if (error) throw error;
   return resolveExtras(data);
 }

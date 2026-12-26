@@ -1,11 +1,12 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ArrowDown, LoaderCircle } from "lucide-react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { ArrowDown, LoaderCircle, Undo2 } from "lucide-react";
 import { localPlanDate } from "../learning/dailyPlanStore";
 import {
   fetchDailyFullStackExtras,
   latestExtrasComplete,
   readDailyFullStackExtras,
   requiredChecklistComplete,
+  returnDailyFullStackExtra,
 } from "../learning/dailyFullStackExtras";
 import { openTodayChecklist } from "../learning/openTodayChecklist";
 import { completionKey, setTodayCompletion } from "../learning/todayChecklistStore";
@@ -27,7 +28,7 @@ const slotNames = {
 };
 
 export default function Today({ userId }) {
-  const [date, setDate] = useState(localPlanDate);
+  const [{ date, expiredReturn }, setDay] = useState(() => ({ date: localPlanDate() }));
   const timelineRef = useRef(null);
   const todayRef = useRef(null);
   const todayHeadingRef = useRef(null);
@@ -66,21 +67,24 @@ export default function Today({ userId }) {
     todayHeadingRef.current?.focus({ preventScroll: true });
   }
 
+  const refreshDate = useCallback((expiredReturn = false) => {
+    const nextDate = localPlanDate();
+    if (nextDate === date) return;
+    previousDayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
+    setDay({ date: nextDate, expiredReturn });
+  }, [date]);
 
   useEffect(() => {
-    function refreshDate() {
-      const nextDate = localPlanDate();
-      if (document.visibilityState !== "visible" || nextDate === date) return;
-      previousDayTop.current = todayRef.current?.getBoundingClientRect().top ?? null;
-      setDate(nextDate);
+    function refreshWhenVisible() {
+      if (document.visibilityState === "visible") refreshDate();
     }
-    window.addEventListener("focus", refreshDate);
-    document.addEventListener("visibilitychange", refreshDate);
+    window.addEventListener("focus", refreshWhenVisible);
+    document.addEventListener("visibilitychange", refreshWhenVisible);
     return () => {
-      window.removeEventListener("focus", refreshDate);
-      document.removeEventListener("visibilitychange", refreshDate);
+      window.removeEventListener("focus", refreshWhenVisible);
+      document.removeEventListener("visibilitychange", refreshWhenVisible);
     };
-  }, [date]);
+  }, [refreshDate]);
 
   return (
     <>
@@ -100,6 +104,8 @@ export default function Today({ userId }) {
           key={date}
           userId={userId}
           date={date}
+          expiredReturn={expiredReturn}
+          onExpiredReturn={() => refreshDate(true)}
           todayRef={todayRef}
           todayHeadingRef={todayHeadingRef}
         />
@@ -119,7 +125,7 @@ export default function Today({ userId }) {
   );
 }
 
-function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
+function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef, todayHeadingRef }) {
   const [checklist, setChecklist] = useState(undefined);
   const [loadError, setLoadError] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -132,8 +138,12 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
   const [fetchingExtras, setFetchingExtras] = useState(false);
   const [extrasFetchError, setExtrasFetchError] = useState(false);
   const [noEligibleExtras, setNoEligibleExtras] = useState(false);
+  const [returnStatus, setReturnStatus] = useState(expiredReturn ? { state: "expired" } : null);
   const pending = useRef(new Set());
   const extrasRequest = useRef(false);
+  const extrasList = useRef(null);
+  const fetchButton = useRef(null);
+  const focusAfterReturn = useRef(null);
 
   useEffect(() => {
     let active = true;
@@ -154,11 +164,22 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
   }, [userId, date, extrasAttempt]);
 
   const requiredDone = requiredChecklistComplete(checklist, newsStatus);
-  const canFetchExtras = requiredDone && latestExtrasComplete(extras) && saving.size === 0;
+  const returning = returnStatus?.state === "saving";
+  const canFetchExtras = requiredDone && latestExtrasComplete(extras) && saving.size === 0 && !returning;
+
+  useLayoutEffect(() => {
+    const index = focusAfterReturn.current;
+    if (index === null) return;
+    focusAfterReturn.current = null;
+    const boxes = extrasList.current?.querySelectorAll('input[type="checkbox"]');
+    const target = boxes?.[index] ?? boxes?.[index - 1] ?? fetchButton.current ?? todayHeadingRef.current;
+    target?.focus();
+  }, [extras, todayHeadingRef]);
 
   async function fetchMore() {
     if (!canFetchExtras || extrasRequest.current || pending.current.size) return;
     extrasRequest.current = true;
+    setReturnStatus(null);
     setFetchingExtras(true);
     setExtrasFetchError(false);
     setNoEligibleExtras(false);
@@ -171,6 +192,29 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
     } finally {
       extrasRequest.current = false;
       setFetchingExtras(false);
+    }
+  }
+
+  async function returnExtra(extra, button) {
+    if (extrasRequest.current || pending.current.size) return;
+    extrasRequest.current = true;
+    const { assignmentId, entry } = extra;
+    setReturnStatus({ state: "saving", assignmentId, title: entry.task.title });
+    setExtrasFetchError(false);
+    setNoEligibleExtras(false);
+    try {
+      const remaining = await returnDailyFullStackExtra(supabase, extra);
+      if (remaining === null) {
+        onExpiredReturn();
+        return;
+      }
+      if (document.activeElement === button) focusAfterReturn.current = extras.indexOf(extra);
+      setExtras(remaining);
+      setReturnStatus({ state: "returned", title: entry.task.title });
+    } catch {
+      setReturnStatus({ state: "failed", assignmentId });
+    } finally {
+      extrasRequest.current = false;
     }
   }
 
@@ -210,6 +254,11 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
 
   return (
     <TimelineDay date={date} label="Today" sectionRef={todayRef} headingRef={todayHeadingRef} className="min-h-[calc(100%-1.5rem)]">
+      {returnStatus?.state === "expired" && (
+        <p role="status" className="mb-3 px-3 text-sm">
+          The date changed. Yesterday’s extra wasn’t returned. Showing today’s checklist.
+        </p>
+      )}
       <LoadingStatus>{checklist === undefined && !loadError ? "Loading today's checklist…" : ""}</LoadingStatus>
       {loadError ? (
         <div className="flex items-center gap-3 py-3 text-sm">
@@ -234,20 +283,25 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
       {!loadError && checklist && (
         <>
           <LoadingStatus>{requiredDone && extras === null && !extrasLoadError ? "Loading Full-Stack extras…" : ""}</LoadingStatus>
+          <LoadingStatus>
+            {returning && `Returning ${returnStatus.title} to the roadmap…`}
+            {returnStatus?.state === "returned" && `${returnStatus.title} returned to the roadmap.`}
+          </LoadingStatus>
           {extras?.length > 0 && (
             <section className="mt-4">
               <h2 className="px-3 text-xs text-muted">{slotNames.extras}</h2>
-              <ul className="grid list-none">
-                {extras.map(({ entry, completed }) => (
-                  <li key={entry.task.id}>
-                    <TaskCheckbox
-                      entry={entry}
-                      done={completed}
-                      saving={saving.has(completionKey(entry))}
-                      disabled={fetchingExtras}
-                      onToggle={toggle}
-                    />
-                  </li>
+              <ul ref={extrasList} className="grid list-none">
+                {extras.map((extra) => (
+                  <ExtraTask
+                    key={extra.assignmentId ?? extra.entry.task.id}
+                    extra={extra}
+                    saving={saving.has(completionKey(extra.entry))}
+                    busy={fetchingExtras || returning}
+                    canReturn={saving.size === 0}
+                    status={returnStatus?.assignmentId === extra.assignmentId ? returnStatus?.state : null}
+                    onToggle={toggle}
+                    onReturn={returnExtra}
+                  />
                 ))}
               </ul>
             </section>
@@ -264,7 +318,7 @@ function DailyChecklist({ userId, date, todayRef, todayHeadingRef }) {
           )}
           {(canFetchExtras || fetchingExtras) && (
             <div className="mt-3 grid justify-items-start gap-2 px-3 text-sm">
-              <button type="button" onClick={fetchMore} aria-disabled={fetchingExtras}
+              <button ref={fetchButton} type="button" onClick={fetchMore} aria-disabled={fetchingExtras}
                 className="inline-flex items-center gap-2 rounded-md border border-line px-3 py-2 hover:bg-surface aria-disabled:cursor-wait">
                 {fetchingExtras && <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />}
                 {fetchingExtras ? "Fetching more…" : "Fetch more"}
@@ -298,6 +352,35 @@ function TaskCheckbox({ entry, done, saving, disabled, onToggle }) {
         </span>
       </span>
     </label>
+  );
+}
+
+function ExtraTask({ extra, saving, busy, canReturn, status, onToggle, onReturn }) {
+  const { entry, completed } = extra;
+  const returning = status === "saving";
+  const failed = status === "failed";
+  return (
+    <li className="grid items-start sm:grid-cols-[1fr_auto]">
+      <TaskCheckbox entry={entry} done={completed} saving={saving} disabled={busy} onToggle={onToggle} />
+      <button
+        type="button"
+        disabled={!extra.assignmentId || !canReturn || (busy && !returning)}
+        aria-disabled={returning}
+        onClick={(event) => onReturn(extra, event.currentTarget)}
+        className="ms-10 me-3 inline-flex min-h-8 items-center gap-1.5 justify-self-start rounded-sm text-xs text-muted hover:text-fg hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 aria-disabled:cursor-wait sm:ms-0"
+      >
+        {returning
+          ? <LoaderCircle aria-hidden="true" className="size-3.5 motion-safe:animate-spin" />
+          : <Undo2 aria-hidden="true" className="size-3.5" />}
+        {returning ? "Returning…" : failed ? "Retry return" : "Return to roadmap"}
+        <span className="sr-only">{` — ${entry.task.title}`}</span>
+      </button>
+      {failed && (
+        <p role="alert" className="col-span-full ms-10 me-3 mt-1.5 pb-1 text-sm text-error">
+          Could not return “{entry.task.title}”. Try again.
+        </p>
+      )}
+    </li>
   );
 }
 

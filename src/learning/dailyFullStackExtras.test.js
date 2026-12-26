@@ -7,12 +7,15 @@ import {
   latestExtrasComplete,
   readDailyFullStackExtras,
   requiredChecklistComplete,
+  returnDailyFullStackExtra,
 } from "./dailyFullStackExtras.js";
 import { completionKey } from "./todayChecklistStore.js";
 
 const date = "2026-12-26";
+const today = () => date;
 const intro = "fullstack-html-concept-introduction-to-html";
 const documentStructure = "fullstack-html-concept-html-document-structure";
+const assignmentId = "00000000-0000-4000-8000-000000000010";
 const required = { slot: "full-stack", task: { id: intro, topicId: intro }, required: true };
 const optional = { slot: "extras", task: { id: documentStructure, topicId: documentStructure }, required: false };
 
@@ -44,7 +47,7 @@ test("extras reopen from separate storage and retries send the same observed cou
       }
       assert.equal(name, "read_daily_full_stack_extras");
       return { data: [{
-        plan_date: date, topic_id: documentStructure,
+        assignment_id: assignmentId, plan_date: date, topic_id: documentStructure,
         batch_start: 1, completed_at: null, completed_on: null,
       }] };
     },
@@ -56,12 +59,70 @@ test("extras reopen from separate storage and retries send the same observed cou
   assert.deepEqual(requests[1][1], { p_plan_date: date, p_expected_count: 0, p_time_zone: "Asia/Kolkata" });
   assert.deepEqual(await readDailyFullStackExtras(client, [date]), fetched);
   assert.deepEqual(fetched, [{
+    assignmentId,
     date,
     batchStart: 1,
     entry: { ...optional, task: { ...optional.task, title: "HTML Document Structure" } },
     completed: false,
     completedOn: null,
   }]);
+});
+
+test("a failed return retries the original assignment and resolves the saved list just like refresh", async () => {
+  const original = { date, assignmentId };
+  const replacementId = "00000000-0000-4000-8000-000000000011";
+  const requests = [];
+  const client = {
+    async rpc(name, args) {
+      if (name === "return_daily_full_stack_extra") {
+        requests.push(args);
+        if (requests.length === 1) return { error: new Error("Unavailable") };
+      } else {
+        assert.equal(name, "read_daily_full_stack_extras");
+        assert.deepEqual(args, { p_dates: [date] });
+      }
+      return { data: [{
+        assignment_id: replacementId, plan_date: date, topic_id: documentStructure,
+        batch_start: 1, completed_at: "2026-12-26T12:00:00Z", completed_on: date,
+      }] };
+    },
+  };
+
+  await assert.rejects(returnDailyFullStackExtra(client, original, today), /Unavailable/);
+  const remaining = await returnDailyFullStackExtra(client, original, today);
+  assert.deepEqual(requests, Array(2).fill({ p_plan_date: date, p_assignment_id: assignmentId }));
+  assert.deepEqual(remaining, await readDailyFullStackExtras(client, [date]));
+  assert.equal(remaining[0].assignmentId, replacementId);
+  assert.equal(remaining[0].completed, true);
+});
+
+test("a Return click on yesterday's checklist requests a date refresh without a write", async () => {
+  const client = { rpc: () => assert.fail("A stale assignment must stay untouched") };
+  const result = await returnDailyFullStackExtra(client, { date, assignmentId }, () => "2026-12-27");
+  assert.equal(result, null);
+});
+
+test("a return rejected across local midnight requests a date refresh instead of a retry", async () => {
+  let localDate = date;
+  const client = {
+    async rpc() {
+      localDate = "2026-12-27";
+      return { error: { code: "22023", message: "Only today's extras can be returned" } };
+    },
+  };
+  const result = await returnDailyFullStackExtra(client, { date, assignmentId }, () => localDate);
+  assert.equal(result, null);
+});
+
+test("returning the only unfinished extra unlocks Fetch more if the required day is complete", async () => {
+  const client = { rpc: async () => ({ data: [] }) };
+  const remaining = await returnDailyFullStackExtra(client, { date, assignmentId }, today);
+  assert.deepEqual(remaining, []);
+  assert.equal(latestExtrasComplete(remaining), true);
+  const checklist = { plan: { tasks: [required], news_omitted: true }, completed: new Set() };
+  assert.equal(requiredChecklistComplete(checklist), false);
+  checklist.completed.add(completionKey(required));
+  assert.equal(requiredChecklistComplete(checklist), true);
 });
 
 test("the latest batch gates another fetch", () => {
