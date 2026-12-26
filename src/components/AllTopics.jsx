@@ -51,7 +51,7 @@ async function loadCompletions(userId, signal) {
   return completed;
 }
 
-export default function AllTopics({ userId }) {
+export default function AllTopics({ userId, subjectId, moduleId, returnTo, onSelectSubject, onSelectModule, onBack }) {
   const [completed, setCompleted] = useState(null);
   const [loadError, setLoadError] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -117,6 +117,12 @@ export default function AllTopics({ userId }) {
             completed={completed}
             saving={saving}
             onSetDone={setTopicDone}
+            subjectId={subjectId}
+            moduleId={moduleId}
+            returnTo={returnTo}
+            onSelectSubject={onSelectSubject}
+            onSelectModule={onSelectModule}
+            onBack={onBack}
           />
         </>
       )}

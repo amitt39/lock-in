@@ -6,13 +6,58 @@ import Today from "./components/Today";
 import SignIn from "./components/SignIn";
 import { supabase } from "./supabase";
 
+const todayView = { tab: "today" };
+
+function readView() {
+  return window.history.state?.lockInView ?? todayView;
+}
+
 function App() {
-  const [tab, setTab] = useState("today");
+  const [view, setView] = useState(readView);
   const [session, setSession] = useState(undefined);
   const [signingOut, setSigningOut] = useState(false);
   const [signOutError, setSignOutError] = useState("");
   const headerRef = useRef(null);
-  const showTimeline = Boolean(session && tab === "today");
+  const goingBack = useRef(false);
+  const showTimeline = Boolean(session && view.tab === "today");
+
+  useEffect(() => {
+    function restoreView() {
+      goingBack.current = false;
+      setView(readView());
+    }
+    window.addEventListener("popstate", restoreView);
+    return () => window.removeEventListener("popstate", restoreView);
+  }, []);
+
+  function navigate(next, replace = false) {
+    if (goingBack.current) return;
+    const state = { ...window.history.state, lockInView: next };
+    if (replace) window.history.replaceState(state, "");
+    else window.history.pushState(state, "");
+    setView(next);
+  }
+
+  function goBack() {
+    if (goingBack.current) return;
+    goingBack.current = true;
+    window.history.back();
+  }
+
+  function selectSubject(subjectId) {
+    if (view.subjectId === subjectId) {
+      goBack();
+      return;
+    }
+    // Switching accordion sections keeps one subject entry above the overview.
+    navigate({ tab: "all", subjectId }, Boolean(view.subjectId));
+  }
+
+  function selectModule(moduleId, returnTo) {
+    if (goingBack.current) return;
+    window.history.replaceState({ ...window.history.state, lockInView: { ...view, returnTo } }, "");
+    navigate({ tab: "all", subjectId: view.subjectId, moduleId });
+  }
 
   useLayoutEffect(() => {
     if (!showTimeline) return;
@@ -111,9 +156,9 @@ function App() {
                   <button
                     key={name}
                     type="button"
-                    aria-pressed={tab === name}
-                    className={tab === name ? "font-bold underline" : "text-muted"}
-                    onClick={() => setTab(name)}
+                    aria-pressed={view.tab === name}
+                    className={view.tab === name ? "font-bold underline" : "text-muted"}
+                    onClick={() => { if (view.tab !== name) navigate({ tab: name }); }}
                   >
                     {name === "today" ? "Today" : "All topics"}
                   </button>
@@ -128,7 +173,18 @@ function App() {
             {signOutError && <p role="alert" className="absolute inset-x-0 bottom-4 z-20 mx-auto w-fit rounded-md border border-line bg-surface px-3 py-2 text-sm">{signOutError}</p>}
             {showTimeline ? (
               <Today key={session.user.id} userId={session.user.id} />
-            ) : <AllTopics key={session.user.id} userId={session.user.id} />}
+            ) : (
+              <AllTopics
+                key={session.user.id}
+                userId={session.user.id}
+                subjectId={view.subjectId}
+                moduleId={view.moduleId}
+                returnTo={view.returnTo}
+                onSelectSubject={selectSubject}
+                onSelectModule={selectModule}
+                onBack={goBack}
+              />
+            )}
           </>
         )}
       </div>

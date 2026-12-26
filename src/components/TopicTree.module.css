@@ -1,4 +1,5 @@
-.tree {
+.tree,
+.focusedTree {
   --indent: clamp(1.25rem, 4vw, 1.75rem);
   --anchor: 9px;
   --row-inset: 8px;
@@ -12,7 +13,30 @@
   grid-auto-rows: max-content minmax(auto, max-content);
 }
 
-.subject {
+.tree[hidden] {
+  display: none;
+}
+
+.focusedTree {
+  border-block-start: 1px solid var(--border);
+  scrollbar-gutter: stable;
+  --scroll-thumb: color-mix(in srgb, var(--text-muted) 40%, var(--border));
+}
+
+.focusedTree > .node:not(.bounded) {
+  grid-row: span 2;
+}
+
+.focusedTree > .node > .rowSlot {
+  border-block-end: 1px solid var(--border);
+}
+
+.focusedTree > .node > .rowSlot > button {
+  min-block-size: 2.5rem;
+  font-weight: 600;
+}
+
+.bounded {
   display: grid;
   grid-row: span 2;
   grid-template-rows: subgrid;
@@ -76,13 +100,13 @@
   transition-duration: 200ms;
 }
 
-.subject > .panel {
+.bounded > .panel {
   min-block-size: 0;
   transition-property: grid-template-rows, min-block-size;
 }
 
 /* Keep the branch reachable if the headings alone exceed the viewport. */
-.subject > .panel[data-expanded="true"]:has(.subjectBranch) {
+.bounded > .panel[data-expanded="true"]:has(.branchScroll) {
   min-block-size: 1lh;
 }
 
@@ -92,7 +116,7 @@
   padding-inline-start: var(--indent);
 }
 
-.subjectViewport {
+.branchViewport {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -101,35 +125,44 @@
 }
 
 /* Wait for the panel to finish sizing so short lists do not flash a blur. */
-.subjectViewport:not([data-blur-ready]) > .subjectBlur {
+.branchViewport:not([data-blur-ready]) > .branchBlur {
   visibility: hidden;
 }
 
-.subjectBranch {
+:is(.branchScroll, .focusedTree) {
   min-block-size: 0;
   overflow-x: hidden;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: var(--border) transparent;
+  scrollbar-color: var(--scroll-thumb, var(--border)) transparent;
 }
 
 @supports selector(::-webkit-scrollbar) {
-  .subjectBranch {
+  :is(.branchScroll, .focusedTree) {
     scrollbar-width: auto;
     scrollbar-color: auto;
   }
 
-  .subjectBranch::-webkit-scrollbar {
+  :is(.branchScroll, .focusedTree)::-webkit-scrollbar {
     width: 6px;
   }
 
-  .subjectBranch::-webkit-scrollbar-track {
+  :is(.branchScroll, .focusedTree)::-webkit-scrollbar-track {
     background: transparent;
   }
 
-  .subjectBranch::-webkit-scrollbar-thumb {
-    background: var(--border);
+  :is(.branchScroll, .focusedTree)::-webkit-scrollbar-thumb {
+    background: var(--scroll-thumb, var(--border));
     border-radius: var(--radius-full);
+  }
+
+  :is(.branchScroll, .focusedTree)::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  .focusedTree ::-webkit-scrollbar-thumb:hover,
+  .focusedTree::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
   }
 }
 
@@ -165,6 +198,11 @@
   border-end-start-radius: 7px;
 }
 
+.focusedTree > .node::before,
+.focusedTree > .node > .rowSlot::before {
+  content: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .row,
   .panel,
@@ -172,7 +210,7 @@
   .chevron {
     transition: none;
   }
-  .subjectBlur {
-    --subject-blur-duration: 0s;
+  .branchBlur {
+    --branch-blur-duration: 0s;
   }
 }

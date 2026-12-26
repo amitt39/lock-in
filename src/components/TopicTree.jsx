@@ -1,5 +1,5 @@
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
+import { ArrowLeft, Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
 import { priorityLabels } from "../topicPriorities";
 import GradualBlur from "./GradualBlur";
 import { Skeleton } from "./LoadingSkeleton";
@@ -15,7 +15,7 @@ function PriorityBadge({ priority }) {
   );
 }
 
-function SubjectViewport({ scrollRef, expanded, children }) {
+function BranchViewport({ scrollRef, expanded, children }) {
   const viewportRef = useRef(null);
 
   useLayoutEffect(() => {
@@ -53,8 +53,8 @@ function SubjectViewport({ scrollRef, expanded, children }) {
   }, [expanded, scrollRef]);
 
   return (
-    <div className={styles.subjectViewport} ref={viewportRef}>
-      <div className={styles.subjectBranch} ref={scrollRef}>
+    <div className={styles.branchViewport} ref={viewportRef}>
+      <div className={styles.branchScroll} ref={scrollRef} data-topic-scroll>
         {children}
       </div>
       {expanded && ["top", "bottom"].map((position) => (
@@ -66,9 +66,9 @@ function SubjectViewport({ scrollRef, expanded, children }) {
           tint="color-mix(in srgb, var(--bg) 78%, transparent)"
           container={scrollRef}
           autoHide
-          duration="var(--subject-blur-duration, 0.3s)"
+          duration="var(--branch-blur-duration, 0.3s)"
           zIndex={1}
-          className={styles.subjectBlur}
+          className={styles.branchBlur}
           style={{ right: "var(--scrollbar-width, 0px)" }}
         />
       ))}
@@ -76,17 +76,20 @@ function SubjectViewport({ scrollRef, expanded, children }) {
   );
 }
 
-function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds }) {
+function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, setOpenPath, topicIds, onSelectSubject, onOpenModule, containBranch }) {
   const panelId = useId();
   const panelRef = useRef(null);
-  const subjectScrollRef = useRef(null);
+  const branchScrollRef = useRef(null);
   const [retainBranch, setRetainBranch] = useState(false);
   const isSubject = topicIds !== undefined;
   const nestedIcon = Object.hasOwn(nestedIcons, node.icon) ? nestedIcons[node.icon] : null;
   const Icon = isSubject ? subjectIcon : nestedIcon;
   const topics = node.topics ?? [];
+  const isModule = !isSubject && Boolean(onOpenModule) && topics.length > 0;
   // Subjects remain collapsible even before their curriculum is added.
-  const expandable = isSubject || topics.length > 0;
+  const expandable = !isModule && (isSubject || topics.length > 0);
+  const hasChildren = expandable || isModule;
+  const bounded = isSubject || (containBranch && expandable);
   const expanded = expandable && openPath[0] === node.id;
   const showBranch = topics.length > 0 && (expanded || retainBranch);
   if (expanded && showBranch && !retainBranch) setRetainBranch(true);
@@ -103,15 +106,21 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
     return () => { cancelled = true; };
   }, [expanded, retainBranch]);
 
-  const Row = expandable ? "button" : "div";
-  const buttonProps = expandable
+  const Row = hasChildren ? "button" : "div";
+  const buttonProps = hasChildren
     ? {
         type: "button",
-        "aria-expanded": expanded,
-        "aria-controls": panelId,
-        onClick: () => {
-          if (!expanded && subjectScrollRef.current) {
-            subjectScrollRef.current.scrollTop = 0;
+        "aria-expanded": expandable ? expanded : undefined,
+        "aria-controls": expandable ? panelId : undefined,
+        onClick: (event) => {
+          if (isModule) {
+            onOpenModule(node, event.currentTarget);
+            return;
+          }
+          if (isSubject) {
+            if (!expanded && branchScrollRef.current) branchScrollRef.current.scrollTop = 0;
+            onSelectSubject(node.id);
+            return;
           }
           setOpenPath(expanded ? [] : [node.id]);
         },
@@ -125,15 +134,17 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
       saving={saving}
       onSetDone={onSetDone}
       openPath={expanded ? openPath.slice(1) : []}
-      setOpenPath={(path) => setOpenPath([node.id, ...path])}
+      setOpenPath={setOpenPath && ((path) => setOpenPath([node.id, ...path]))}
+      onOpenModule={isSubject ? onOpenModule : undefined}
     />
   );
 
   return (
-    <li className={isSubject ? `${styles.subject} border-b border-line` : styles.node}>
+    <li className={`${isSubject ? "border-b border-line" : styles.node} ${bounded ? styles.bounded : ""}`}>
       <div className={styles.rowSlot}>
         <Row
           {...buttonProps}
+          data-module-id={isModule ? node.id : undefined}
           className={`${styles.row} flex w-full items-center gap-2 py-2 ${isSubject ? "font-bold" : ""}`}
         >
           {Icon && (
@@ -159,16 +170,16 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
               )}
             </span>
           )}
-          {expandable && (
+          {hasChildren && (
             <ChevronRight aria-hidden="true" size={16} strokeWidth={1.5} className={styles.chevron} />
           )}
-          {!expandable && Object.hasOwn(priorityLabels, node.priority) && (
+          {!hasChildren && Object.hasOwn(priorityLabels, node.priority) && (
             <PriorityBadge priority={node.priority} />
           )}
-          {!expandable && node.recurrence === "daily" && (
+          {!hasChildren && node.recurrence === "daily" && (
             <span className="shrink-0 text-xs text-muted">On Today</span>
           )}
-          {!expandable && node.recurrence !== "daily" && (
+          {!hasChildren && node.recurrence !== "daily" && (
             completed === null ? (
               <Skeleton className="size-4 shrink-0" />
             ) : (
@@ -193,8 +204,8 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           aria-hidden={!expanded}
           inert={!expanded}
         >
-          {isSubject && branch
-            ? <SubjectViewport scrollRef={subjectScrollRef} expanded={expanded}>{branch}</SubjectViewport>
+          {bounded && branch
+            ? <BranchViewport scrollRef={branchScrollRef} expanded={expanded}>{branch}</BranchViewport>
             : branch}
         </div>
       )}
@@ -202,9 +213,9 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
   );
 }
 
-function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject }) {
+function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onSetDone, topicIdsBySubject, onSelectSubject, onOpenModule, containBranches, listRef, hidden, className = styles.branch }) {
   return (
-    <ul className={topicIdsBySubject ? styles.tree : styles.branch} role="list">
+    <ul ref={listRef} hidden={hidden} className={className} role="list">
       {nodes.map((node) => (
         <TopicNode
           key={node.id}
@@ -216,9 +227,44 @@ function TopicList({ nodes, openPath, setOpenPath, icons, completed, saving, onS
           topicIds={topicIdsBySubject?.get(node.id)}
           openPath={openPath}
           setOpenPath={setOpenPath}
+          onSelectSubject={onSelectSubject}
+          onOpenModule={onOpenModule}
+          containBranch={containBranches}
         />
       ))}
     </ul>
+  );
+}
+
+function FocusedModule({ subject, module, completed, saving, onSetDone, onBack }) {
+  const titleId = useId();
+  const titleRef = useRef(null);
+  const [openPath, setOpenPath] = useState([]);
+
+  useLayoutEffect(() => {
+    titleRef.current.focus({ preventScroll: true });
+  }, []);
+
+  return (
+    <section aria-labelledby={titleId} className="flex min-h-0 flex-1 flex-col pt-3">
+      <button type="button" onClick={onBack} className="mb-3 inline-flex min-h-9 shrink-0 items-center gap-2 self-start rounded-sm text-left text-sm hover:underline">
+        <ArrowLeft size={16} className="shrink-0" aria-hidden="true" />
+        Back to {subject.title}
+      </button>
+      <h1 id={titleId} ref={titleRef} tabIndex={-1} className="mb-4 shrink-0 text-xl font-semibold focus:outline-none">
+        {module.title}
+      </h1>
+      <TopicList
+        className={styles.focusedTree}
+        nodes={module.topics}
+        completed={completed}
+        saving={saving}
+        onSetDone={onSetDone}
+        openPath={openPath}
+        setOpenPath={setOpenPath}
+        containBranches
+      />
+    </section>
   );
 }
 
@@ -230,23 +276,62 @@ function collectLeafIds(nodes, ids = []) {
   return ids;
 }
 
-export default function TopicTree({ subjects, icons, completed, saving, onSetDone }) {
-  const [openPath, setOpenPath] = useState([]);
+export default function TopicTree({ subjects, icons, completed, saving, onSetDone, subjectId, moduleId, returnTo, onSelectSubject, onSelectModule, onBack }) {
+  const subject = subjects.find((item) => item.id === subjectId);
+  const module = subject?.topics?.find((item) => item.id === moduleId);
+  const overviewRef = useRef(null);
   const topicIdsBySubject = useMemo(
     () => new Map(subjects.map((subject) => [subject.id, collectLeafIds(subject.topics ?? [])])),
     [subjects],
   );
 
+  function openModule(module, row) {
+    const subjectScroll = row.closest("[data-topic-scroll]");
+    onSelectModule(module.id, {
+      moduleId: module.id,
+      subjectTop: subjectScroll.scrollTop,
+      overviewTop: overviewRef.current.scrollTop,
+    });
+  }
+
+  useLayoutEffect(() => {
+    if (module || !returnTo) return;
+
+    const { moduleId, subjectTop, overviewTop } = returnTo;
+    const row = overviewRef.current.querySelector(`[data-module-id="${CSS.escape(moduleId)}"]`);
+    if (!row) return;
+    overviewRef.current.scrollTop = overviewTop;
+    row.closest("[data-topic-scroll]").scrollTop = subjectTop;
+    row.focus({ preventScroll: true });
+  }, [module, returnTo]);
+
   return (
-    <TopicList
-      nodes={subjects}
-      icons={icons}
-      completed={completed}
-      saving={saving}
-      onSetDone={onSetDone}
-      topicIdsBySubject={topicIdsBySubject}
-      openPath={openPath}
-      setOpenPath={setOpenPath}
-    />
+    <>
+      {/* Keep the overview mounted so its expanded branch and rows survive the focused view. */}
+      <TopicList
+        listRef={overviewRef}
+        hidden={Boolean(module)}
+        className={styles.tree}
+        nodes={subjects}
+        icons={icons}
+        completed={completed}
+        saving={saving}
+        onSetDone={onSetDone}
+        topicIdsBySubject={topicIdsBySubject}
+        openPath={subject ? [subject.id] : []}
+        onSelectSubject={onSelectSubject}
+        onOpenModule={openModule}
+      />
+      {module && (
+        <FocusedModule
+          subject={subject}
+          module={module}
+          completed={completed}
+          saving={saving}
+          onSetDone={onSetDone}
+          onBack={onBack}
+        />
+      )}
+    </>
   );
 }
