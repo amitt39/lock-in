@@ -16,6 +16,14 @@
   --olive-900: #1d1d16;
   --olive-950: #0c0c09;
 
+  /* Red */
+  --red-100: #ffebeb;
+  --red-300: #ffa6a6;
+  --red-400: #ee8282;
+  --red-600: #c33d3d;
+  --red-700: #a42525;
+  --red-950: #3b2222;
+
   /* Roles */
   --bg: var(--olive-950);
   --surface: var(--olive-900);
@@ -23,6 +31,9 @@
   --text: var(--olive-100);
   --text-muted: var(--olive-400);
   --border: var(--olive-700);
+  --error-text: var(--red-300);
+  --error-border: var(--red-400);
+  --error-surface: var(--red-950);
   --tint: rgb(171 171 156 / 0.1);
   --tint-strong: rgb(171 171 156 / 0.2);
 
@@ -56,6 +67,9 @@
   --text: var(--olive-800);
   --text-muted: var(--olive-600);
   --border: var(--olive-300);
+  --error-text: var(--red-700);
+  --error-border: var(--red-600);
+  --error-surface: var(--red-100);
   --tint: rgb(43 43 34 / 0.05);
   --tint-strong: rgb(43 43 34 / 0.1);
 }
@@ -67,6 +81,9 @@
   --color-fg: var(--text);
   --color-muted: var(--text-muted);
   --color-line: var(--border);
+  --color-error: var(--error-text);
+  --color-error-line: var(--error-border);
+  --color-error-surface: var(--error-surface);
   --font-sans: "Schibsted Grotesk", sans-serif;
   --font-mono: "Sono", monospace;
 }

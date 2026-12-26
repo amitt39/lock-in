@@ -1,6 +1,7 @@
-import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
 import { priorityLabels } from "../topicPriorities";
+import GradualBlur from "./GradualBlur";
 import { Skeleton } from "./LoadingSkeleton";
 import styles from "./TopicTree.module.css";
 
@@ -14,53 +15,63 @@ function PriorityBadge({ priority }) {
   );
 }
 
-function SubjectViewport({ scrollRef, children }) {
+function SubjectViewport({ scrollRef, expanded, children }) {
   const viewportRef = useRef(null);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const viewport = viewportRef.current;
     const scroller = scrollRef.current;
     const panel = viewport.parentElement;
 
-    function updateEdges() {
-      const { clientHeight, scrollHeight, scrollTop } = scroller;
-      const remaining = scrollHeight - clientHeight;
+    function measureViewport() {
+      // Keep the overlay off the scrollbar, including platforms with overlay scrollbars.
+      const scrollbarWidth = scroller.offsetWidth - scroller.clientWidth || 8;
+      viewport.style.setProperty("--scrollbar-width", `${scrollbarWidth}px`);
       const opening = panel.getAnimations().some(
         (animation) => animation.transitionProperty === "grid-template-rows",
       );
-      const overflows = panel.dataset.expanded === "true" && !opening && clientHeight > 0 && remaining > 1;
-      viewport.toggleAttribute("data-more-above", overflows && scrollTop > 0.5);
-      viewport.toggleAttribute("data-more-below", overflows && remaining - scrollTop > 1);
+      const overflows = scroller.scrollHeight - scroller.clientHeight > 1;
+      viewport.toggleAttribute("data-blur-ready", !opening && overflows);
     }
 
     function onPanelTransition(event) {
-      if (event.target === panel && event.propertyName === "grid-template-rows") updateEdges();
+      if (event.target === panel && event.propertyName === "grid-template-rows") measureViewport();
     }
 
-    // Content height can change independently of the scrollport as modules open.
-    const observer = new ResizeObserver(() => {
-      // Overlay scrollbars can have no layout width.
-      const scrollbarWidth = scroller.offsetWidth - scroller.clientWidth || 8;
-      viewport.style.setProperty("--scrollbar-width", `${scrollbarWidth}px`);
-      updateEdges();
-    });
+    measureViewport();
+    const observer = new ResizeObserver(measureViewport);
     observer.observe(scroller);
     observer.observe(scroller.firstElementChild);
-    scroller.addEventListener("scroll", updateEdges, { passive: true });
     panel.addEventListener("transitionend", onPanelTransition);
+    panel.addEventListener("transitioncancel", onPanelTransition);
 
     return () => {
       observer.disconnect();
-      scroller.removeEventListener("scroll", updateEdges);
       panel.removeEventListener("transitionend", onPanelTransition);
+      panel.removeEventListener("transitioncancel", onPanelTransition);
     };
-  }, [scrollRef]);
+  }, [expanded, scrollRef]);
 
   return (
     <div className={styles.subjectViewport} ref={viewportRef}>
       <div className={styles.subjectBranch} ref={scrollRef}>
         {children}
       </div>
+      {expanded && ["top", "bottom"].map((position) => (
+        <GradualBlur
+          key={position}
+          position={position}
+          height="min(2rem, 50%)"
+          strength={1.6}
+          tint="color-mix(in srgb, var(--bg) 78%, transparent)"
+          container={scrollRef}
+          autoHide
+          duration="var(--subject-blur-duration, 0.3s)"
+          zIndex={1}
+          className={styles.subjectBlur}
+          style={{ right: "var(--scrollbar-width, 0px)" }}
+        />
+      ))}
     </div>
   );
 }
@@ -183,7 +194,7 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, openPath, 
           inert={!expanded}
         >
           {isSubject && branch
-            ? <SubjectViewport scrollRef={subjectScrollRef}>{branch}</SubjectViewport>
+            ? <SubjectViewport scrollRef={subjectScrollRef} expanded={expanded}>{branch}</SubjectViewport>
             : branch}
         </div>
       )}

@@ -100,34 +100,9 @@
   overflow: clip;
 }
 
-.subjectViewport::before,
-.subjectViewport::after {
-  position: absolute;
-  inset-inline: 0 var(--scrollbar-width, 0px);
-  block-size: min(32px, 50%);
-  z-index: 1;
-  pointer-events: none;
-  backdrop-filter: blur(5px);
-  mask-image: linear-gradient(var(--fade-direction), #000, rgb(0 0 0 / 55%) 45%, transparent);
-  background: linear-gradient(var(--fade-direction), color-mix(in srgb, var(--bg) 78%, transparent), transparent);
-  opacity: 0;
-  transition: opacity 200ms ease-out;
-  content: "";
-}
-
-.subjectViewport::before {
-  --fade-direction: to bottom;
-  inset-block-start: 0;
-}
-
-.subjectViewport::after {
-  --fade-direction: to top;
-  inset-block-end: 0;
-}
-
-.panel[data-expanded="true"] > .subjectViewport[data-more-above]::before,
-.panel[data-expanded="true"] > .subjectViewport[data-more-below]::after {
-  opacity: 1;
+/* Wait for the panel to finish sizing so short lists do not flash a blur. */
+.subjectViewport:not([data-blur-ready]) > .subjectBlur {
+  visibility: hidden;
 }
 
 .subjectBranch {
@@ -194,9 +169,10 @@
   .row,
   .panel,
   .panel[data-expanded="true"],
-  .chevron,
-  .subjectViewport::before,
-  .subjectViewport::after {
+  .chevron {
     transition: none;
+  }
+  .subjectBlur {
+    --subject-blur-duration: 0s;
   }
 }
