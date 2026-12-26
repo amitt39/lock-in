@@ -2,6 +2,9 @@ import logoLight from "/src/assets/logoLight.svg";
 import logoDark from "/src/assets/logoDark.svg";
 import { Sun, Moon } from "lucide-react";
 import { useState, useEffect } from "react";
+import { localPlanDate } from "../learning/dailyPlanStore";
+
+const monthFormat = new Intl.DateTimeFormat("en-US", { month: "short" });
 
 function formatTime(date) {
   return [date.getHours(), date.getMinutes(), date.getSeconds()]
@@ -10,14 +13,18 @@ function formatTime(date) {
 }
 
 function NavbarClock() {
-  const [time, setTime] = useState(() => formatTime(new Date()));
+  const [now, setNow] = useState(() => new Date());
+  const time = formatTime(now);
+  const date = localPlanDate(now);
+  const [year, , day] = date.split("-");
+  const month = monthFormat.format(now).toUpperCase();
 
   useEffect(() => {
     let timeout;
     function tick() {
       clearTimeout(timeout);
       const now = new Date();
-      setTime(formatTime(now));
+      setNow(now);
       timeout = setTimeout(tick, 1000 - now.getMilliseconds());
     }
     tick();
@@ -29,9 +36,10 @@ function NavbarClock() {
   }, []);
 
   return (
-    <time dateTime={time} className="whitespace-nowrap font-mono text-sm text-muted tabular-nums max-[350px]:text-xs">
-      {time}
-    </time>
+    <div className="grid justify-items-center gap-0.5 whitespace-nowrap font-mono leading-tight text-muted tabular-nums">
+      <time dateTime={time} className="text-sm max-[350px]:text-xs">{time}</time>
+      <time dateTime={date} className="text-xs">{[day, month, year].join(":")}</time>
+    </div>
   );
 }
 
