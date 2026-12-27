@@ -11,19 +11,12 @@ Open Today, see what to do, and manually check each task off when it is done. Fu
 - DSA assigns one concept or pattern per open day in practice-roadmap order. The learner studies on Striver, practices on LeetCode, and checks off the assigned topic manually.
 - Every task in Today refers to a predefined item in All topics. Tech news is a recurring roadmap item with a new article attached when available. The read check belongs to that day, outside permanent topic progress.
 - Tech news selects one recent story you haven’t seen from practical Full-Stack and AI articles. The picked story and its manual read status are saved per account and date. Today saves the remaining learning tasks when the feed loads successfully without an eligible story. With no active slots, Today saves an empty checklist without calling the model.
-- Save one checklist per account and local date when a plan is first generated. Reopening the same day restores that checklist instead of picking different tasks.
+- Save one checklist per account and learning day when a plan is first generated. Reopening the same day restores that checklist instead of picking different tasks.
 - Save manual completion and undo. Share curriculum completion with All topics and keep separate records for exercises and other checklist tasks.
 
-## Build order
+## Learning day and History
 
-1. [x] Define the base checklist and its order.
-2. [x] Add private daily plan storage with one saved plan per account and date.
-3. [x] Show saved plans on Today and persist manual checkboxes.
-4. [x] Generate a one-topic AI Concepts checklist and share its completion with All topics.
-5. [x] Define the junior Full-Stack path, from HTML foundations through deploying and explaining an authenticated application.
-6. [x] Connect those selection rules to Today so it can create a checklist when the day has no saved plan.
-
-History lists saved prior checklists and news by date with their recorded statuses. It includes only extras completed on their assignment date. Carry-forward beyond the existing concept progression, detailed DSA progression, and project and interview scheduling are deferred. Keep Today focused on the current checklist while the first task-selection rules are settled.
+A learning day starts at **4:00 AM in the browser’s local time zone**. Today loads the new checklist at the cutoff when the page is visible, or when you return to it. The navbar shows the calendar date. History lists saved prior checklists and news, plus extras completed on their assignment day. Unfinished learning topics remain eligible through their usual roadmap order.
 
 ## Full-Stack roadmap
 
@@ -69,7 +62,7 @@ Unlisted lessons in the main modules are extra practice or reference after the r
 
 Run `npm run dev:agent` with Node.js 22 or later. It starts a separate server on `127.0.0.1:4174`. Use `LOCK_IN_AGENT_HOST` and `LOCK_IN_AGENT_PORT` to override the bind address.
 
-Send `POST /api/task-selection` with the signed-in user’s Supabase access token in the `Authorization: Bearer` header and a JSON body such as `{"date":"2026-12-26"}`. Supply the user’s local calendar date. The server verifies the session and uses its identity to read progress and news history. The response contains the active learning tasks and an eligible news article when available, with app-resolved titles and available links. Selection is read-only. [Supabase user verification](https://supabase.com/docs/reference/javascript/auth-getuser)
+Send `POST /api/task-selection` with the signed-in user’s Supabase access token in the `Authorization: Bearer` header and a JSON body such as `{"date":"2026-12-26"}`. Supply the user’s learning date, with the 4:00 AM local cutoff. The server verifies the session and uses its identity to read progress and news history. The response contains the active learning tasks and an eligible news article when available, with app-resolved titles and available links. Selection is read-only. [Supabase user verification](https://supabase.com/docs/reference/javascript/auth-getuser)
 
 Set these variables for the server process or in the gitignored `.env.local` file.
 
@@ -84,7 +77,7 @@ The agent reports `MISSING_CANDIDATES` if an unfinished learning track has no el
 
 ## Run Today with the agent
 
-Apply migrations through [20261226000010](../supabase/migrations/20261226000010_approved_full_stack_milestones.sql), including the proposal storage migration first. The plan save function stores zero to three roadmap entries and the news decision in one transaction, including the article when there is one. Requests for the same account and date reopen the saved checklist. Older saved days retain their existing tasks and news.
+Apply migrations in order through [20261226000014](../supabase/migrations/20261226000014_learning_day_at_four.sql). The plan save function stores zero to three roadmap entries and the news decision in one transaction, including the article when there is one. Requests for the same account and date reopen the saved checklist. Older saved days retain their existing tasks and news.
 
 After a non-empty checklist is complete, **Fetch more** calls an authenticated Supabase function for up to four Full-Stack roadmap topics. It stops at the first unmet prerequisite. The database stores these assignments separately, checks the caller's saved progress and news, and serializes requests for the same day. Checking an extra uses the ordinary topic completion, so future plans use the same ordered queue. History shows extras checked on their assignment date in the local time zone used at fetch. The database rechecks the first eligible Full-Stack ID (including its absence) before saving a new checklist. Approval, topic checks and assignments share a per-account transaction lock. If eligibility changes while selection is running, the save rejects the stale result. Today reopens a winning plan or offers a retry. Keep the SQL topic catalog aligned with `data/full-stack-learning-path.json` in future migrations.
 

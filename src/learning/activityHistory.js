@@ -1,4 +1,3 @@
-import aiConcepts from "../../data/ai-concepts.json" with { type: "json" };
 import { resolveRoadmapTasks } from "../../data/roadmapTopics.js";
 import { techNewsTopic } from "../../data/tech-news-topic.js";
 import { readDailyFullStackExtras } from "./dailyFullStackExtras.js";
@@ -12,32 +11,10 @@ export function historyDateOffset(date, days) {
   return value.toISOString().slice(0, 10);
 }
 
-export function historyWithSamples(savedDays, today) {
-  if (savedDays.length >= daysPerPage) return savedDays;
-
-  const days = new Map(savedDays.map((day) => [day.date, day]));
-  const topics = aiConcepts.topics.flatMap(({ topics }) => topics).slice(0, daysPerPage);
-  for (let offset = 1; offset <= topics.length && days.size < daysPerPage; offset++) {
-    const date = historyDateOffset(today, -offset);
-    if (days.has(date)) continue;
-    const { id, title } = topics[topics.length - offset];
-    days.set(date, {
-      date,
-      sample: true,
-      items: [{
-        id,
-        title,
-        slot: "ai-lesson",
-        status: offset % 4 === 3 ? "Unfinished" : "Completed",
-      }],
-    });
-  }
-
-  return [...days.values()].sort((a, b) => b.date.localeCompare(a.date));
-}
-
-function completedBy(timestamp, date) {
-  return Boolean(timestamp && localPlanDate(new Date(timestamp)) <= date);
+function completedOn(checkmark) {
+  return checkmark?.completed_at
+    ? localPlanDate(new Date(checkmark.completed_at), checkmark.day_start_hour ?? 0)
+    : null;
 }
 
 export async function loadActivityHistory(client, { userId, before }) {
@@ -64,10 +41,10 @@ export async function loadActivityHistory(client, { userId, before }) {
 
   const [topicsResult, tasksResult, extras] = await Promise.all([
     topicIds.length
-      ? client.from("topic_completions").select("topic_id,completed_at").eq("user_id", userId).in("topic_id", topicIds)
+      ? client.from("topic_completions").select("topic_id,completed_at,day_start_hour").eq("user_id", userId).in("topic_id", topicIds)
       : { data: [] },
     entries.some(({ task }) => !task.topicId)
-      ? client.from("daily_task_completions").select("plan_date,slot,task_id,completed_at")
+      ? client.from("daily_task_completions").select("plan_date,slot,task_id,completed_at,day_start_hour")
           .eq("user_id", userId).in("plan_date", pageDates)
       : { data: [] },
     readDailyFullStackExtras(client, pageDates),
@@ -75,24 +52,24 @@ export async function loadActivityHistory(client, { userId, before }) {
   if (topicsResult.error) throw topicsResult.error;
   if (tasksResult.error) throw tasksResult.error;
 
-  const topicTimes = new Map(topicsResult.data.map(({ topic_id, completed_at }) => [topic_id, completed_at]));
-  const taskTimes = new Map(tasksResult.data.map(({ plan_date, slot, task_id, completed_at }) =>
-    [JSON.stringify([plan_date, slot, task_id]), completed_at],
+  const topicDates = new Map(topicsResult.data.map((row) => [row.topic_id, completedOn(row)]));
+  const taskDates = new Map(tasksResult.data.map((row) =>
+    [JSON.stringify([row.plan_date, row.slot, row.task_id]), completedOn(row)],
   ));
 
   const days = pageDates.flatMap((date) => {
     const plan = plans.get(date);
     const items = (plan?.tasks ?? []).flatMap(({ slot, task, required }) => {
-      const timestamp = task.topicId
-        ? topicTimes.get(task.topicId)
-        : taskTimes.get(JSON.stringify([date, slot, task.id]));
-      if (required === false && (!timestamp || localPlanDate(new Date(timestamp)) !== date)) return [];
+      const completedDate = task.topicId
+        ? topicDates.get(task.topicId)
+        : taskDates.get(JSON.stringify([date, slot, task.id]));
+      if (required === false && completedDate !== date) return [];
       return [{
         id: JSON.stringify([slot, task.id]),
         slot,
         title: task.title,
         extra: required === false,
-        status: completedBy(timestamp, date) ? "Completed" : "Unfinished",
+        status: completedDate && completedDate <= date ? "Completed" : "Unfinished",
       }];
     });
 

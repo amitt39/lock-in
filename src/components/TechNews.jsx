@@ -1,12 +1,13 @@
 import { techNewsTopic } from "../../data/tech-news-topic";
 import { useEffect, useRef, useState } from "react";
+import { localPlanDate } from "../learning/dailyPlanStore";
 import { readDailyTechNews, setTechNewsRead } from "../learning/dailyTechNews";
 import { techStoryUrl } from "../learning/techNewsFeed";
 import { supabase } from "../supabase";
 import { LoadingStatus, Skeleton } from "./LoadingSkeleton";
 import SavingCheckbox from "./SavingCheckbox";
 
-export default function TechNews({ userId, date, onStatusChange }) {
+export default function TechNews({ userId, date, onStatusChange, onDayChanged }) {
   const [news, setNews] = useState(undefined);
   const [loadError, setLoadError] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -28,6 +29,7 @@ export default function TechNews({ userId, date, onStatusChange }) {
   }, [userId, date, attempt, onStatusChange]);
 
   async function toggle(read) {
+    if (date !== localPlanDate()) return onDayChanged();
     if (pending.current) return;
     pending.current = true;
     setSaving(true);

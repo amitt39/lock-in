@@ -3,21 +3,25 @@
 \set server_draft `cat scripts/fixtures/http-server.json`
 begin;
 
+create function pg_temp.learning_today() returns date language sql stable as $$
+  select public.learning_plan_date(transaction_timestamp(), current_setting('TimeZone'))
+$$;
+
 insert into auth.users (id) values
   ('00000000-0000-4000-8000-000000000701'),
   ('00000000-0000-4000-8000-000000000702');
 set local request.jwt.claim.sub = '00000000-0000-4000-8000-000000000701';
 insert into public.daily_plans (user_id, plan_date, tasks, news_omitted)
-  values (auth.uid(), current_date, '[{"slot":"full-stack","task":{"topicId":"fullstack-html-exercise-build-a-contact-form-with-native-validation"}}]', true),
-         (auth.uid(), current_date - 1, '[{"slot":"dsa","task":{"id":"previous"}}]', false);
+  values (auth.uid(), pg_temp.learning_today(), '[{"slot":"full-stack","task":{"topicId":"fullstack-html-exercise-build-a-contact-form-with-native-validation"}}]', true),
+         (auth.uid(), pg_temp.learning_today() - 1, '[{"slot":"dsa","task":{"id":"previous"}}]', false);
 insert into public.daily_task_completions (user_id, plan_date, slot, task_id)
-  values (auth.uid(), current_date - 1, 'dsa', 'previous');
+  values (auth.uid(), pg_temp.learning_today() - 1, 'dsa', 'previous');
 insert into public.daily_tech_news (user_id, news_date, story_id, story, is_read)
-  values (auth.uid(), current_date - 1, 'article-old', '{"title":"Old story"}', true);
+  values (auth.uid(), pg_temp.learning_today() - 1, 'article-old', '{"title":"Old story"}', true);
 insert into public.topic_completions (user_id, topic_id)
   select auth.uid(), topic_id from public.full_stack_extra_steps where position <= 9;
 insert into public.daily_full_stack_extras (user_id, plan_date, position, batch_start, topic_id, time_zone)
-  values (auth.uid(), current_date - 1, 1, 1, 'fullstack-html-concept-attributes', current_setting('TimeZone'));
+  values (auth.uid(), pg_temp.learning_today() - 1, 1, 1, 'fullstack-html-concept-attributes', current_setting('TimeZone'));
 
 create function pg_temp.learning_state() returns jsonb language sql stable as $$
   select jsonb_build_array(
@@ -137,10 +141,10 @@ $$;
 
 -- A new fetch sees the approved successor without modifying the required plan.
 set local role authenticated;
-select public.fetch_daily_full_stack_extras(current_date, 0, current_setting('TimeZone'));
+select public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 0, current_setting('TimeZone'));
 do $$
 begin
-  if (select array_agg(topic_id order by position) from public.daily_full_stack_extras where plan_date = current_date)
+  if (select array_agg(topic_id order by position) from public.daily_full_stack_extras where plan_date = pg_temp.learning_today())
     is distinct from array['fullstack-internet-and-web-fundamentals-concept-client-server-architecture'] then
     raise exception 'Fetch did not use the approved milestone';
   end if;

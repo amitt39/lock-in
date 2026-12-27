@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ArrowDown, LoaderCircle, Undo2 } from "lucide-react";
-import { localPlanDate } from "../learning/dailyPlanStore";
+import { localPlanDate, nextLearningDayStart } from "../learning/dailyPlanStore";
 import {
   fetchDailyFullStackExtras,
   latestExtrasComplete,
@@ -75,12 +75,19 @@ export default function Today({ userId }) {
   }, [date]);
 
   useEffect(() => {
+    let rollover;
     function refreshWhenVisible() {
-      if (document.visibilityState === "visible") refreshDate();
+      clearTimeout(rollover);
+      if (document.visibilityState !== "visible") return;
+      refreshDate();
+      const now = new Date();
+      rollover = setTimeout(refreshWhenVisible, nextLearningDayStart(now) - now);
     }
+    refreshWhenVisible();
     window.addEventListener("focus", refreshWhenVisible);
     document.addEventListener("visibilitychange", refreshWhenVisible);
     return () => {
+      clearTimeout(rollover);
       window.removeEventListener("focus", refreshWhenVisible);
       document.removeEventListener("visibilitychange", refreshWhenVisible);
     };
@@ -105,7 +112,7 @@ export default function Today({ userId }) {
           userId={userId}
           date={date}
           expiredReturn={expiredReturn}
-          onExpiredReturn={() => refreshDate(true)}
+          onDayChanged={refreshDate}
           todayRef={todayRef}
           todayHeadingRef={todayHeadingRef}
         />
@@ -125,7 +132,7 @@ export default function Today({ userId }) {
   );
 }
 
-function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef, todayHeadingRef }) {
+function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, todayHeadingRef }) {
   const [checklist, setChecklist] = useState(undefined);
   const [loadError, setLoadError] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -177,6 +184,7 @@ function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef
   }, [extras, todayHeadingRef]);
 
   async function fetchMore() {
+    if (date !== localPlanDate()) return onDayChanged();
     if (!canFetchExtras || extrasRequest.current || pending.current.size) return;
     extrasRequest.current = true;
     setReturnStatus(null);
@@ -205,7 +213,7 @@ function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef
     try {
       const remaining = await returnDailyFullStackExtra(supabase, extra);
       if (remaining === null) {
-        onExpiredReturn();
+        onDayChanged(true);
         return;
       }
       if (document.activeElement === button) focusAfterReturn.current = extras.indexOf(extra);
@@ -219,6 +227,7 @@ function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef
   }
 
   async function toggle(entry, done) {
+    if (date !== localPlanDate()) return onDayChanged();
     if (entry.slot === "extras" && extrasRequest.current) return;
     const key = completionKey(entry);
     if (pending.current.has(key)) return;
@@ -256,7 +265,7 @@ function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef
     <TimelineDay date={date} label="Today" sectionRef={todayRef} headingRef={todayHeadingRef} className="min-h-[calc(100%-1.5rem)]">
       {returnStatus?.state === "expired" && (
         <p role="status" className="mb-3 px-3 text-sm">
-          The date changed. Yesterday’s extra wasn’t returned. Showing today’s checklist.
+          A new learning day started. Yesterday’s extra wasn’t returned.
         </p>
       )}
       <LoadingStatus>{checklist === undefined && !loadError ? "Loading today's checklist…" : ""}</LoadingStatus>
@@ -278,7 +287,7 @@ function DailyChecklist({ userId, date, expiredReturn, onExpiredReturn, todayRef
         />
       )}
       {!loadError && checklist !== undefined && !checklist?.plan.news_omitted && (
-        <TechNews userId={userId} date={date} onStatusChange={setNewsStatus} />
+        <TechNews userId={userId} date={date} onStatusChange={setNewsStatus} onDayChanged={onDayChanged} />
       )}
       {!loadError && checklist && (
         <>

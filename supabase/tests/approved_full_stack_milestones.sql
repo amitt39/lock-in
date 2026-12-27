@@ -2,6 +2,10 @@
 \set ON_ERROR_STOP on
 \set server_draft `cat scripts/fixtures/http-server.json`
 begin;
+
+create function pg_temp.learning_today() returns date language sql stable as $$
+  select public.learning_plan_date(transaction_timestamp(), current_setting('TimeZone'))
+$$;
 select set_config('test.server', :'server_draft'::jsonb::text, true) as original \gset
 
 insert into auth.users (id) values
@@ -25,13 +29,13 @@ $$;
 create function pg_temp.reject_save(tasks jsonb) returns void language plpgsql as $$
 begin
   begin
-    perform public.save_agent_daily_plan(current_date, tasks,
+    perform public.save_agent_daily_plan(pg_temp.learning_today(), tasks,
       '{"id":"article-test","title":"Test","url":"https://example.com/test"}');
     raise exception 'Saved an ineligible or missing Full-Stack assignment %', tasks;
   exception when invalid_parameter_value then null;
   end;
-  if exists (select from public.daily_plans where plan_date = current_date)
-    or exists (select from public.daily_tech_news where news_date = current_date) then
+  if exists (select from public.daily_plans where plan_date = pg_temp.learning_today())
+    or exists (select from public.daily_tech_news where news_date = pg_temp.learning_today()) then
     raise exception 'Rejected save left a partial plan';
   end if;
 end;
@@ -74,10 +78,10 @@ begin
   perform pg_temp.reject_save('[]');
   perform pg_temp.reject_save(pg_temp.task('fullstack-html-concept-semantic-html'));
   perform pg_temp.reject_save(pg_temp.task(draft->'steps'->1->>'topicId'));
-  perform public.save_agent_daily_plan(current_date, pg_temp.task(first_step), null);
+  perform public.save_agent_daily_plan(pg_temp.learning_today(), pg_temp.task(first_step), null);
   insert into public.topic_completions (user_id, topic_id) values (auth.uid(), first_step);
-  perform public.save_agent_daily_plan(current_date, pg_temp.task(pg_temp.next_topic()), null);
-  if (select tasks from public.daily_plans where plan_date = current_date) is distinct from pg_temp.task(first_step) then
+  perform public.save_agent_daily_plan(pg_temp.learning_today(), pg_temp.task(pg_temp.next_topic()), null);
+  if (select tasks from public.daily_plans where plan_date = pg_temp.learning_today()) is distinct from pg_temp.task(first_step) then
     raise exception 'Same-day save replaced the first assignment';
   end if;
 end;
@@ -98,9 +102,9 @@ begin
   proposal := public.import_milestone_proposal(draft);
   if exists (select from public.read_full_stack_milestone()) then raise exception 'Approval leaked'; end if;
   perform pg_temp.reject_save(pg_temp.task(draft->'steps'->0->>'topicId'));
-  perform public.save_agent_daily_plan(current_date, dsa, null);
+  perform public.save_agent_daily_plan(pg_temp.learning_today(), dsa, null);
   insert into public.topic_completions (user_id, topic_id) values (auth.uid(), 'dsa-test');
-  perform public.fetch_daily_full_stack_extras(current_date, 0, zone);
+  perform public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 0, zone);
   if exists (select from public.daily_full_stack_extras) then raise exception 'Pending extras'; end if;
   perform public.approve_milestone_proposal(proposal.id);
   insert into public.topic_completions (user_id, topic_id)
@@ -111,15 +115,15 @@ begin
     or (select eligible from public.read_full_stack_milestone() where topic_id = exercise) is distinct from false then
     raise exception 'Missing Functions did not block the final exercise';
   end if;
-  perform public.fetch_daily_full_stack_extras(current_date, 0, zone);
+  perform public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 0, zone);
   if (select array_agg(topic_id) from public.daily_full_stack_extras) is distinct from array[functions] then
     raise exception 'A new assignment counted as a checkmark';
   end if;
   insert into public.topic_completions (user_id, topic_id) values (auth.uid(), functions);
   if pg_temp.next_topic() is distinct from exercise then raise exception 'Exercise still blocked'; end if;
-  perform public.fetch_daily_full_stack_extras(current_date, 1, zone);
+  perform public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 1, zone);
   insert into public.topic_completions (user_id, topic_id) values (auth.uid(), exercise);
-  perform public.fetch_daily_full_stack_extras(current_date, 2, zone);
+  perform public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 2, zone);
   if exists (select from public.read_full_stack_milestone())
     or (select array_agg(topic_id order by position) from public.daily_full_stack_extras)
         is distinct from array[functions, exercise] then
@@ -141,13 +145,13 @@ begin
     raise exception 'Approved third milestone did not open';
   end if;
   select assignment_id into strict old_assignment from public.daily_full_stack_extras where topic_id = functions;
-  perform public.return_daily_full_stack_extra(current_date, old_assignment);
-  perform public.fetch_daily_full_stack_extras(current_date, 1, zone);
+  perform public.return_daily_full_stack_extra(pg_temp.learning_today(), old_assignment);
+  perform public.fetch_daily_full_stack_extras(pg_temp.learning_today(), 1, zone);
   if pg_temp.next_topic() is distinct from functions
     or (select array_agg(topic_id order by position) from public.daily_full_stack_extras)
         is distinct from array[exercise, functions]
     or not exists (select from public.topic_completions where topic_id = exercise)
-    or (select tasks from public.daily_plans where plan_date = current_date) is distinct from dsa then
+    or (select tasks from public.daily_plans where plan_date = pg_temp.learning_today()) is distinct from dsa then
     raise exception 'Return changed other assignments, checkmarks or the paused day';
   end if;
 end;

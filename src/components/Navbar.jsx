@@ -2,7 +2,7 @@ import logoLight from "/src/assets/logoLight.svg";
 import logoDark from "/src/assets/logoDark.svg";
 import { Sun, Moon } from "lucide-react";
 import { useState, useEffect } from "react";
-import { localPlanDate } from "../learning/dailyPlanStore";
+import { localCalendarDate } from "../learning/dailyPlanStore";
 
 const monthFormat = new Intl.DateTimeFormat("en-US", { month: "short" });
 
@@ -15,7 +15,7 @@ function formatTime(date) {
 function NavbarClock() {
   const [now, setNow] = useState(() => new Date());
   const time = formatTime(now);
-  const date = localPlanDate(now);
+  const date = localCalendarDate(now);
   const [year, , day] = date.split("-");
   const month = monthFormat.format(now).toUpperCase();
 

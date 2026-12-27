@@ -102,7 +102,7 @@ test("a Return click on yesterday's checklist requests a date refresh without a 
   assert.equal(result, null);
 });
 
-test("a return rejected across local midnight requests a date refresh instead of a retry", async () => {
+test("a return rejected across the learning-day cutoff requests a date refresh instead of a retry", async () => {
   let localDate = date;
   const client = {
     async rpc() {

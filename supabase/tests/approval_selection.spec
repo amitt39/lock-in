@@ -14,7 +14,7 @@ setup
   insert into public.topic_completions (user_id, topic_id)
     select auth.uid(), topic_id from public.full_stack_extra_steps where position <= 9;
   insert into public.daily_plans (user_id, plan_date, tasks, news_omitted)
-    values (auth.uid(), current_date, jsonb_build_array(jsonb_build_object(
+    values (auth.uid(), public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), jsonb_build_array(jsonb_build_object(
       'slot', 'full-stack', 'task', jsonb_build_object('topicId', 'fullstack-html-concept-forms')
     )), true);
 }
@@ -43,14 +43,14 @@ setup
 }
 step "fetch" {
   begin;
-  select public.fetch_daily_full_stack_extras(current_date, 0, current_setting('TimeZone'));
+  select public.fetch_daily_full_stack_extras(public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), 0, current_setting('TimeZone'));
 }
 step "save" {
   begin;
   -- An in-flight request selected no Full-Stack task before approval.
   do $$
   begin
-    perform public.save_agent_daily_plan(current_date - 1, '[]', null);
+    perform public.save_agent_daily_plan(public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1, '[]', null);
   exception when invalid_parameter_value then
     if sqlerrm <> 'Full-Stack eligibility changed' then raise; end if;
   end;
@@ -79,7 +79,7 @@ step "unlocked" {
 step "rejected" {
   do $$
   begin
-    if exists (select from public.daily_plans where plan_date = current_date - 1) then
+    if exists (select from public.daily_plans where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1) then
       raise exception 'Stale selection left a plan after approval';
     end if;
   end;
@@ -88,7 +88,7 @@ step "rejected" {
 step "preserved" {
   do $$
   begin
-    if (select tasks from public.daily_plans where plan_date = current_date - 1) is distinct from '[]'::jsonb then
+    if (select tasks from public.daily_plans where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1) is distinct from '[]'::jsonb then
       raise exception 'Later approval changed an existing plan';
     end if;
   end;

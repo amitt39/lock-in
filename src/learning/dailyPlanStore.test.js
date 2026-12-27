@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createClient } from "@supabase/supabase-js";
-import { localPlanDate, readDailyPlan } from "./dailyPlanStore.js";
+import { localCalendarDate, localPlanDate, nextLearningDayStart, readDailyPlan } from "./dailyPlanStore.js";
 
 test("saved plans are read only for the requested account and date", async () => {
   const plan = { plan_date: "2026-12-25", tasks: [], news_omitted: true };
@@ -32,7 +32,13 @@ test("saved plans are read only for the requested account and date", async () =>
   assert.equal(await readDailyPlan(client, "first-account", "2026-12-26"), null);
 });
 
-test("the plan date follows the local calendar", () => {
-  assert.equal(localPlanDate(new Date(2026, 0, 2, 23, 59)), "2026-01-02");
-  assert.equal(localPlanDate(new Date(2026, 0, 3, 0, 0)), "2026-01-03");
+test("the learning day rolls over at 4 AM, including at the start of a year", () => {
+  const before = new Date(2027, 0, 1, 3, 59, 59);
+  const cutoff = new Date(2027, 0, 1, 4);
+  assert.equal(localCalendarDate(before), "2027-01-01");
+  assert.equal(localPlanDate(before), "2026-12-31");
+  assert.equal(localPlanDate(cutoff), "2027-01-01");
+  assert.equal(localPlanDate(before, 0), "2027-01-01");
+  assert.deepEqual(nextLearningDayStart(before), cutoff);
+  assert.deepEqual(nextLearningDayStart(cutoff), new Date(2027, 0, 2, 4));
 });

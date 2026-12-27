@@ -13,7 +13,7 @@ setup
     ), now()
     from public.full_stack_extra_steps where position in (10, 11, 14);
   insert into public.daily_plans (user_id, plan_date, tasks, news_omitted)
-    values (auth.uid(), current_date, jsonb_build_array(jsonb_build_object(
+    values (auth.uid(), public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), jsonb_build_array(jsonb_build_object(
       'slot', 'full-stack', 'required', true,
       'task', jsonb_build_object('topicId', 'fullstack-html-concept-native-form-validation')
     )), true);
@@ -21,7 +21,7 @@ setup
     select auth.uid(), topic_id from public.full_stack_extra_steps where position <= 9;
   insert into public.daily_full_stack_extras
     (user_id, plan_date, position, batch_start, topic_id, assignment_id, time_zone)
-    values (auth.uid(), current_date, 1, 1,
+    values (auth.uid(), public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), 1, 1,
       'fullstack-html-exercise-build-a-contact-form-with-native-validation',
       '00000000-0000-4000-8000-000000000502', current_setting('TimeZone'));
 }
@@ -39,7 +39,7 @@ setup
 step "return" {
   begin;
   select count(*) from public.return_daily_full_stack_extra(
-    current_date, '00000000-0000-4000-8000-000000000502');
+    public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), '00000000-0000-4000-8000-000000000502');
 }
 step "commit_return" { commit; }
 
@@ -51,18 +51,18 @@ setup
 }
 step "fetch" {
   begin;
-  select public.fetch_daily_full_stack_extras(current_date, 1, current_setting('TimeZone'));
+  select public.fetch_daily_full_stack_extras(public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), 1, current_setting('TimeZone'));
 }
 step "remember" {
   create temp table fetched as
     select assignment_id, topic_id from public.daily_full_stack_extras
-    where plan_date = current_date and position > 1;
+    where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) and position > 1;
 }
 step "commit_fetch" { commit; }
 step "return_won" {
   do $$
   begin
-    if exists (select from public.daily_full_stack_extras where plan_date = current_date) then
+    if exists (select from public.daily_full_stack_extras where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone'))) then
       raise exception 'Stale fetch crossed the contact form boundary';
     end if;
   end;
@@ -72,7 +72,7 @@ step "fetch_won" {
   do $$
   begin
     if (select array_agg(topic_id order by position) from public.daily_full_stack_extras
-        where plan_date = current_date) is distinct from
+        where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone'))) is distinct from
           array['fullstack-html-concept-semantic-html', 'fullstack-html-concept-links-and-navigation']
        or (select count(*) from fetched join public.daily_full_stack_extras using (assignment_id, topic_id)) <> 2 then
       raise exception 'Return lost or replaced an assignment from the winning fetch';
@@ -88,10 +88,10 @@ step "refetch" {
     prior_count integer;
     exercise text := 'fullstack-html-exercise-build-a-contact-form-with-native-validation';
   begin
-    select count(*) into prior_count from public.daily_full_stack_extras where plan_date = current_date;
-    perform public.fetch_daily_full_stack_extras(current_date, prior_count, current_setting('TimeZone'));
+    select count(*) into prior_count from public.daily_full_stack_extras where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone'));
+    perform public.fetch_daily_full_stack_extras(public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')), prior_count, current_setting('TimeZone'));
     if (select array_agg(topic_id order by position) from public.daily_full_stack_extras
-        where plan_date = current_date and position > prior_count) is distinct from array[exercise]
+        where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) and position > prior_count) is distinct from array[exercise]
        or exists (select from public.topic_completions where topic_id = exercise) then
       raise exception 'Only the unchecked contact form should be appended';
     end if;
@@ -105,7 +105,7 @@ step "save_successor" {
   declare
     topic text := 'fullstack-html-concept-semantic-html';
   begin
-    perform public.save_agent_daily_plan(current_date - 1, jsonb_build_array(jsonb_build_object(
+    perform public.save_agent_daily_plan(public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1, jsonb_build_array(jsonb_build_object(
       'slot', 'full-stack', 'required', true,
       'task', jsonb_build_object('id', topic, 'topicId', topic, 'title', 'Semantic HTML')
     )), null);
@@ -118,7 +118,7 @@ step "commit_save" { commit; }
 step "blocked" {
   do $$
   begin
-    if exists (select from public.daily_plans where plan_date = current_date - 1) then
+    if exists (select from public.daily_plans where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1) then
       raise exception 'Saved a successor after Return';
     end if;
   end;
@@ -127,7 +127,7 @@ step "blocked" {
 step "saved" {
   do $$
   begin
-    if (select tasks->0->'task'->>'topicId' from public.daily_plans where plan_date = current_date - 1)
+    if (select tasks->0->'task'->>'topicId' from public.daily_plans where plan_date = public.learning_plan_date(statement_timestamp(), current_setting('TimeZone')) - 1)
         is distinct from 'fullstack-html-concept-semantic-html' then
       raise exception 'Return lost the saved plan';
     end if;

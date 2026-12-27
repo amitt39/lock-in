@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createClient } from "@supabase/supabase-js";
-import { historyDateOffset, historyWithSamples, loadActivityHistory } from "./activityHistory.js";
+import { historyDateOffset, loadActivityHistory } from "./activityHistory.js";
 
 const userId = "history-account";
 const aiId = "ai-concepts-origins-what-is-ai";
@@ -122,7 +122,6 @@ test("History retains a saved empty day and shows only the article on a news-onl
     [date, [["tech-news", "Read"]]],
     [emptyDate, []],
   ]);
-  assert.equal(historyWithSamples(days, "2026-12-25").find(day => day.date === emptyDate), days[1]);
 });
 
 test("History lists extras only on the date they were assigned and completed", async () => {
@@ -155,13 +154,16 @@ test("yesterday resolves correctly across a month or year boundary", () => {
   assert.equal(historyDateOffset("2027-01-01", -1), "2026-12-31");
 });
 
-test("the development preview fills ten earlier dates without replacing a saved day", () => {
-  const saved = { date: "2027-01-01", items: [{ title: "Saved task" }] };
-  const days = historyWithSamples([saved], "2027-01-03");
+test("4 AM checkmarks count for the previous evening without reclassifying older checkmarks", async () => {
+  const timestamp = new Date(2026, 11, 25, 3, 59).toISOString();
+  const client = createTestClient({
+    daily_plans: [{ plan_date: "2026-12-24", tasks: [ai, dsa] }],
+    topic_completions: [
+      { topic_id: aiId, completed_at: timestamp, day_start_hour: 4 },
+      { topic_id: dsaId, completed_at: timestamp, day_start_hour: 0 },
+    ],
+  });
 
-  assert.equal(days.length, 10);
-  assert.equal(days[0].date, "2027-01-02");
-  assert.equal(days[1], saved);
-  assert.equal(days.at(-1).date, "2026-12-24");
-  assert.equal(days.filter(({ sample }) => sample).length, 9);
+  const { days } = await loadActivityHistory(client, { userId, before: "2026-12-25" });
+  assert.deepEqual(days[0].items.map(({ status }) => status), ["Completed", "Unfinished"]);
 });

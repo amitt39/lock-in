@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { historyDateOffset, historyWithSamples, loadActivityHistory } from "../learning/activityHistory";
+import { historyDateOffset, loadActivityHistory } from "../learning/activityHistory";
 import { supabase } from "../supabase";
 import { LoadingStatus } from "./LoadingSkeleton";
 import TimelineDay, { TimelineDaySkeleton } from "./TimelineDay";
@@ -88,7 +88,7 @@ export default function TodayHistory({ userId, date, slotNames, timelineRef, tod
     setAttempt((value) => value + 1);
   }
 
-  const days = import.meta.env.DEV && history ? historyWithSamples(history.days, history.before) : history?.days ?? [];
+  const days = history?.days ?? [];
 
   return (
     <>
