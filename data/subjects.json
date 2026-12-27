@@ -30343,6 +30343,10 @@
                 "title": "HTML Document Structure",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach the structure of a minimal HTML page: <!doctype html>, <html lang>, <head>, <meta charset>, <title>, and <body>. Show a tiny example and explain where visible content belongs. Then ask me to build a different page from memory. Skip forms, CSS, and JavaScript.",
+                  "doneWhen": "Create an HTML file from memory. Open it and verify that the title appears in the browser tab and a heading appears on the page. Explain what belongs in head and body."
+                },
                 "topics": []
               },
               {
@@ -30364,6 +30368,10 @@
                 "title": "Attributes",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach how to add a quoted name-and-value attribute to an opening tag. Use href on a link, lang on the html element, and title as a second attribute on a link. Ask me to edit a small example independently. Skip form-specific attributes and selectors.",
+                  "doneWhen": "Add lang to a page and write a link with href and title. Change the link destination, verify the new destination in the browser, and explain how the attributes differ from the link text."
+                },
                 "topics": []
               },
               {
@@ -30476,6 +30484,10 @@
                 "title": "Forms",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach how <form> groups controls, how to add a basic text input, and how <button type=\"submit\"> belongs inside the form. Show a minimal markup example, then give me a different form to assemble. Skip field labels, specialized inputs, validation, and how the data is sent.",
+                  "doneWhen": "From memory, build a form with a text field and a submit button. Open it, type into the field, and point out which element groups the controls and which triggers submission."
+                },
                 "topics": []
               },
               {
@@ -30483,6 +30495,10 @@
                 "title": "Form Submission",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach action, method, and name. Explain that named controls contribute name-value pairs, GET puts them in the URL query string, and POST sends them in the request body. Practice with GET to a local page using dummy values. Skip building a server, handling requests, and validation.",
+                  "doneWhen": "Submit a named field with a dummy value using GET and identify its name and value in the URL. Explain where the data would go with POST and what happens if the control has no name."
+                },
                 "topics": []
               },
               {
@@ -30490,6 +30506,10 @@
                 "title": "Input Types",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach type=\"text\" for short free text, type=\"email\" for an email address, and <textarea> for multiline text. Use a tiny example, then give me a new set of field requirements to implement. Skip validation rules and how the values are sent.",
+                  "doneWhen": "Choose and add the correct control for a name, an email address, and a multiline message. Open the page, enter dummy values including a multiline message, and explain each choice."
+                },
                 "topics": []
               },
               {
@@ -30497,6 +30517,10 @@
                 "title": "Labels",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach explicit labels using <label for> and a matching, unique control id. Show how a label identifies a field and how clicking it focuses a text control. Ask me to correct a mismatched label. Skip ARIA and custom styling.",
+                  "doneWhen": "Add labels to a text input and textarea using unique IDs. Click each label and verify that its own control receives focus. Explain how for and id connect them."
+                },
                 "topics": []
               },
               {
@@ -30518,6 +30542,10 @@
                 "title": "Native Form Validation",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach browser validation using required and type=\"email\". Use a small form with a submit button to show how the browser blocks a missing required value or a malformed email. Ask me to apply the rules to different fields and test them. Skip custom validation, JavaScript, and server-side code.",
+                  "doneWhen": "Set up native validation and test three cases. Confirm the browser blocks a blank required field and an invalid email, then allows submission with valid dummy values."
+                },
                 "topics": []
               },
               {
@@ -30699,6 +30727,10 @@
                 "title": "Build a Contact Form with Native Validation",
                 "type": "exercise",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Give me the requirements for a standalone HTML contact form with name, email, a multiline message, and a submit button. Require visible labels, named controls, and native validation. Have me build it from memory, with hints if I get stuck. Test submission locally with dummy data. Skip CSS, JavaScript, and backend work.",
+                  "doneWhen": "Build the form independently. Verify each label focuses its field, the browser blocks a missing required value and an invalid email, and valid dummy values can submit."
+                },
                 "topics": []
               },
               {
