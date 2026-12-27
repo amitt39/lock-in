@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { createClient } from "@supabase/supabase-js";
 import { findRoadmapTopic } from "../data/roadmapTopics.js";
-import { milestoneFixtures, validateMilestones } from "../scripts/milestones.js";
+import { milestoneFixtures, reactStarterMilestone, validateMilestones } from "../scripts/milestones.js";
 
 const maxSteps = 12;
 const proposalFields = ["title", "outcome", "why", "practicalExercise", "stoppingCondition"];
@@ -33,6 +33,7 @@ function prepareReview(snapshot) {
   const [starter] = milestoneFixtures();
   const milestones = new Map(snapshot.milestones.map((draft) => [draft.id, { ...draft, approved: true }]));
   milestones.set(starter.id, starter);
+  milestones.set(reactStarterMilestone.id, reactStarterMilestone);
   const chain = snapshot.chain.map((id) => milestones.get(id));
   if (chain.some((milestone) => !milestone) || chain.at(-1).id !== snapshot.anchor) {
     throw new Error("Invalid approved chain");
@@ -51,9 +52,11 @@ function prepareReview(snapshot) {
   const portfolioProject = snapshot.portfolio_ready === true ? firstPortfolioProject : undefined;
   const context = { chain, catalog, byId, used, checked, portfolioProject, firstProject: portfolioProject && !startedProject };
   const exerciseOptions = new Map();
+  const firstReactSuccessor = chain.length === 1 && chain[0].id === reactStarterMilestone.id;
   for (const topic of catalog) {
     if (topic.type !== "exercise" || used.has(topic.topicId) || checked.has(topic.topicId) ||
         !topic.topicId.startsWith("fullstack-")) continue;
+    if (firstReactSuccessor && !topic.topicId.startsWith("fullstack-react-exercise-")) continue;
     const steps = buildSteps(context, topic.topicId);
     if (steps.length <= maxSteps) exerciseOptions.set(topic.ref, steps.map(({ topicId }) => byId.get(topicId).title));
   }

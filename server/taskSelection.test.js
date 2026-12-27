@@ -407,7 +407,7 @@ for (const { name, completed, id, title } of [
 test("the roadmap maps all Full-Stack modules and starts with the audited contact form prerequisites", () => {
   const coreModules = defaultFullStackPath.units.flatMap(({ modules }) => modules);
   const optionalModules = defaultFullStackPath.optionalModules.map(({ moduleId }) => moduleId);
-  const allModules = [...coreModules, ...optionalModules];
+  const allModules = [...new Set([...coreModules, ...optionalModules])];
   const curriculum = subjects.find(({ id }) => id === "full-stack-development").topics;
   assert.deepEqual(allModules.sort(), curriculum.map(({ id }) => id).sort());
   const unitIds = new Set(defaultFullStackPath.units.map(({ id }) => id));
@@ -719,4 +719,13 @@ test("the provider requests an exact JSON schema with eligible IDs as per-slot e
     },
   });
   assert.deepEqual(JSON.parse(await model({ candidates, progress })), { dsa });
+});
+
+test("Today assigns the first eligible project task on the React starter track", async () => {
+  const steps = defaultFullStackPath.units.find(({ id }) => id === "react-starter").steps.slice(0, 2);
+  for (const [index, { topicId }] of steps.entries()) {
+    const { open } = harness({ activeSteps: steps, completed: steps.slice(0, index).map((step) => step.topicId) });
+    const { plan } = await open();
+    assert.equal(plan.tasks.find(({ slot }) => slot === "full-stack").task.topicId, topicId);
+  }
 });

@@ -150,10 +150,13 @@ test("catalog migrations match Today and preserve the starter and later topic po
   assert.equal(milestone.length, 9);
   const nodePostgresql = await catalogRows("20261226000012_node_postgresql_exercise.sql");
   assert.equal(nodePostgresql.length, 1);
+  const reactStarter = await catalogRows("20261226000015_react_first_full_stack.sql");
+  assert.equal(reactStarter.length, 3);
   const steps = [
     ...milestone,
     ...original.slice(7).map((step) => ({ ...step, position: step.position + 2 })),
     ...nodePostgresql,
+    ...reactStarter,
   ];
   assert.deepEqual(steps.map(({ position }) => position), steps.map((_, index) => index + 1));
   const configured = fullStackPath.units.flatMap(({ steps }) => steps);

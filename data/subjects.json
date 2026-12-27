@@ -42624,6 +42624,10 @@
                 "title": "Build a Search Filter",
                 "type": "exercise",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Continue the same React product list. Teach only how useState stores the search text, how a labeled input updates it, and how filter derives matching products before rendering. Keep the sample data local. Skip effects, APIs, routing, and performance optimization.",
+                  "doneWhen": "Use a search input to filter products by name as you type. Check that a match displays the right cards, no match displays a clear empty message, and clearing the input restores the full list."
+                },
                 "topics": []
               },
               {
@@ -42694,6 +42698,10 @@
                 "title": "Build a Product Listing Page",
                 "type": "exercise",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Start in a ready-to-run React sandbox or starter project. Walk me through rendering three sample products with JSX, a reusable ProductCard component, and props. Teach only the JavaScript I need for this task: an array of objects, a component function returning JSX, and mapping the array to cards with stable IDs as keys. Demonstrate with different sample data from my exercise. Skip tooling setup, state, routing, APIs, and styling beyond basic readable markup.",
+                  "doneWhen": "Build one reusable card and render at least three products from an array. Add a fourth object and verify that a fourth card appears without copying any card markup. Explain what props and the key do."
+                },
                 "topics": []
               },
               {

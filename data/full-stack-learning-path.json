@@ -262,6 +262,16 @@
         {"topicId":"fullstack-full-stack-interview-questions-exercise-build-a-todo-application-with-authentication","prerequisites":["fullstack-full-stack-interview-questions-concept-end-to-end-application-architecture","fullstack-authentication-and-authorization-exercise-build-a-login-and-logout-api","fullstack-web-security-exercise-implement-server-side-ownership-checks","fullstack-web-security-concept-cross-site-request-forgery-protection","fullstack-web-security-exercise-configure-trusted-cors-origins","fullstack-software-testing-exercise-write-end-to-end-login-tests"]},
         {"topicId":"fullstack-full-stack-interview-questions-concept-technical-project-walkthroughs","prerequisites":["fullstack-full-stack-interview-questions-exercise-build-a-todo-application-with-authentication","fullstack-devops-and-deployment-exercise-implement-application-health-checks","fullstack-devops-and-deployment-exercise-add-structured-production-logs"]}
       ]
+    },
+    {
+      "id": "react-starter",
+      "title": "Build an interactive React product list",
+      "modules": ["fullstack-react"],
+      "steps": [
+        {"topicId":"fullstack-react-exercise-build-a-product-listing-page","prerequisites":[]},
+        {"topicId":"fullstack-react-exercise-build-a-search-filter","prerequisites":["fullstack-react-exercise-build-a-product-listing-page"]},
+        {"topicId":"fullstack-react-exercise-build-a-notes-application","prerequisites":["fullstack-react-exercise-build-a-search-filter"]}
+      ]
     }
   ],
   "optionalModules": [

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import path from "../data/full-stack-learning-path.json" with { type: "json" };
 import serverDraft from "../scripts/fixtures/http-server.json" with { type: "json" };
-import { milestoneFixtures } from "../scripts/milestones.js";
+import { milestoneFixtures, reactStarterMilestone } from "../scripts/milestones.js";
 import { createReviewerModel, runMilestoneReview } from "./milestoneReviewer.js";
 
 const [starter] = milestoneFixtures();
@@ -163,4 +163,27 @@ test("verified PostgreSQL completion drafts one pending portfolio workflow using
   assert.equal(saved.completionExercise, "fullstack-asynchronous-javascript-exercise-implement-loading-error-and-empty-states");
   assert.equal(saved.steps.at(-1).topicId, saved.completionExercise);
   assert.ok(saved.steps.length <= 12);
+});
+
+test("a React-first account can get a React successor without completing HTML", async () => {
+  const nextExercise = "fullstack-react-exercise-build-a-notes-application";
+  const { id, completionExercise } = reactStarterMilestone;
+  const result = await runMilestoneReview({
+    claim: async () => ({
+      ...snapshot, anchor: id, chain: [id],
+      checked: reactStarterMilestone.steps.map(({ topicId }) => topicId),
+    }),
+    propose: async ({ exerciseOptions, approvedMilestones }) => {
+      assert.equal(approvedMilestones[0].title, reactStarterMilestone.title);
+      assert.deepEqual(exerciseOptions.map(({ ref: option }) => option), [ref(nextExercise)]);
+      return { ...answer, exerciseRef: ref(nextExercise) };
+    },
+    finish: async (_token, draft) => {
+      assert.equal(draft.approved, false);
+      assert.deepEqual(draft.predecessors, [id]);
+      assert.deepEqual(draft.steps, [{ topicId: nextExercise, prerequisites: [completionExercise] }]);
+      return "pending_saved";
+    },
+  });
+  assert.equal(result, "pending_saved");
 });

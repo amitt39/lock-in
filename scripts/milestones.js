@@ -7,6 +7,16 @@ function firstSteps(unitId, count) {
   return structuredClone(unit.steps.slice(0, count));
 }
 
+export const reactStarterMilestone = {
+  id: "react-product-list",
+  title: "Build an interactive React product list",
+  approved: true,
+  predecessors: [],
+  outcome: "Render products with reusable React components and filter the list as you type.",
+  completionExercise: "fullstack-react-exercise-build-a-search-filter",
+  steps: firstSteps("react-starter", 2),
+};
+
 // Only the preview sequences these two parts of the roadmap together.
 // The last step must be the named exercise. Every step must be checked to advance.
 export function milestoneFixtures(successorApproved = false) {
