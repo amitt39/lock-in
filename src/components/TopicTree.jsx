@@ -4,6 +4,7 @@ import { followTopicLink, moduleTopicEntries, topicViewHash } from "../learning/
 import { priorityLabels } from "../topicPriorities";
 import GradualBlur from "./GradualBlur";
 import { Skeleton } from "./LoadingSkeleton";
+import TopicLearningGuide from "./TopicLearningGuide";
 import styles from "./TopicTree.module.css";
 
 const nestedIcons = { Boxes, Database, MonitorCog, Network };
@@ -324,6 +325,7 @@ function TopicDetail({ entry, previous, next, subject, parentTitle, completed, s
           )}
         </div>
       )}
+      <TopicLearningGuide topic={node} className="min-w-0 pb-4" />
       {(previous || next) && (
         <nav aria-label="Topic navigation" className={styles.topicNavigation}>
           {[previous, next].map((neighbor, index) => {

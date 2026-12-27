@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ArrowDown, LoaderCircle, Undo2 } from "lucide-react";
+import { findRoadmapTopic } from "../../data/roadmapTopics";
 import { localPlanDate, nextLearningDayStart } from "../learning/dailyPlanStore";
 import {
   fetchDailyFullStackExtras,
@@ -16,6 +17,7 @@ import TechNews from "./TechNews";
 import SavingCheckbox from "./SavingCheckbox";
 import TodayHistory from "./TodayHistory";
 import TimelineDay from "./TimelineDay";
+import TopicLearningGuide from "./TopicLearningGuide";
 import { scrollToTimelineDay } from "./timelineScroll";
 import styles from "./Today.module.css";
 
@@ -384,6 +386,10 @@ function ExtraTask({ extra, saving, busy, canReturn, status, onToggle, onReturn 
         {returning ? "Returning…" : failed ? "Retry return" : "Return to roadmap"}
         <span className="sr-only">{` — ${entry.task.title}`}</span>
       </button>
+      <TopicLearningGuide
+        topic={findRoadmapTopic(entry.task.topicId ?? entry.task.id)}
+        className="col-span-full ms-10 me-3 min-w-0 pb-1"
+      />
       {failed && (
         <p role="alert" className="col-span-full ms-10 me-3 mt-1.5 pb-1 text-sm text-error">
           Could not return “{entry.task.title}”. Try again.
@@ -414,6 +420,10 @@ function TaskGroups({ tasks, completed, saving, onToggle }) {
                 return (
                   <li key={entry.task.id}>
                     <TaskCheckbox entry={entry} done={completed.has(key)} saving={saving.has(key)} onToggle={onToggle} />
+                    <TopicLearningGuide
+                      topic={findRoadmapTopic(entry.task.topicId ?? entry.task.id)}
+                      className="ms-10 me-3 min-w-0"
+                    />
                   </li>
                 );
               })}

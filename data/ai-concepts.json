@@ -11,6 +11,10 @@
           "title": "What Is Artificial Intelligence?",
           "type": "concept",
           "priority": "P0",
+          "learning": {
+            "scope": "Teach a beginner-level definition of AI. Explain that some AI systems use rules while others learn patterns from data. Use one everyday example. Skip AI history, model architecture, and training math.",
+            "doneWhen": "Define AI in your own words, give a different example from the lesson, and explain how a fixed-rule calculator differs from a spam filter trained on examples."
+          },
           "topics": []
         },
         {

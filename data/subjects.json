@@ -12674,6 +12674,10 @@
                 "title": "Variables and Constants",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Ask which programming language I use for DSA if you don’t know. Teach when to use a variable that changes and when to use a constant that stays fixed. Give me two short exercises using basic arithmetic and assignment. Skip loops, arrays, and functions. Hold back the solutions while I try.",
+                  "doneWhen": "Solve two short exercises independently. Across the two, use a value that changes and a value you keep fixed, and explain each choice."
+                },
                 "topics": []
               },
               {
@@ -30328,6 +30332,10 @@
                 "title": "Introduction to HTML",
                 "type": "concept",
                 "priority": "P0",
+                "learning": {
+                  "scope": "Teach <h1>, <p>, <a>, and the href attribute. Show one small example, then give me a different task to try without copying. Skip document structure, CSS, and JavaScript.",
+                  "doneWhen": "Write a heading, a paragraph, and a working link without copying. Open the page in a browser and explain what each tag does."
+                },
                 "topics": []
               },
               {
