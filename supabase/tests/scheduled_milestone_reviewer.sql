@@ -1,5 +1,5 @@
 \set ON_ERROR_STOP on
-\set server_draft `cat scripts/fixtures/http-server.json`
+\set server_draft `cat supabase/tests/fixtures/http-server.json`
 begin;
 select set_config('test.draft', :'server_draft', true) as draft \gset
 

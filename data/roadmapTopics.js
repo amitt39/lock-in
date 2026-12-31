@@ -1,27 +1,25 @@
-import subjects from "./subjects.js";
-
-let leafTopics;
-
-function indexLeaves(nodes, index) {
-  for (const node of nodes) {
-    if (node.topics?.length) indexLeaves(node.topics, index);
-    else index.set(node.id, node);
-  }
-}
+import guides from "./learningGuides.json" with { type: "json" };
+import { studyTopicsById } from "./syllabus.js";
+import { techNewsTopic } from "./tech-news-topic.js";
 
 export function findRoadmapTopic(id) {
-  if (!leafTopics) {
-    leafTopics = new Map();
-    indexLeaves(subjects, leafTopics);
-  }
-  return leafTopics.get(id);
+  return studyTopicsById.get(id) ?? (Object.hasOwn(guides, id) ? guides[id] : undefined);
 }
 
-export function resolveRoadmapTasks(entries) {
-  return entries.flatMap((entry) => {
+export async function historicalTopicTitle(id) {
+  const active = findRoadmapTopic(id);
+  if (active) return active.title;
+  const { findLegacyTopic } = await import("./legacyRoadmapTopics.js");
+  return findLegacyTopic(id)?.title;
+}
+
+export async function resolveRoadmapTasks(entries) {
+  const resolved = await Promise.all(entries.map(async (entry) => {
     const task = entry?.task;
-    const topic = findRoadmapTopic(task?.topicId ?? task?.id);
-    if (!topic || topic.recurrence === "daily") return [];
-    return [{ ...entry, task: { ...task, title: topic.title } }];
-  });
+    const id = task?.topicId ?? task?.id;
+    if (id === techNewsTopic.id || typeof task?.id !== "string") return null;
+    const title = task.title || await historicalTopicTitle(id) || id;
+    return { ...entry, task: { ...task, title } };
+  }));
+  return resolved.filter(Boolean);
 }

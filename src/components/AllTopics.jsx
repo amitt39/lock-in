@@ -1,30 +1,14 @@
-import {
-  BrainCircuit,
-  BriefcaseBusiness,
-  CodeXml,
-  Cpu,
-  Layers3,
-  Lightbulb,
-  Network,
-  Workflow,
-} from "lucide-react";
+import { BookOpen, Rocket } from "lucide-react";
 import subjects from "../../data/subjects.js";
+import { jobProof, syllabusContext } from "../../data/syllabus.js";
 import { useEffect, useRef, useState } from "react";
 import { supabase } from "../supabase";
 import { setTopicCompletion } from "../learning/topicCompletionStore";
 import { LoadingStatus } from "./LoadingSkeleton";
 import TopicTree from "./TopicTree";
+import SavingCheckbox from "./SavingCheckbox";
 
-const subjectIcons = {
-  "core-cs-subjects": Cpu,
-  dsa: Workflow,
-  "full-stack-development": CodeXml,
-  "system-design": Network,
-  "software-architecture": Layers3,
-  "ai-concepts": Lightbulb,
-  "ai-engineering": BrainCircuit,
-  "projects-interview-preparation": BriefcaseBusiness,
-};
+const subjectIcons = { now: BookOpen, later: Rocket };
 
 const pageSize = 500;
 
@@ -126,6 +110,33 @@ export default function AllTopics({ userId, subjectId, moduleId, topicId, return
             onSelectModule={onSelectModule}
             onSelectTopic={onSelectTopic}
             onBack={onBack}
+            beforeSections={
+              <li className="space-y-1 px-2 pb-4 text-sm text-muted">
+                <p>{syllabusContext.target}</p>
+                <p>{syllabusContext.time}</p>
+                <p><strong className="text-fg">A topic is done when you can</strong> {syllabusContext.doneWhen}</p>
+              </li>
+            }
+            afterSections={
+              <li className="mt-3 border-t border-line px-2 pt-3">
+                <section aria-labelledby="goals-checklist">
+                  <h2 id="goals-checklist" className="font-semibold">Goals checklist</h2>
+                  <h3 className="mt-2 text-sm text-muted">Job proof</h3>
+                  <ul className="mt-1 grid list-none">
+                    {jobProof.map((goal) => (
+                      <li key={goal.id}>
+                        <label className="flex min-h-10 items-center gap-3 text-sm">
+                          <SavingCheckbox label={goal.title} checked={completed?.has(goal.id) ?? false}
+                            disabled={completed === null} saving={saving.has(goal.id)}
+                            onChange={(done) => setTopicDone(goal, done)} />
+                          <span>{goal.title}</span>
+                        </label>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              </li>
+            }
           />
         </>
       )}

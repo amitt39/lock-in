@@ -1,50 +1,60 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 import subjects from "./subjects.js";
-import { findRoadmapTopic, resolveRoadmapTasks } from "./roadmapTopics.js";
+import { findLegacyTopic } from "./legacyRoadmapTopics.js";
+import { resolveRoadmapTasks } from "./roadmapTopics.js";
+import { jobProof, shippingBuildId, studyTopics, syllabusContext } from "./syllabus.js";
 import { techNewsTopic } from "./tech-news-topic.js";
 
-test("all eight subjects contain uniquely identified learning topics", () => {
-  assert.equal(subjects.length, 8);
-  const ids = new Set();
-  function visit(node) {
-    assert.ok(node.id && !ids.has(node.id), node.id);
-    ids.add(node.id);
-    node.topics?.forEach(visit);
-  }
-  for (const subject of subjects) {
-    assert.ok(subject.topics?.length, subject.id);
-    visit(subject);
-  }
-  const projects = subjects.find((s) => s.id === "projects-interview-preparation");
-  for (const module of projects.topics) {
-    assert.ok(module.topics?.length, module.id);
-  }
+test("the app preserves the source syllabus sections, module order and every listed item", async () => {
+  const source = await readFile(new URL("../first-job-topics-v2 (1).md", import.meta.url), "utf8");
+  const sections = [...source.matchAll(/^## (.+)$/gm)].map(([, title]) => title.split(" (")[0]);
+  assert.deepEqual([...subjects.map(({ title }) => title), "Goals checklist"], sections);
+  assert.deepEqual(
+    [...subjects.flatMap(({ topics }) => topics.map(({ title }) => title)), "Job proof"],
+    [...source.matchAll(/^### \d+\. (.+)$/gm)].map(([, title]) => title.replace(" (daily, alongside everything)", "")),
+  );
+  assert.deepEqual(
+    [...studyTopics, ...jobProof].map(({ title }) => title),
+    [...source.matchAll(/^- (.+)$/gm)].map(([, title]) => title.replace(/^\[ \] /, "").replaceAll("**", "").replaceAll("`", "")),
+  );
+  assert.match(source, new RegExp(syllabusContext.target.slice(1, -1)));
+  assert.ok(source.includes(syllabusContext.doneWhen));
 });
 
-test("AI Concepts is a separate subject with individually trackable concepts", () => {
-  const index = subjects.findIndex(({ id }) => id === "ai-concepts");
-  assert.ok(index >= 0);
-  assert.equal(subjects[index + 1]?.id, "ai-engineering");
-
-  const modules = subjects[index].topics;
-  assert.equal(modules[0]?.id, "ai-concepts-origins");
-  for (const module of modules) {
-    assert.ok(module.topics.length > 0, module.id);
-    for (const topic of module.topics) {
-      assert.ok(topic.id.startsWith(`${module.id}-`), topic.id);
-      assert.equal(topic.type, "concept");
-      assert.ok(["P0", "P1", "P2"].includes(topic.priority), topic.id);
-      assert.equal(topic.topics.length, 0);
-    }
+test("each Build ends its module, explicitly requires every module topic, and keeps dependencies in order", () => {
+  const positions = new Map(studyTopics.map(({ id }, index) => [id, index]));
+  assert.equal(positions.size, studyTopics.length);
+  const fullStack = subjects[0].topics.filter(({ id }) => id !== "dsa");
+  assert.equal(fullStack.length, 8);
+  for (const { topics } of fullStack) {
+    const build = topics.at(-1);
+    assert.equal(build.build, true);
+    const lessons = topics.slice(0, -1);
+    assert.ok(lessons.every((topic) => !topic.build && build.prerequisites.includes(topic.id)));
   }
+  for (const [index, topic] of studyTopics.entries()) {
+    const prerequisitePositions = topic.prerequisites.map((id) => positions.get(id));
+    assert.ok(prerequisitePositions.every((position) => position < index));
+    assert.deepEqual(prerequisitePositions, prerequisitePositions.toSorted((a, b) => a - b));
+    assert.ok(topic.guideIds.every((id) => findLegacyTopic(id)?.learning));
+    if (topic.later) assert.ok(topic.prerequisites.includes(shippingBuildId));
+  }
+  assert.equal(studyTopics.filter(({ id }) => findLegacyTopic(id)).length, 1);
+  assert.ok(findLegacyTopic(studyTopics.find(({ title }) => title === "Big O").id));
 });
 
-test("Tech news is a predefined recurring roadmap item", () => {
-  const projects = subjects.find(({ id }) => id === "projects-interview-preparation");
-  const module = projects.topics.find(({ id }) => id === "prep-personal-branding-and-networking");
-  assert.ok(module.topics.includes(techNewsTopic));
-  assert.equal(findRoadmapTopic(techNewsTopic.id), techNewsTopic);
-  assert.equal(techNewsTopic.recurrence, "daily");
-  assert.deepEqual(resolveRoadmapTasks([{ slot: "tech-news", task: { id: techNewsTopic.id } }]), []);
+test("the SQL selector catalog exactly matches the active study catalog", async () => {
+  const migration = await readFile(new URL(
+    "../supabase/migrations/20261226000017_first_job_syllabus.sql", import.meta.url,
+  ), "utf8");
+  assert.deepEqual(
+    JSON.parse(migration.split("$syllabus$")[1]),
+    studyTopics.map(({ id, title, track, prerequisites }) => ({ topic_id: id, title, track, prerequisites })),
+  );
+});
+
+test("historical news is rendered separately from checklist topics", async () => {
+  assert.deepEqual(await resolveRoadmapTasks([{ slot: "tech-news", task: { id: techNewsTopic.id } }]), []);
 });

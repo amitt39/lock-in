@@ -1,29 +1,11 @@
-import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { Readable } from "node:stream";
 import { createTaskSelectionHandler } from "./taskSelectionHandler.js";
-import { createTaskSelectionModel } from "./taskSelectionModel.js";
 
 const env = process.env;
-const pathFile = env.LOCK_IN_FULL_STACK_PATH_FILE;
-let fullStackPath;
-if (pathFile) {
-  try {
-    fullStackPath = JSON.parse(await readFile(pathFile, "utf8"));
-  } catch {
-    throw new Error("LOCK_IN_FULL_STACK_PATH_FILE must point to a readable JSON file.");
-  }
-}
-
 const handle = createTaskSelectionHandler({
   supabaseUrl: env.SUPABASE_URL ?? env.VITE_SUPABASE_URL,
   supabaseKey: env.SUPABASE_PUBLISHABLE_KEY ?? env.VITE_SUPABASE_PUBLISHABLE_KEY,
-  fullStackPath,
-  model: createTaskSelectionModel({
-    endpoint: env.LOCK_IN_MODEL_ENDPOINT,
-    apiKey: env.LOCK_IN_MODEL_API_KEY,
-    model: env.LOCK_IN_MODEL_NAME,
-  }),
 });
 
 const host = env.LOCK_IN_AGENT_HOST || "127.0.0.1";
@@ -46,5 +28,5 @@ createServer(async (req, res) => {
     res.end(JSON.stringify({ error: "INVALID_REQUEST" }));
   }
 }).listen(port, host, () => {
-  console.log(`Task selection agent listening on ${host}:${port}`);
+  console.log(`LOCK IN API listening on ${host}:${port}`);
 });

@@ -3,12 +3,12 @@ import { ArrowDown, LoaderCircle, Undo2 } from "lucide-react";
 import { findRoadmapTopic } from "../../data/roadmapTopics";
 import { localPlanDate, nextLearningDayStart } from "../learning/dailyPlanStore";
 import {
-  fetchDailyFullStackExtras,
-  latestExtrasComplete,
-  readDailyFullStackExtras,
+  fetchDailyExtras,
+  trackExtrasComplete,
+  readDailyExtras,
   requiredChecklistComplete,
-  returnDailyFullStackExtra,
-} from "../learning/dailyFullStackExtras";
+  returnDailyExtra,
+} from "../learning/dailyExtras";
 import { openTodayChecklist } from "../learning/openTodayChecklist";
 import { completionKey, setTodayCompletion } from "../learning/todayChecklistStore";
 import { supabase } from "../supabase";
@@ -20,6 +20,8 @@ import TimelineDay from "./TimelineDay";
 import TopicLearningGuide from "./TopicLearningGuide";
 import { scrollToTimelineDay } from "./timelineScroll";
 import styles from "./Today.module.css";
+
+const extraTracks = ["full-stack", "dsa"];
 
 const slotNames = {
   "full-stack": "Full-Stack",
@@ -144,14 +146,12 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
   const [extras, setExtras] = useState(null);
   const [extrasLoadError, setExtrasLoadError] = useState(false);
   const [extrasAttempt, setExtrasAttempt] = useState(0);
-  const [fetchingExtras, setFetchingExtras] = useState(false);
-  const [extrasFetchError, setExtrasFetchError] = useState(false);
-  const [noEligibleExtras, setNoEligibleExtras] = useState(false);
+  const [fetchStatus, setFetchStatus] = useState(null);
   const [returnStatus, setReturnStatus] = useState(expiredReturn ? { state: "expired" } : null);
   const pending = useRef(new Set());
   const extrasRequest = useRef(false);
   const extrasList = useRef(null);
-  const fetchButton = useRef(null);
+  const fetchButtons = useRef(null);
   const focusAfterReturn = useRef(null);
 
   useEffect(() => {
@@ -165,7 +165,7 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
 
   useEffect(() => {
     let active = true;
-    readDailyFullStackExtras(supabase, [date]).then(
+    readDailyExtras(supabase, [date]).then(
       (entries) => { if (active) setExtras(entries); },
       () => { if (active) setExtrasLoadError(true); },
     );
@@ -174,34 +174,39 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
 
   const requiredDone = requiredChecklistComplete(checklist, newsStatus);
   const returning = returnStatus?.state === "saving";
-  const canFetchExtras = requiredDone && latestExtrasComplete(extras) && saving.size === 0 && !returning;
+  const fetchingExtras = fetchStatus?.state === "saving";
+  const extrasByTrack = Object.fromEntries(
+    extraTracks.map((track) => [track, extras?.filter((extra) => extra.track === track)]),
+  );
 
   useLayoutEffect(() => {
-    const index = focusAfterReturn.current;
-    if (index === null) return;
+    const returned = focusAfterReturn.current;
+    if (!returned) return;
     focusAfterReturn.current = null;
-    const boxes = extrasList.current?.querySelectorAll('input[type="checkbox"]');
-    const target = boxes?.[index] ?? boxes?.[index - 1] ?? fetchButton.current ?? todayHeadingRef.current;
+    const { track, index } = returned;
+    const boxes = extrasList.current?.querySelectorAll('[data-track="' + track + '"] input[type="checkbox"]');
+    const button = fetchButtons.current?.querySelector('[data-track="' + track + '"]');
+    const target = boxes?.[index] ?? boxes?.[index - 1] ?? button ?? todayHeadingRef.current;
     target?.focus();
   }, [extras, todayHeadingRef]);
 
-  async function fetchMore() {
+  async function fetchMore(track) {
     if (date !== localPlanDate()) return onDayChanged();
-    if (!canFetchExtras || extrasRequest.current || pending.current.size) return;
+    const batch = extrasByTrack[track];
+    if (!requiredDone || !trackExtrasComplete(batch) || extrasRequest.current || pending.current.size) return;
     extrasRequest.current = true;
     setReturnStatus(null);
-    setFetchingExtras(true);
-    setExtrasFetchError(false);
-    setNoEligibleExtras(false);
+    setFetchStatus({ track, state: "saving" });
     try {
-      const entries = await fetchDailyFullStackExtras(supabase, { date, count: extras.length });
+      const entries = await fetchDailyExtras(supabase, { date, track, count: batch.length });
       setExtras(entries);
-      setNoEligibleExtras(entries.length === extras.length && latestExtrasComplete(entries));
+      const trackEntries = entries.filter((extra) => extra.track === track);
+      setFetchStatus(trackEntries.length === batch.length && trackExtrasComplete(trackEntries)
+        ? { track, state: "unavailable" } : null);
     } catch {
-      setExtrasFetchError(true);
+      setFetchStatus({ track, state: "failed" });
     } finally {
       extrasRequest.current = false;
-      setFetchingExtras(false);
     }
   }
 
@@ -210,15 +215,16 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
     extrasRequest.current = true;
     const { assignmentId, entry } = extra;
     setReturnStatus({ state: "saving", assignmentId, title: entry.task.title });
-    setExtrasFetchError(false);
-    setNoEligibleExtras(false);
+    setFetchStatus(null);
     try {
-      const remaining = await returnDailyFullStackExtra(supabase, extra);
+      const remaining = await returnDailyExtra(supabase, extra);
       if (remaining === null) {
         onDayChanged(true);
         return;
       }
-      if (document.activeElement === button) focusAfterReturn.current = extras.indexOf(extra);
+      if (document.activeElement === button) {
+        focusAfterReturn.current = { track: extra.track, index: extrasByTrack[extra.track].indexOf(extra) };
+      }
       setExtras(remaining);
       setReturnStatus({ state: "returned", title: entry.task.title });
     } catch {
@@ -293,32 +299,37 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
       )}
       {!loadError && checklist && (
         <>
-          <LoadingStatus>{requiredDone && extras === null && !extrasLoadError ? "Loading Full-Stack extras…" : ""}</LoadingStatus>
+          <LoadingStatus>{requiredDone && extras === null && !extrasLoadError ? "Loading extras…" : ""}</LoadingStatus>
           <LoadingStatus>
             {returning && `Returning ${returnStatus.title} to the roadmap…`}
             {returnStatus?.state === "returned" && `${returnStatus.title} returned to the roadmap.`}
           </LoadingStatus>
           {extras?.length > 0 && (
-            <section className="mt-4">
-              <h2 className="px-3 text-xs text-muted">{slotNames.extras}</h2>
-              <ul ref={extrasList} className="grid list-none">
-                {extras.map((extra) => (
-                  <ExtraTask
-                    key={extra.assignmentId ?? extra.entry.task.id}
-                    extra={extra}
-                    saving={saving.has(completionKey(extra.entry))}
-                    busy={fetchingExtras || returning}
-                    canReturn={saving.size === 0}
-                    status={returnStatus?.assignmentId === extra.assignmentId ? returnStatus?.state : null}
-                    onToggle={toggle}
-                    onReturn={returnExtra}
-                  />
-                ))}
-              </ul>
+            <section ref={extrasList} className="mt-4">
+              <h2 className="px-3 text-sm font-semibold">{slotNames.extras}</h2>
+              {extraTracks.map((track) => extrasByTrack[track]?.length > 0 && (
+                <section key={track} className="mt-2">
+                  <h3 className="px-3 text-xs text-muted">{slotNames[track]}</h3>
+                  <ul data-track={track} className="grid list-none">
+                    {extrasByTrack[track].map((extra) => (
+                      <ExtraTask
+                        key={extra.assignmentId ?? extra.entry.task.id}
+                        extra={extra}
+                        saving={saving.has(completionKey(extra.entry))}
+                        busy={fetchingExtras || returning}
+                        canReturn={saving.size === 0}
+                        status={returnStatus?.assignmentId === extra.assignmentId ? returnStatus?.state : null}
+                        onToggle={toggle}
+                        onReturn={returnExtra}
+                      />
+                    ))}
+                  </ul>
+                </section>
+              ))}
             </section>
           )}
           {saveError && <p role="alert" className="mt-2 px-3 text-sm">{saveError}</p>}
-          {extrasLoadError && (checklist.plan.tasks.length > 0 || !checklist.plan.news_omitted) && (
+          {extrasLoadError && (
             <div className="mt-3 flex items-center gap-3 px-3 text-sm">
               <p role="alert">Could not load extras.</p>
               <button type="button" className="underline" onClick={() => {
@@ -327,16 +338,32 @@ function DailyChecklist({ userId, date, expiredReturn, onDayChanged, todayRef, t
               }}>Retry</button>
             </div>
           )}
-          {(canFetchExtras || fetchingExtras) && (
-            <div className="mt-3 grid justify-items-start gap-2 px-3 text-sm">
-              <button ref={fetchButton} type="button" onClick={fetchMore} aria-disabled={fetchingExtras}
-                className="inline-flex items-center gap-2 rounded-md border border-line px-3 py-2 hover:bg-surface aria-disabled:cursor-wait">
-                {fetchingExtras && <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />}
-                {fetchingExtras ? "Fetching more…" : "Fetch more"}
-              </button>
-              {extrasFetchError && <p role="alert">Could not fetch extras. Try again.</p>}
-              <LoadingStatus>{fetchingExtras ? "Fetching Full-Stack extras…" : ""}</LoadingStatus>
-              {noEligibleExtras && !fetchingExtras && <p role="status" className="text-muted">No eligible Full-Stack extras right now.</p>}
+          {((requiredDone && extras !== null) || fetchingExtras) && (
+            <div className="mt-3 grid gap-2 px-3 text-sm">
+              <div ref={fetchButtons} role="group" aria-label="Fetch more" className="flex flex-wrap gap-2">
+                {extraTracks.map((track) => {
+                  const busy = fetchingExtras && fetchStatus.track === track;
+                  const blocked = !trackExtrasComplete(extrasByTrack[track]);
+                  const disabled = blocked || fetchingExtras || returning || saving.size > 0;
+                  return (
+                    <button key={track} data-track={track} type="button"
+                      onClick={() => { if (!disabled) fetchMore(track); }}
+                      aria-disabled={disabled}
+                      aria-label={blocked ? `Fetch more ${slotNames[track]}. Finish this track’s extras first.` : undefined}
+                      className="inline-flex min-h-10 items-center gap-2 rounded-md border border-line px-3 py-2 hover:bg-surface aria-disabled:cursor-not-allowed aria-disabled:opacity-60">
+                      {busy && <LoaderCircle aria-hidden="true" className="size-4 motion-safe:animate-spin" />}
+                      {busy ? `Fetching ${slotNames[track]}…` : `Fetch more ${slotNames[track]}`}
+                    </button>
+                  );
+                })}
+              </div>
+              {fetchStatus?.state === "failed" && (
+                <p role="alert">Could not fetch {slotNames[fetchStatus.track]} extras. Try again.</p>
+              )}
+              <LoadingStatus>{fetchingExtras ? `Fetching ${slotNames[fetchStatus.track]} extras…` : ""}</LoadingStatus>
+              {fetchStatus?.state === "unavailable" && (
+                <p role="status" className="text-muted">No eligible {slotNames[fetchStatus.track]} extras right now.</p>
+              )}
             </div>
           )}
         </>

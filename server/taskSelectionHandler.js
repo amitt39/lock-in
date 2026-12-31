@@ -1,18 +1,8 @@
 import { createClient } from "@supabase/supabase-js";
 import { readDailyPlan } from "../src/learning/dailyPlanStore.js";
-import { selectDailyTasks, TaskSelectionError } from "./taskSelection.js";
 
 const selectionPath = "/api/task-selection";
 const todayPlanPath = "/api/today-plan";
-const errorStatus = {
-  FULL_STACK_PATH_MISSING: 503,
-  FULL_STACK_PATH_INVALID: 503,
-  MISSING_CANDIDATES: 409,
-  INVALID_MODEL_SELECTION: 502,
-  MODEL_NOT_CONFIGURED: 503,
-  MODEL_UNAVAILABLE: 502,
-};
-
 function response(body, status = 200, headers = {}) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store", ...headers } });
 }
@@ -46,7 +36,7 @@ async function readDate(request) {
 }
 
 export function createTaskSelectionHandler({
-  supabaseUrl, supabaseKey, fullStackPath, dsaRoadmap, model, loadStories, requestBackend = fetch,
+  supabaseUrl, supabaseKey, requestBackend = fetch,
 }) {
   return async (request) => {
     const { pathname } = new URL(request.url);
@@ -66,43 +56,25 @@ export function createTaskSelectionHandler({
       const { data, error } = await client.auth.getUser(token);
       if (error || !data.user?.id) return response({ error: "UNAUTHENTICATED" }, 401);
 
-      const options = { client, userId: data.user.id, date, fullStackPath, dsaRoadmap, model, loadStories };
+      const userId = data.user.id;
       if (pathname === selectionPath) {
-        return response({ date, tasks: await selectDailyTasks(options) });
+        const { data: topics, error: selectionError } = await client.rpc("next_syllabus_topics");
+        if (selectionError) throw selectionError;
+        const tasks = topics.map(({ topic_id, title, track }) => ({
+          slot: track, task: { id: topic_id, topicId: topic_id, title }, required: true,
+        }));
+        return response({ date, tasks });
       }
-      return response({ plan: await openTodayPlan(options) });
-    } catch (error) {
-      if (error instanceof TaskSelectionError) {
-        return response({
-          error: error.code, message: error.message, ...(error.details ? { details: error.details } : {}),
-        }, errorStatus[error.code]);
-      }
+      const existing = await readDailyPlan(client, userId, date);
+      if (existing) return response({ plan: existing });
+
+      const { error: saveError } = await client.rpc("open_syllabus_day", { p_plan_date: date });
+      if (saveError) throw saveError;
+      const plan = await readDailyPlan(client, userId, date);
+      if (!plan) throw new Error("Could not reopen the saved daily plan.");
+      return response({ plan });
+    } catch {
       return response({ error: "TASK_SELECTION_UNAVAILABLE", message: "Could not load the daily task selection." }, 502);
     }
   };
-}
-
-async function openTodayPlan(options) {
-  const { client, userId, date } = options;
-  const existing = await readDailyPlan(client, userId, date);
-  if (existing) return existing;
-
-  try {
-    // The selector resolves every included entry from the server's eligible candidate lists.
-    const entries = await selectDailyTasks(options);
-    const { error } = await client.rpc("save_agent_daily_plan", {
-      p_plan_date: date,
-      p_tasks: entries.filter(({ slot }) => slot !== "tech-news"),
-      p_story: entries.find(({ slot }) => slot === "tech-news")?.task ?? null,
-    });
-    if (error) throw error;
-  } catch (error) {
-    const winner = await readDailyPlan(client, userId, date);
-    if (winner) return winner;
-    throw error;
-  }
-
-  const saved = await readDailyPlan(client, userId, date);
-  if (!saved) throw new Error("Could not reopen the saved daily plan.");
-  return saved;
 }

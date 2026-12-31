@@ -1,3 +1,4 @@
+import { studyTopicsById } from "../../data/syllabus.js";
 import { useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Boxes, ChevronRight, Database, MonitorCog, Network } from "lucide-react";
 import { followTopicLink, moduleTopicEntries, topicViewHash } from "../learning/topicNavigation";
@@ -222,9 +223,10 @@ function TopicNode({ node, subjectIcon, completed, saving, onSetDone, expandedSu
   );
 }
 
-function TopicList({ nodes, expandedSubjectId, icons, completed, saving, onSetDone, topicIdsBySubject, onSelectSubject, onOpenModule, topicNavigation, listRef, hidden, className = styles.branch }) {
+function TopicList({ nodes, expandedSubjectId, icons, completed, saving, onSetDone, topicIdsBySubject, onSelectSubject, onOpenModule, topicNavigation, listRef, hidden, beforeSections, afterSections, className = styles.branch }) {
   return (
     <ul ref={listRef} hidden={hidden} className={className} role="list">
+      {beforeSections}
       {nodes.map((node) => (
         <TopicNode
           key={node.id}
@@ -240,6 +242,7 @@ function TopicList({ nodes, expandedSubjectId, icons, completed, saving, onSetDo
           topicNavigation={topicNavigation}
         />
       ))}
+      {afterSections}
     </ul>
   );
 }
@@ -325,6 +328,15 @@ function TopicDetail({ entry, previous, next, subject, parentTitle, completed, s
           )}
         </div>
       )}
+      {node.later && <p className="pb-4 text-sm text-muted">Available on Today and Fetch more after the Shipping build is complete.</p>}
+      {node.build && (
+        <details className="pb-4 text-sm">
+          <summary className="cursor-pointer font-medium">Prerequisites</summary>
+          <ul className="mt-2 list-disc space-y-1 ps-5 text-muted">
+            {node.prerequisites.map((id) => <li key={id}>{studyTopicsById.get(id)?.title}</li>)}
+          </ul>
+        </details>
+      )}
       <TopicLearningGuide topic={node} className="min-w-0 pb-4" />
       {(previous || next) && (
         <nav aria-label="Topic navigation" className={styles.topicNavigation}>
@@ -358,7 +370,7 @@ function collectLeafIds(nodes, ids = []) {
   return ids;
 }
 
-export default function TopicTree({ subjects, icons, completed, saving, onSetDone, subjectId, moduleId, topicId, returnTo, topicReturnTo, onSelectSubject, onSelectModule, onSelectTopic, onBack }) {
+export default function TopicTree({ subjects, icons, completed, saving, onSetDone, subjectId, moduleId, topicId, returnTo, topicReturnTo, onSelectSubject, onSelectModule, onSelectTopic, onBack, beforeSections, afterSections }) {
   const subject = subjects.find((item) => item.id === subjectId);
   const module = subject?.topics?.find((item) => item.id === moduleId);
   const entries = useMemo(() => module ? moduleTopicEntries(module) : [], [module]);
@@ -410,7 +422,10 @@ export default function TopicTree({ subjects, icons, completed, saving, onSetDon
         expandedSubjectId={subject?.id}
         onSelectSubject={onSelectSubject}
         onOpenModule={openModule}
-      />      {module && !leaf && (
+        beforeSections={beforeSections}
+        afterSections={afterSections}
+      />
+      {module && !leaf && (
         <TopicIndexPage
           key={group?.node.id ?? module.id}
           node={group?.node ?? module}

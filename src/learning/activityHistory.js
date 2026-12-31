@@ -1,6 +1,6 @@
 import { resolveRoadmapTasks } from "../../data/roadmapTopics.js";
 import { techNewsTopic } from "../../data/tech-news-topic.js";
-import { readDailyFullStackExtras } from "./dailyFullStackExtras.js";
+import { readDailyExtras } from "./dailyExtras.js";
 import { localPlanDate } from "./dailyPlanStore.js";
 
 const daysPerPage = 10;
@@ -27,11 +27,11 @@ export async function loadActivityHistory(client, { userId, before }) {
   if (plansResult.error) throw plansResult.error;
   if (newsResult.error) throw newsResult.error;
 
-  const plans = new Map(plansResult.data.map(({ plan_date, tasks, news_omitted }) => [plan_date, {
-    tasks: resolveRoadmapTasks(tasks),
+  const plans = new Map(await Promise.all(plansResult.data.map(async ({ plan_date, tasks, news_omitted }) => [plan_date, {
+    tasks: await resolveRoadmapTasks(tasks),
     newsOmitted: news_omitted,
     empty: tasks.length === 0 && news_omitted,
-  }]));
+  }])));
   const news = new Map(newsResult.data.filter(({ news_date }) => !plans.get(news_date)?.newsOmitted)
     .map((row) => [row.news_date, row]));
   const dates = [...new Set([...plans.keys(), ...news.keys()])].sort().reverse();
@@ -47,7 +47,7 @@ export async function loadActivityHistory(client, { userId, before }) {
       ? client.from("daily_task_completions").select("plan_date,slot,task_id,completed_at,day_start_hour")
           .eq("user_id", userId).in("plan_date", pageDates)
       : { data: [] },
-    readDailyFullStackExtras(client, pageDates),
+    readDailyExtras(client, pageDates),
   ]);
   if (topicsResult.error) throw topicsResult.error;
   if (tasksResult.error) throw tasksResult.error;

@@ -1,0 +1,106 @@
+{
+  "dsa-programming-fundamentals-concept-variables-and-constants": {
+    "id": "dsa-programming-fundamentals-concept-variables-and-constants",
+    "title": "Variables and Constants",
+    "learning": {
+      "scope": "Ask which programming language I use for DSA if you don’t know. Teach when to use a variable that changes and when to use a constant that stays fixed. Give me two short exercises using basic arithmetic and assignment. Skip loops, arrays, and functions. Hold back the solutions while I try.",
+      "doneWhen": "Solve two short exercises independently. Across the two, use a value that changes and a value you keep fixed, and explain each choice."
+    }
+  },
+  "fullstack-html-concept-introduction-to-html": {
+    "id": "fullstack-html-concept-introduction-to-html",
+    "title": "Introduction to HTML",
+    "learning": {
+      "scope": "Teach <h1>, <p>, <a>, and the href attribute. Show one small example, then give me a different task to try without copying. Skip document structure, CSS, and JavaScript.",
+      "doneWhen": "Write a heading, a paragraph, and a working link without copying. Open the page in a browser and explain what each tag does."
+    }
+  },
+  "fullstack-html-concept-html-document-structure": {
+    "id": "fullstack-html-concept-html-document-structure",
+    "title": "HTML Document Structure",
+    "learning": {
+      "scope": "Teach the structure of a minimal HTML page: <!doctype html>, <html lang>, <head>, <meta charset>, <title>, and <body>. Show a tiny example and explain where visible content belongs. Then ask me to build a different page from memory. Skip forms, CSS, and JavaScript.",
+      "doneWhen": "Create an HTML file from memory. Open it and verify that the title appears in the browser tab and a heading appears on the page. Explain what belongs in head and body."
+    }
+  },
+  "fullstack-html-concept-attributes": {
+    "id": "fullstack-html-concept-attributes",
+    "title": "Attributes",
+    "learning": {
+      "scope": "Teach how to add a quoted name-and-value attribute to an opening tag. Use href on a link, lang on the html element, and title as a second attribute on a link. Ask me to edit a small example independently. Skip form-specific attributes and selectors.",
+      "doneWhen": "Add lang to a page and write a link with href and title. Change the link destination, verify the new destination in the browser, and explain how the attributes differ from the link text."
+    }
+  },
+  "fullstack-html-concept-forms": {
+    "id": "fullstack-html-concept-forms",
+    "title": "Forms",
+    "learning": {
+      "scope": "Teach how <form> groups controls, how to add a basic text input, and how <button type=\"submit\"> belongs inside the form. Show a minimal markup example, then give me a different form to assemble. Skip field labels, specialized inputs, validation, and how the data is sent.",
+      "doneWhen": "From memory, build a form with a text field and a submit button. Open it, type into the field, and point out which element groups the controls and which triggers submission."
+    }
+  },
+  "fullstack-html-concept-form-submission": {
+    "id": "fullstack-html-concept-form-submission",
+    "title": "Form Submission",
+    "learning": {
+      "scope": "Teach action, method, and name. Explain that named controls contribute name-value pairs, GET puts them in the URL query string, and POST sends them in the request body. Practice with GET to a local page using dummy values. Skip building a server, handling requests, and validation.",
+      "doneWhen": "Submit a named field with a dummy value using GET and identify its name and value in the URL. Explain where the data would go with POST and what happens if the control has no name."
+    }
+  },
+  "fullstack-html-concept-input-types": {
+    "id": "fullstack-html-concept-input-types",
+    "title": "Input Types",
+    "learning": {
+      "scope": "Teach type=\"text\" for short free text, type=\"email\" for an email address, and <textarea> for multiline text. Use a tiny example, then give me a new set of field requirements to implement. Skip validation rules and how the values are sent.",
+      "doneWhen": "Choose and add the correct control for a name, an email address, and a multiline message. Open the page, enter dummy values including a multiline message, and explain each choice."
+    }
+  },
+  "fullstack-html-concept-labels": {
+    "id": "fullstack-html-concept-labels",
+    "title": "Labels",
+    "learning": {
+      "scope": "Teach explicit labels using <label for> and a matching, unique control id. Show how a label identifies a field and how clicking it focuses a text control. Ask me to correct a mismatched label. Skip ARIA and custom styling.",
+      "doneWhen": "Add labels to a text input and textarea using unique IDs. Click each label and verify that its own control receives focus. Explain how for and id connect them."
+    }
+  },
+  "fullstack-html-concept-native-form-validation": {
+    "id": "fullstack-html-concept-native-form-validation",
+    "title": "Native Form Validation",
+    "learning": {
+      "scope": "Teach browser validation using required and type=\"email\". Use a small form with a submit button to show how the browser blocks a missing required value or a malformed email. Ask me to apply the rules to different fields and test them. Skip custom validation, JavaScript, and server-side code.",
+      "doneWhen": "Set up native validation and test three cases. Confirm the browser blocks a blank required field and an invalid email, then allows submission with valid dummy values."
+    }
+  },
+  "fullstack-html-exercise-build-a-contact-form-with-native-validation": {
+    "id": "fullstack-html-exercise-build-a-contact-form-with-native-validation",
+    "title": "Build a Contact Form with Native Validation",
+    "learning": {
+      "scope": "Give me the requirements for a standalone HTML contact form with name, email, a multiline message, and a submit button. Require visible labels, named controls, and native validation. Have me build it from memory, with hints if I get stuck. Test submission locally with dummy data. Skip CSS, JavaScript, and backend work.",
+      "doneWhen": "Build the form independently. Verify each label focuses its field, the browser blocks a missing required value and an invalid email, and valid dummy values can submit."
+    }
+  },
+  "fullstack-react-exercise-build-a-search-filter": {
+    "id": "fullstack-react-exercise-build-a-search-filter",
+    "title": "Build a Search Filter",
+    "learning": {
+      "scope": "Continue the same React product list. Teach only how useState stores the search text, how a labeled input updates it, and how filter derives matching products before rendering. Keep the sample data local. Skip effects, APIs, routing, and performance optimization.",
+      "doneWhen": "Use a search input to filter products by name as you type. Check that a match displays the right cards, no match displays a clear empty message, and clearing the input restores the full list."
+    }
+  },
+  "fullstack-react-exercise-build-a-product-listing-page": {
+    "id": "fullstack-react-exercise-build-a-product-listing-page",
+    "title": "Build a Product Listing Page",
+    "learning": {
+      "scope": "Start in a ready-to-run React sandbox or starter project. Walk me through rendering three sample products with JSX, a reusable ProductCard component, and props. Teach only the JavaScript I need for this task: an array of objects, a component function returning JSX, and mapping the array to cards with stable IDs as keys. Demonstrate with different sample data from my exercise. Skip tooling setup, state, routing, APIs, and styling beyond basic readable markup.",
+      "doneWhen": "Build one reusable card and render at least three products from an array. Add a fourth object and verify that a fourth card appears without copying any card markup. Explain what props and the key do."
+    }
+  },
+  "ai-concepts-origins-what-is-ai": {
+    "id": "ai-concepts-origins-what-is-ai",
+    "title": "What Is Artificial Intelligence?",
+    "learning": {
+      "scope": "Teach a beginner-level definition of AI. Explain that some AI systems use rules while others learn patterns from data. Use one everyday example. Skip AI history, model architecture, and training math.",
+      "doneWhen": "Define AI in your own words, give a different example from the lesson, and explain how a fixed-rule calculator differs from a spam filter trained on examples."
+    }
+  }
+}

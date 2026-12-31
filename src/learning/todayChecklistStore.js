@@ -1,3 +1,4 @@
+import { techNewsTopic } from "../../data/tech-news-topic.js";
 import { findRoadmapTopic, resolveRoadmapTasks } from "../../data/roadmapTopics.js";
 import { readDailyPlan } from "./dailyPlanStore.js";
 import { setTopicCompletion } from "./topicCompletionStore.js";
@@ -17,8 +18,7 @@ export function completionKey({ slot, task }) {
 export async function loadTodayChecklist(client, { userId, date, savedPlan }) {
   const saved = savedPlan ?? await readDailyPlan(client, userId, date);
   if (!saved) return null;
-  const plan = { ...saved, tasks: resolveRoadmapTasks(saved.tasks) };
-  if (plan.tasks.length === 0 && saved.tasks.length > 0) return null;
+  const plan = { ...saved, tasks: await resolveRoadmapTasks(saved.tasks) };
 
   const topicIds = [...new Set(plan.tasks.map(({ task }) => task.topicId).filter(Boolean))];
   const hasChecklistTasks = plan.tasks.some(({ task }) => !task.topicId);
@@ -46,7 +46,7 @@ export async function loadTodayChecklist(client, { userId, date, savedPlan }) {
 export async function setTodayCompletion(client, { userId, date, entry, done }) {
   const { slot, task } = entry;
   const topic = findRoadmapTopic(task.topicId ?? task.id);
-  if (!topic || topic.recurrence === "daily") {
+  if ((task.topicId ?? task.id) === techNewsTopic.id || typeof task.id !== "string" || (!topic && !task.title)) {
     throw new TypeError("The checklist task must reference a trackable roadmap topic.");
   }
 

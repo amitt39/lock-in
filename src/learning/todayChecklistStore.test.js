@@ -18,7 +18,7 @@ const plan = { plan_date: date, tasks: [curriculum, practice] };
 function createTestClient(savedPlan = plan) {
   const requests = [];
   const topics = new Set();
-  const checklist = new Set();
+  const checklist = new Map();
   const client = createClient("https://example.test", "test-key", {
     auth: { persistSession: false, autoRefreshToken: false },
     global: {
@@ -38,7 +38,7 @@ function createTestClient(savedPlan = plan) {
           assert.equal(url.searchParams.get("plan_date"), `eq.${date}`);
           if (table === "daily_plans") return Response.json(savedPlan ? [savedPlan] : []);
           assert.equal(table, "daily_task_completions");
-          return Response.json([...checklist].map((task_id) => ({ slot: "full-stack", task_id })));
+          return Response.json([...checklist].map(([task_id, slot]) => ({ slot, task_id })));
         }
 
         if (table === "topic_completions") {
@@ -46,7 +46,7 @@ function createTestClient(savedPlan = plan) {
           else topics.delete(url.searchParams.get("topic_id").slice(3));
         } else {
           assert.equal(table, "daily_task_completions");
-          if (init.method === "POST") checklist.add(body.task_id);
+          if (init.method === "POST") checklist.set(body.task_id, body.slot);
           else checklist.delete(url.searchParams.get("task_id").slice(3));
         }
         return new Response(null, { status: init.method === "POST" ? 201 : 204 });
@@ -102,15 +102,14 @@ test("curriculum completion is shared and practical completion survives reopenin
   assert.deepEqual(afterUndo.completed, new Set([completionKey(curriculum)]));
 });
 
-test("Today shows only roadmap tasks and uses their current titles", async () => {
-  const staleTitle = { ...curriculum, task: { ...curriculum.task, title: "Old saved title" } };
-  const unknown = { slot: "full-stack", task: { id: "outside-roadmap", title: "Unplanned task" }, required: true };
-  const { client, requests } = createTestClient({ ...plan, tasks: [staleTitle, unknown] });
+test("Today reopens retired topics and preserves saved titles", async () => {
+  const retired = { ...curriculum, task: { ...curriculum.task, title: "Old saved title" } };
+  const missing = { slot: "ai-lesson", task: { id: "retired-topic", title: "Saved AI lesson" }, required: true };
+  const { client } = createTestClient({ ...plan, tasks: [retired, missing] });
 
   const result = await loadTodayChecklist(client, { userId, date });
-  assert.deepEqual(result.plan.tasks, [curriculum]);
-  await assert.rejects(setTodayCompletion(client, {
-    userId, date, entry: unknown, done: true,
-  }), /trackable roadmap topic/);
-  assert.ok(requests.every(({ method }) => method === "GET"));
+  assert.deepEqual(result.plan.tasks, [retired, missing]);
+  await setTodayCompletion(client, { userId, date, entry: missing, done: true });
+  const reopened = await loadTodayChecklist(client, { userId, date });
+  assert.deepEqual(reopened.completed, new Set([completionKey(missing)]));
 });

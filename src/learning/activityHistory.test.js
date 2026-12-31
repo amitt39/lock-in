@@ -19,7 +19,7 @@ function createTestClient(tables) {
         const url = new URL(input);
         const table = url.pathname.split("/").at(-1);
         const params = url.searchParams;
-        if (table === "read_daily_full_stack_extras") {
+        if (table === "read_daily_extras") {
           assert.equal(init.method, "POST");
           const { p_dates } = JSON.parse(init.body);
           return Response.json((tables.daily_full_stack_extras ?? []).filter(({ plan_date }) => p_dates.includes(plan_date)));
@@ -71,7 +71,7 @@ test("History merges real past checklists and news, excludes today, and keeps co
 
   assert.deepEqual(days.map(({ date }) => date), ["2026-12-24", "2026-12-23", "2026-12-22"]);
   assert.deepEqual(days[0].items.map(({ title, extra, status }) => [title, extra, status]), [
-    ["What Is Artificial Intelligence?", false, "Unfinished"],
+    ["Old AI title", false, "Unfinished"],
     ["Variables and Constants", false, "Completed"],
     ["Build a Registration Form", true, "Completed"],
     ["A database article", false, "Unread"],

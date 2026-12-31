@@ -1,5 +1,5 @@
 -- Run against a disposable database with all migrations applied.
-\set server_draft `cat scripts/fixtures/http-server.json`
+\set server_draft `cat supabase/tests/fixtures/http-server.json`
 begin;
 
 create function pg_temp.learning_today() returns date language sql stable as $$

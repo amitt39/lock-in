@@ -1,9 +1,26 @@
+import { supportingGuides } from "../../data/syllabus.js";
 import { useState } from "react";
 import { Copy } from "lucide-react";
 
 export default function TopicLearningGuide({ topic, className }) {
-  if (!topic?.learning) return null;
-  return <LearningGuide topic={topic} className={className} />;
+  if (!topic) return null;
+  if (topic.learning) return <LearningGuide topic={topic} className={className} />;
+  const guides = supportingGuides(topic);
+  if (!guides.length) return null;
+
+  return (
+    <details className={`${className} py-1 text-sm`}>
+      <summary className="cursor-pointer text-muted">Learning guides</summary>
+      <ul className="mt-2 grid list-none gap-3">
+        {guides.map((guide) => (
+          <li key={guide.id}>
+            <h3 className="font-medium">{guide.title}</h3>
+            <LearningGuide topic={guide} />
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
 }
 
 function LearningGuide({ topic, className }) {
